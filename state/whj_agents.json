@@ -10,7 +10,6 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
@@ -55,6 +54,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -80,7 +80,6 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
@@ -125,6 +124,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -149,7 +149,6 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
@@ -194,6 +193,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -272,12 +272,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-28T18:08:38.500810+00:00",
+  "generated_at_utc": "2026-11-28T18:57:37.561413+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-28T18:08:38.127090+00:00",
+  "source_updated_at": "2026-11-28T18:57:36.913535+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -288,7 +288,6 @@
       "AKE/USD",
       "ALGO/USD",
       "ARB/USD",
-      "ASTER/USD",
       "ATOM/USD",
       "AVAX/USD",
       "BCH/USD",
@@ -333,6 +332,7 @@
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
+      "TON/USD",
       "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
@@ -408,17 +408,6 @@
         "watch_only": true
       },
       "ARB/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ASTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -924,6 +913,17 @@
         "watch_only": true
       },
       "TAO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
