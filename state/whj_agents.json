@@ -59,7 +59,6 @@
           "UNI/USD",
           "VVV/USD",
           "W/USD",
-          "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
           "XAUUSD",
@@ -129,7 +128,6 @@
           "UNI/USD",
           "VVV/USD",
           "W/USD",
-          "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
           "XCN/USD",
@@ -198,7 +196,6 @@
           "UNI/USD",
           "VVV/USD",
           "W/USD",
-          "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
           "XCN/USD",
@@ -261,23 +258,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 249,
-        "equity_usd": 96.7666,
+        "closed_trades": 253,
+        "equity_usd": 96.6518,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.2334,
-        "return_pct": -3.2334,
+        "pnl_usd": -3.3482,
+        "return_pct": -3.3482,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-28T20:30:06.636505+00:00",
+  "generated_at_utc": "2026-11-28T21:17:21.924339+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-28T20:30:06.094394+00:00",
+  "source_updated_at": "2026-11-28T21:17:21.501611+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -337,7 +334,6 @@
       "UNI/USD",
       "VVV/USD",
       "W/USD",
-      "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
       "XCN/USD",
@@ -968,17 +964,6 @@
         "watch_only": true
       },
       "W/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "WLD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
