@@ -1090,3 +1090,18 @@ No strategy was promoted. No live order path, paper balance, ledger, risk limit,
 - The current branch's `trade_journal_checkpoint.py` source contains strict v2 timestamp/hash/byte-count validation and a v1 migration that first verifies exact legacy journal metadata and optional collector cursor agreement. The matching test path `tests/test_trade_journal_checkpoint.py` could not be fetched (GitHub Contents API returned 404 for that path/ref); therefore no test result or test-source coverage is claimed for this review.
 - The slow-momentum workflow definition remains isolated with `contents: read`, public Coinbase candles, dataset-hashed trial manifests, and explicit scope warnings for the three-variant CSCV/PBO diagnostic. The evaluator source still describes the three chronological windows as fixed OOS subperiods, not rolling walk-forward retraining.
 - No source defect was confirmed that justified a speculative patch. No code, test, workflow, paper account, ledger, risk setting, schedule, credential, or deployment was changed in this review. Current-head CI and the latest isolated slow-momentum artifact remain pending until an authoritative branch-head SHA and push/scheduled run inventory can be obtained.
+
+## F49 — 2026-11-28 verification correction: CVD checkpoint tests are present
+
+A follow-up branch-path inspection corrected the F48 statement that the checkpoint test file was unavailable:
+
+- There is no `tests/test_trade_journal_checkpoint.py` at this branch path. That 404 alone did not establish missing test coverage.
+- The checkpoint and legacy-migration tests are included in `tests/test_kraken_cvd_research.py`, which was successfully fetched from `research/global-evidence-strategy-lab-20261112`. The file imports `build_continuity_checkpoint`, `inspect_trade_journal`, and `upgrade_legacy_continuity_checkpoint` and contains focused tests for journal integrity and migration behavior.
+- `tests/test_kraken_cvd_collector.py` also exists on the branch and covers durable checkpoint creation, refusing resume without a matching checkpoint, and persistence wiring.
+- This is source-level test-presence verification only. No current-head CVD test execution is claimed: the known commit `a76e91738dd748bdbe9eb757c8ff84c17291fe3b` has an empty combined status and no PR-triggered workflow runs in the available connector response. The wrapper does not enumerate push/scheduled runs.
+
+The fresh compare at this review reports `main` versus the research branch as `diverged`, 369 commits ahead and 991 behind, merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`; the compared main base commit is `966ad44603b2feacf7e49d9faff23edf60a516b9`. This supersedes the older F48 comparison counts. The connector response did not expose the research head SHA in the compare payload, so no exact current-head SHA is asserted here.
+
+The slow-momentum evaluator source and tests were also fetched successfully. Its three chronological holdout slices are explicitly named `oos_subperiods`; `walk_forward_windows` remains only as a deprecated compatibility alias. The isolated workflow grants `contents: read` and its path filter includes the evaluator, governance module, workflow, and relevant tests. No new workflow run or historical artifact was verified for this review.
+
+No source or workflow change was justified. This correction is documentation-only and does not alter CVD state, paper ledgers, strategy logic, risk limits, or schedules. No candidate is promoted.
