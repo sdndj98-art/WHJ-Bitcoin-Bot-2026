@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-28T22:52:23+00:00",
+  "generated_at_utc": "2026-11-28T23:29:02+00:00",
   "status": "CONNECTED",
   "bridge_mode": "READ_ONLY_PAPER_AUDIT",
   "paper_only": true,
   "live_trading_enabled": false,
   "orders_submitted": false,
-  "source_workflow_run_id": "46198715038",
+  "source_workflow_run_id": "46201735653",
   "six_agent_office": {
     "status": "PAPER_RUNNING",
     "portfolio_decision": "UNKNOWN",
@@ -19,50 +19,47 @@
       "LOGGER",
       "EQUITY"
     ],
-    "generated_at_utc": "2026-11-28T22:52:22.864765+00:00"
+    "generated_at_utc": "2026-11-28T23:29:02.483755+00:00"
   },
   "shared_wallet": {
     "initial_capital_usd": 100.0,
     "cash_usd": 48.4255547643,
     "open_positions": 17,
     "closed_trades": 256,
-    "equity_usd": 96.4998,
-    "pnl_usd": -3.5002,
-    "return_pct": -3.5002
+    "equity_usd": 96.7665,
+    "pnl_usd": -3.2335,
+    "return_pct": -3.2335
   },
   "multi_asset_engine": {
     "status": "PAPER_ONLY",
-    "markets_scanned": 68,
+    "markets_scanned": 67,
     "markets_with_errors": 0,
-    "processed_closed_candles": 3148,
-    "events_this_run": 4,
-    "strategy_entry_signals": 689,
-    "positions_opened_this_run": 2,
-    "entries_blocked_by_guards": 687,
+    "processed_closed_candles": 514,
+    "events_this_run": 0,
+    "strategy_entry_signals": 67,
+    "positions_opened_this_run": 0,
+    "entries_blocked_by_guards": 58,
     "block_reasons": {
       "sma_trend": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 175
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 12
       },
       "ema_trend": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 156
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 5
       },
       "rsi_momentum": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 154
-      },
-      "sma200_regime": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 39
-      },
-      "ema50_200_regime": {
         "MIN_TRADE_OR_INSUFFICIENT_CASH": 7
       },
-      "bollinger_mean_reversion": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 15
+      "sma200_regime": {
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 1
+      },
+      "ema50_200_regime": {
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 9
       },
       "rsi14_mean_reversion": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 52
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 21
       },
       "compound_momentum": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 89
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 3
       }
     }
   },
