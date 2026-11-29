@@ -11,7 +11,6 @@
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
-          "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -42,6 +41,7 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -53,7 +53,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
+          "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -79,7 +79,6 @@
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
-          "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -110,6 +109,7 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -121,7 +121,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
+          "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -146,7 +146,6 @@
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
-          "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -177,6 +176,7 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -188,7 +188,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
+          "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -255,23 +255,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 268,
-        "equity_usd": 96.3886,
+        "closed_trades": 273,
+        "equity_usd": 96.2294,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.6114,
-        "return_pct": -3.6114,
+        "pnl_usd": -3.7706,
+        "return_pct": -3.7706,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T09:33:17.089389+00:00",
+  "generated_at_utc": "2026-11-29T10:36:01.355229+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T09:33:16.615740+00:00",
+  "source_updated_at": "2026-11-29T10:36:00.926956+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -283,7 +283,6 @@
       "ALGO/USD",
       "ARB/USD",
       "ASTER/USD",
-      "ATOM/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
@@ -314,6 +313,7 @@
       "ONDO/USD",
       "OP/USD",
       "PAXG/USD",
+      "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
@@ -325,7 +325,7 @@
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
-      "TON/USD",
+      "TREAD/USD",
       "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
@@ -411,17 +411,6 @@
         "watch_only": true
       },
       "ASTER/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ATOM/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -783,6 +772,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "PENGU/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PEPE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -904,7 +904,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "TON/USD": {
+      "TREAD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
