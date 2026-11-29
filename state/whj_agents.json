@@ -49,7 +49,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "SEI/USD",
+          "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -118,7 +118,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "SEI/USD",
+          "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -186,7 +186,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "SEI/USD",
+          "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -258,23 +258,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 257,
-        "equity_usd": 96.9588,
+        "closed_trades": 260,
+        "equity_usd": 97.21,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.0412,
-        "return_pct": -3.0412,
+        "pnl_usd": -2.79,
+        "return_pct": -2.79,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T01:16:43.153859+00:00",
+  "generated_at_utc": "2026-11-29T02:27:06.416173+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T01:16:42.749753+00:00",
+  "source_updated_at": "2026-11-29T02:27:05.959544+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -324,7 +324,7 @@
       "PUMP/USD",
       "QNT/USD",
       "RENDER/USD",
-      "SEI/USD",
+      "SHIB/USD",
       "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
@@ -864,7 +864,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "SEI/USD": {
+      "SHIB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
