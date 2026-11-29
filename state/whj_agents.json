@@ -19,7 +19,6 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
-          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -30,6 +29,7 @@
           "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
@@ -64,7 +64,6 @@
           "WLFI/USD",
           "XAGUSD",
           "XAUUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -89,7 +88,6 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
-          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -100,6 +98,7 @@
           "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
@@ -133,7 +132,6 @@
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -158,7 +156,6 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
-          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -169,6 +166,7 @@
           "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
@@ -202,7 +200,6 @@
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -261,23 +258,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 261,
-        "equity_usd": 96.9505,
+        "closed_trades": 262,
+        "equity_usd": 97.1452,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.0495,
-        "return_pct": -3.0495,
+        "pnl_usd": -2.8548,
+        "return_pct": -2.8548,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T05:29:55.212961+00:00",
+  "generated_at_utc": "2026-11-29T06:21:26.337279+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T05:29:54.803183+00:00",
+  "source_updated_at": "2026-11-29T06:21:25.932335+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -297,7 +294,6 @@
       "CC/USD",
       "CFG/USD",
       "CRV/USD",
-      "DASH/USD",
       "DOT/USD",
       "DRV/USD",
       "ENA/USD",
@@ -308,6 +304,7 @@
       "FIL/USD",
       "HBAR/USD",
       "HYPE/USD",
+      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "JUP/USD",
@@ -341,7 +338,6 @@
       "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
-      "XCN/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USD",
@@ -538,17 +534,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "DASH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "DOT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -649,6 +634,17 @@
         "watch_only": true
       },
       "HYPE/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -1033,17 +1029,6 @@
           "POSITION_SIZE_INVALID"
         ],
         "strategy_signal": "HOLD"
-      },
-      "XCN/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
       },
       "XDG/USD": {
         "approved_by_consensus": false,
