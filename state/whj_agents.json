@@ -20,6 +20,7 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
+          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -48,14 +49,12 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -90,6 +89,7 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
+          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -118,14 +118,12 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -159,6 +157,7 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
+          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -187,14 +186,12 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -262,22 +259,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 261,
-        "equity_usd": 96.9109,
+        "equity_usd": 96.821,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.0891,
-        "return_pct": -3.0891,
+        "pnl_usd": -3.179,
+        "return_pct": -3.179,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T03:18:14.336089+00:00",
+  "generated_at_utc": "2026-11-29T04:27:47.145235+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T03:18:13.915267+00:00",
+  "source_updated_at": "2026-11-29T04:27:46.743572+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -298,6 +295,7 @@
       "CC/USD",
       "CFG/USD",
       "CRV/USD",
+      "DASH/USD",
       "DOT/USD",
       "DRV/USD",
       "ENA/USD",
@@ -326,14 +324,12 @@
       "PUMP/USD",
       "QNT/USD",
       "RENDER/USD",
-      "SEI/USD",
       "SHIB/USD",
       "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
-      "TON/USD",
       "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
@@ -539,6 +535,17 @@
         "watch_only": true
       },
       "CRV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "DASH/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -857,17 +864,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "SEI/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "SHIB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -924,17 +920,6 @@
         "watch_only": true
       },
       "TAO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
