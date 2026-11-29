@@ -12,7 +12,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -52,6 +51,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
@@ -80,7 +80,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -120,6 +119,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
@@ -147,7 +147,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -187,6 +186,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
@@ -255,23 +255,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 276,
-        "equity_usd": 96.499,
+        "closed_trades": 278,
+        "equity_usd": 96.564,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.501,
-        "return_pct": -3.501,
+        "pnl_usd": -3.436,
+        "return_pct": -3.436,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T12:32:46.112643+00:00",
+  "generated_at_utc": "2026-11-29T13:47:36.204978+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T12:32:45.645250+00:00",
+  "source_updated_at": "2026-11-29T13:47:35.716675+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -284,7 +284,6 @@
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
-      "BFI/USD",
       "BNB/USD",
       "CC/USD",
       "CFG/USD",
@@ -324,6 +323,7 @@
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
+      "TON/USD",
       "TREAD/USD",
       "TRUMP/USD",
       "TRX/USD",
@@ -422,17 +422,6 @@
         "watch_only": true
       },
       "BCH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "BFI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -883,6 +872,17 @@
         "watch_only": true
       },
       "TAO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
