@@ -50,7 +50,6 @@
           "QNT/USD",
           "RENDER/USD",
           "SEI/USD",
-          "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -120,7 +119,6 @@
           "QNT/USD",
           "RENDER/USD",
           "SEI/USD",
-          "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -189,7 +187,6 @@
           "QNT/USD",
           "RENDER/USD",
           "SEI/USD",
-          "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -262,22 +259,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 257,
-        "equity_usd": 96.8126,
+        "equity_usd": 96.9588,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.1874,
-        "return_pct": -3.1874,
+        "pnl_usd": -3.0412,
+        "return_pct": -3.0412,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T00:11:26.820392+00:00",
+  "generated_at_utc": "2026-11-29T01:16:43.153859+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T00:11:26.415946+00:00",
+  "source_updated_at": "2026-11-29T01:16:42.749753+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -328,7 +325,6 @@
       "QNT/USD",
       "RENDER/USD",
       "SEI/USD",
-      "SHIB/USD",
       "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
@@ -869,17 +865,6 @@
         "watch_only": true
       },
       "SEI/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "SHIB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
