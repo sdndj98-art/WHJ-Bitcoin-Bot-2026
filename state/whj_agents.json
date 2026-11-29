@@ -20,7 +20,6 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
-          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -50,6 +49,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
@@ -90,7 +90,6 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
-          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -120,6 +119,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
@@ -159,7 +159,6 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
-          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
@@ -189,6 +188,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
           "SOFID/USDT",
@@ -261,23 +261,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 256,
-        "equity_usd": 96.7665,
+        "closed_trades": 257,
+        "equity_usd": 96.8126,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.2335,
-        "return_pct": -3.2335,
+        "pnl_usd": -3.1874,
+        "return_pct": -3.1874,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-28T23:29:02.483755+00:00",
+  "generated_at_utc": "2026-11-29T00:11:26.820392+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-28T23:29:02.117716+00:00",
+  "source_updated_at": "2026-11-29T00:11:26.415946+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -298,7 +298,6 @@
       "CC/USD",
       "CFG/USD",
       "CRV/USD",
-      "DASH/USD",
       "DOT/USD",
       "DRV/USD",
       "ENA/USD",
@@ -328,6 +327,7 @@
       "PUMP/USD",
       "QNT/USD",
       "RENDER/USD",
+      "SEI/USD",
       "SHIB/USD",
       "SKY/USD",
       "SOFID/USDT",
@@ -539,17 +539,6 @@
         "watch_only": true
       },
       "CRV/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "DASH/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -869,6 +858,17 @@
         "watch_only": true
       },
       "RENDER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "SEI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
