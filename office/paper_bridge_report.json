@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T16:13:35+00:00",
+  "generated_at_utc": "2026-11-29T16:58:00+00:00",
   "status": "CONNECTED",
   "bridge_mode": "READ_ONLY_PAPER_AUDIT",
   "paper_only": true,
   "live_trading_enabled": false,
   "orders_submitted": false,
-  "source_workflow_run_id": "46282685802",
+  "source_workflow_run_id": "46286825253",
   "six_agent_office": {
     "status": "PAPER_RUNNING",
     "portfolio_decision": "UNKNOWN",
@@ -19,7 +19,7 @@
       "LOGGER",
       "EQUITY"
     ],
-    "generated_at_utc": "2026-11-29T16:13:35.441601+00:00"
+    "generated_at_utc": "2026-11-29T16:58:00.207843+00:00"
   },
   "shared_wallet": {
     "initial_capital_usd": 100.0,
@@ -34,35 +34,29 @@
     "status": "PAPER_ONLY",
     "markets_scanned": 64,
     "markets_with_errors": 0,
-    "processed_closed_candles": 2018,
-    "events_this_run": 2,
-    "strategy_entry_signals": 660,
-    "positions_opened_this_run": 1,
-    "entries_blocked_by_guards": 647,
+    "processed_closed_candles": 350,
+    "events_this_run": 0,
+    "strategy_entry_signals": 59,
+    "positions_opened_this_run": 0,
+    "entries_blocked_by_guards": 56,
     "block_reasons": {
       "sma_trend": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 155
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 21
       },
       "ema_trend": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 112
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 7
       },
       "rsi_momentum": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 123
-      },
-      "sma200_regime": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 60
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 19
       },
       "ema50_200_regime": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 99
-      },
-      "bollinger_mean_reversion": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 10
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 3
       },
       "rsi14_mean_reversion": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 20
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 1
       },
       "compound_momentum": {
-        "MIN_TRADE_OR_INSUFFICIENT_CASH": 68
+        "MIN_TRADE_OR_INSUFFICIENT_CASH": 5
       }
     }
   },

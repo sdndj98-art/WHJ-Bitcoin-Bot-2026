@@ -29,6 +29,7 @@
           "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
+          "JUP/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -50,7 +51,6 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
@@ -96,6 +96,7 @@
           "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
+          "JUP/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -117,7 +118,6 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
@@ -162,6 +162,7 @@
           "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
+          "JUP/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -183,7 +184,6 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TREAD/USD",
           "TRUMP/USD",
           "TRX/USD",
@@ -263,12 +263,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T16:13:35.441601+00:00",
+  "generated_at_utc": "2026-11-29T16:58:00.207843+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T16:13:35.083702+00:00",
+  "source_updated_at": "2026-11-29T16:57:59.677925+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -298,6 +298,7 @@
       "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
+      "JUP/USD",
       "KAS/USD",
       "LIGHTER/USD",
       "LINK/USD",
@@ -319,7 +320,6 @@
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
-      "TON/USD",
       "TREAD/USD",
       "TRUMP/USD",
       "TRX/USD",
@@ -636,6 +636,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "JUP/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "KAS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -857,17 +868,6 @@
         "watch_only": true
       },
       "TAO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
