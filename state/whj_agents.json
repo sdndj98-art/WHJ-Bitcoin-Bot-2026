@@ -30,7 +30,6 @@
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -62,6 +61,7 @@
           "WLFI/USD",
           "XAGUSD",
           "XAUUSD",
+          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -97,7 +97,6 @@
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -128,6 +127,7 @@
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
+          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -163,7 +163,6 @@
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -194,6 +193,7 @@
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
+          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -252,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 283,
-        "equity_usd": 97.7741,
+        "closed_trades": 284,
+        "equity_usd": 97.8909,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -2.2259,
-        "return_pct": -2.2259,
+        "pnl_usd": -2.1091,
+        "return_pct": -2.1091,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T16:58:00.207843+00:00",
+  "generated_at_utc": "2026-11-29T17:36:20.376912+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T16:57:59.677925+00:00",
+  "source_updated_at": "2026-11-29T17:36:19.908482+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -299,7 +299,6 @@
       "ICP/USD",
       "INJ/USD",
       "JUP/USD",
-      "KAS/USD",
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
@@ -330,6 +329,7 @@
       "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
+      "XCN/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USD",
@@ -637,17 +637,6 @@
         "watch_only": true
       },
       "JUP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "KAS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -999,6 +988,17 @@
           "POSITION_SIZE_INVALID"
         ],
         "strategy_signal": "HOLD"
+      },
+      "XCN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
       },
       "XDG/USD": {
         "approved_by_consensus": false,
