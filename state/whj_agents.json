@@ -13,7 +13,6 @@
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
-          "BLESS/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -25,13 +24,13 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
+          "FUN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -46,6 +45,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SEI/USD",
           "SHIB/USD",
           "SOFID/USD",
           "SOL/USD",
@@ -80,7 +80,6 @@
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
-          "BLESS/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -92,13 +91,13 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
+          "FUN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -113,6 +112,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SEI/USD",
           "SHIB/USD",
           "SOFID/USD",
           "SOL/USD",
@@ -146,7 +146,6 @@
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
-          "BLESS/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -158,13 +157,13 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
+          "FUN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -179,6 +178,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SEI/USD",
           "SHIB/USD",
           "SOFID/USD",
           "SOL/USD",
@@ -253,22 +253,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 285,
-        "equity_usd": 98.1888,
+        "equity_usd": 98.0889,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -1.8112,
-        "return_pct": -1.8112,
+        "pnl_usd": -1.9111,
+        "return_pct": -1.9111,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T20:17:21.139323+00:00",
+  "generated_at_utc": "2026-11-29T21:15:59.354754+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T20:17:20.764360+00:00",
+  "source_updated_at": "2026-11-29T21:15:58.919007+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -282,7 +282,6 @@
       "AVAX/USD",
       "BCH/USD",
       "BFI/USD",
-      "BLESS/USD",
       "BNB/USD",
       "CC/USD",
       "CFG/USD",
@@ -294,13 +293,13 @@
       "FARTCOIN/USD",
       "FET/USD",
       "FIGHT/USD",
+      "FUN/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "JUP/USD",
-      "KAS/USD",
       "KNTQ/USD",
       "LIGHTER/USD",
       "LINK/USD",
@@ -315,6 +314,7 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
+      "SEI/USD",
       "SHIB/USD",
       "SOFID/USD",
       "SOL/USD",
@@ -429,17 +429,6 @@
         "watch_only": true
       },
       "BFI/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "BLESS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -592,6 +581,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "FUN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "HBAR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -648,17 +648,6 @@
         "watch_only": true
       },
       "JUP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "KAS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -813,6 +802,17 @@
         "watch_only": true
       },
       "QNT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "SEI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
