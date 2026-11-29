@@ -13,6 +13,7 @@
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
+          "BLESS/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -24,7 +25,6 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
-          "FUN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
@@ -80,6 +80,7 @@
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
+          "BLESS/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -91,7 +92,6 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
-          "FUN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
@@ -146,6 +146,7 @@
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
+          "BLESS/USD",
           "BNB/USD",
           "CC/USD",
           "CFG/USD",
@@ -157,7 +158,6 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
-          "FUN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
@@ -253,22 +253,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 285,
-        "equity_usd": 98.0889,
+        "equity_usd": 97.2873,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -1.9111,
-        "return_pct": -1.9111,
+        "pnl_usd": -2.7127,
+        "return_pct": -2.7127,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-29T21:15:59.354754+00:00",
+  "generated_at_utc": "2026-11-29T22:00:36.187081+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-29T21:15:58.919007+00:00",
+  "source_updated_at": "2026-11-29T22:00:35.755335+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -282,6 +282,7 @@
       "AVAX/USD",
       "BCH/USD",
       "BFI/USD",
+      "BLESS/USD",
       "BNB/USD",
       "CC/USD",
       "CFG/USD",
@@ -293,7 +294,6 @@
       "FARTCOIN/USD",
       "FET/USD",
       "FIGHT/USD",
-      "FUN/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICNT/USD",
@@ -439,6 +439,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "BLESS/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "BNB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -571,17 +582,6 @@
         "watch_only": true
       },
       "FIGHT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FUN/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
