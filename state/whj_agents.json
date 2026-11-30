@@ -24,6 +24,7 @@
           "EUL/USD",
           "EVAA/USD",
           "FET/USD",
+          "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -91,6 +92,7 @@
           "EUL/USD",
           "EVAA/USD",
           "FET/USD",
+          "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -157,6 +159,7 @@
           "EUL/USD",
           "EVAA/USD",
           "FET/USD",
+          "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -252,23 +255,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 313,
-        "equity_usd": 96.5914,
+        "closed_trades": 314,
+        "equity_usd": 96.3895,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.4086,
-        "return_pct": -3.4086,
+        "pnl_usd": -3.6105,
+        "return_pct": -3.6105,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-30T15:14:19.154059+00:00",
+  "generated_at_utc": "2026-11-30T16:16:42.727855+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-30T15:14:18.750138+00:00",
+  "source_updated_at": "2026-11-30T16:16:42.293746+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -293,6 +296,7 @@
       "EUL/USD",
       "EVAA/USD",
       "FET/USD",
+      "FIDD/USD",
       "FIGHT/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -571,6 +575,17 @@
         "watch_only": true
       },
       "FET/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "FIDD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
