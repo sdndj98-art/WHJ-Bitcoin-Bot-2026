@@ -6,155 +6,155 @@
   "compounding_enabled": true,
   "sizing_mode": "SHARED_100USD_EQUITY_FRACTION",
   "initial_capital_usd": 100.0,
-  "updated_at": "2026-11-30T09:02:31.740864+00:00",
+  "updated_at": "2026-11-30T10:29:57.255613+00:00",
   "shared_portfolio": {
     "mode": "PAPER_ONLY",
     "live_trading_enabled": false,
     "initial_cash_usd": 100.0,
-    "cash_usd": 48.9898817508,
+    "cash_usd": 48.6854944851,
     "open_positions": [
       {
         "position_id": "btc-sma_trend",
         "strategy": "sma_trend",
         "asset": "BTC/USD",
         "units": 0.00016559501542368532,
-        "mark_price": 59492.2,
-        "market_value_usd": 9.851611776588971
+        "mark_price": 59205.4,
+        "market_value_usd": 9.804119126165459
       },
       {
         "position_id": "btc-ema_trend",
         "strategy": "ema_trend",
         "asset": "BTC/USD",
         "units": 0.0001666636843148066,
-        "mark_price": 59492.2,
-        "market_value_usd": 9.915189239993335
+        "mark_price": 59205.4,
+        "market_value_usd": 9.86739009533185
       },
       {
         "position_id": "multi-DRV_USD-ema50_200_regime",
         "strategy": "ema50_200_regime",
         "asset": "DRV/USD",
         "units": 6.003477252261859,
-        "mark_price": 0.37053,
-        "market_value_usd": 2.2244684262805867
+        "mark_price": 0.36924,
+        "market_value_usd": 2.216723940625169
       },
       {
         "position_id": "multi-LIGHTER_USD-ema50_200_regime",
         "strategy": "ema50_200_regime",
         "asset": "LIGHTER/USD",
         "units": 0.7549107561493495,
-        "mark_price": 2.832,
-        "market_value_usd": 2.137907261414958
+        "mark_price": 2.798,
+        "market_value_usd": 2.11224029570588
       },
       {
         "position_id": "multi-LTC_USD-ema50_200_regime",
         "strategy": "ema50_200_regime",
         "asset": "LTC/USD",
         "units": 0.04432193387679482,
-        "mark_price": 43.44,
-        "market_value_usd": 1.925344807607967
-      },
-      {
-        "position_id": "multi-CFG_USD-ema50_200_regime",
-        "strategy": "ema50_200_regime",
-        "asset": "CFG/USD",
-        "units": 24.132455339854147,
-        "mark_price": 0.0549,
-        "market_value_usd": 1.3248717981579925
+        "mark_price": 43.24,
+        "market_value_usd": 1.916480420832608
       },
       {
         "position_id": "multi-ICNT_USD-sma_trend",
         "strategy": "sma_trend",
         "asset": "ICNT/USD",
         "units": 6.250156316516164,
-        "mark_price": 0.3516,
-        "market_value_usd": 2.1975549608870835
+        "mark_price": 0.3608,
+        "market_value_usd": 2.255056398999032
       },
       {
         "position_id": "multi-PAXG_USD-ema50_200_regime",
         "strategy": "ema50_200_regime",
         "asset": "PAXG/USD",
         "units": 0.0005313098144697653,
-        "mark_price": 3641.74,
-        "market_value_usd": 1.9348922037471228
-      },
-      {
-        "position_id": "multi-JUP_USD-sma_trend",
-        "strategy": "sma_trend",
-        "asset": "JUP/USD",
-        "units": 7.256418699671179,
-        "mark_price": 0.2452,
-        "market_value_usd": 1.7792738651593731
+        "mark_price": 3638.4,
+        "market_value_usd": 1.933117628966794
       },
       {
         "position_id": "multi-HYPE_USD-sma_trend",
         "strategy": "sma_trend",
         "asset": "HYPE/USD",
         "units": 0.03042434502523581,
-        "mark_price": 66.47,
-        "market_value_usd": 2.022306213827424
+        "mark_price": 66.25,
+        "market_value_usd": 2.015612857921872
       },
       {
         "position_id": "multi-HYPE_USD-ema_trend",
         "strategy": "ema_trend",
         "asset": "HYPE/USD",
         "units": 0.025022613427027343,
-        "mark_price": 66.47,
-        "market_value_usd": 1.6632531144945075
+        "mark_price": 66.25,
+        "market_value_usd": 1.6577481395405615
       },
       {
         "position_id": "multi-BCH_USD-ema50_200_regime",
         "strategy": "ema50_200_regime",
         "asset": "BCH/USD",
         "units": 0.008873974292950476,
-        "mark_price": 210.86,
-        "market_value_usd": 1.8711662194115375
-      },
-      {
-        "position_id": "multi-ETH_USD-sma_trend",
-        "strategy": "sma_trend",
-        "asset": "ETH/USD",
-        "units": 0.0011762095894040385,
-        "mark_price": 1656.54,
-        "market_value_usd": 1.948438233231366
+        "mark_price": 209.65,
+        "market_value_usd": 1.8604287105170674
       },
       {
         "position_id": "multi-NIGHT_USD-ema50_200_regime",
         "strategy": "ema50_200_regime",
         "asset": "NIGHT/USD",
         "units": 36.03043396147779,
-        "mark_price": 0.05171,
-        "market_value_usd": 1.8631337401480166
+        "mark_price": 0.05055,
+        "market_value_usd": 1.8213384367527021
       },
       {
         "position_id": "multi-WLFI_USD-bollinger_mean_reversion",
         "strategy": "bollinger_mean_reversion",
         "asset": "WLFI/USD",
         "units": 145.3378847442663,
-        "mark_price": 0.0134,
-        "market_value_usd": 1.9475276555731684
-      },
-      {
-        "position_id": "multi-ADA_USD-ema_trend",
-        "strategy": "ema_trend",
-        "asset": "ADA/USD",
-        "units": 13.499144750560127,
-        "mark_price": 0.143905,
-        "market_value_usd": 1.9425944253293552
+        "mark_price": 0.0138,
+        "market_value_usd": 2.005662809470875
       },
       {
         "position_id": "multi-LIGHTER_USD-ema_trend",
         "strategy": "ema_trend",
         "asset": "LIGHTER/USD",
         "units": 0.6886228901956869,
-        "mark_price": 2.832,
-        "market_value_usd": 1.9501800250341852
+        "mark_price": 2.798,
+        "market_value_usd": 1.926766846767532
+      },
+      {
+        "position_id": "multi-ETH_USD-rsi_momentum",
+        "strategy": "rsi_momentum",
+        "asset": "ETH/USD",
+        "units": 0.0011801183865410587,
+        "mark_price": 1647.31,
+        "market_value_usd": 1.9440208193329513
+      },
+      {
+        "position_id": "multi-PEPE_USD-sma_trend",
+        "strategy": "sma_trend",
+        "asset": "PEPE/USD",
+        "units": 553976.698881497,
+        "mark_price": 3.509e-06,
+        "market_value_usd": 1.943904236375173
+      },
+      {
+        "position_id": "multi-JUP_USD-ema_trend",
+        "strategy": "ema_trend",
+        "asset": "JUP/USD",
+        "units": 7.995835707149456,
+        "mark_price": 0.2431,
+        "market_value_usd": 1.9437876604080329
+      },
+      {
+        "position_id": "multi-CFG_USD-bollinger_mean_reversion",
+        "strategy": "bollinger_mean_reversion",
+        "asset": "CFG/USD",
+        "units": 25.758875205453528,
+        "mark_price": 0.054,
+        "market_value_usd": 1.3909792610944904
       }
     ],
-    "market_value_usd": 48.42698865,
-    "equity_usd": 97.4168704,
-    "pnl_usd": -2.5831296,
-    "fees_paid_usd": 1.2391644488,
-    "closed_trades": 300,
+    "market_value_usd": 48.54247893,
+    "equity_usd": 97.22797341,
+    "pnl_usd": -2.77202659,
+    "fees_paid_usd": 1.2533268306,
+    "closed_trades": 304,
     "strategies_supported": [
       "sma_trend",
       "ema_trend",
@@ -165,8 +165,8 @@
       "rsi14_mean_reversion",
       "compound_momentum"
     ],
-    "gross_market_value_usd": 48.49971397,
-    "estimated_exit_costs_usd": 0.07272532
+    "gross_market_value_usd": 48.61537768,
+    "estimated_exit_costs_usd": 0.07289876
   },
   "btc": {
     "asset": "BTC",
@@ -222,17 +222,17 @@
     "account_scope": "SHARED_100USD_PAPER",
     "independent_ledger_enabled": false,
     "paper_execution_enabled": true,
-    "last_price_usd": 3680.350098,
-    "quote_timestamp": "2026-11-30T09:01:59Z",
-    "quote_age_seconds": -8.8,
+    "last_price_usd": 3680.370117,
+    "quote_timestamp": "2026-11-30T10:29:29Z",
+    "quote_age_seconds": -12.0,
     "history_interval": "1d",
     "source": "Gold-API spot + goldprice.dev daily bars",
     "bid_usd_oz": null,
     "ask_usd_oz": null,
     "execution_model": "Shared $100 paper wallet; daily candles; no live broker bid/ask or orders",
     "legacy_sleeve_active": false,
-    "shared_wallet_equity_usd": 97.4168704,
-    "shared_wallet_pnl_usd": -2.5831296,
+    "shared_wallet_equity_usd": 97.22797341,
+    "shared_wallet_pnl_usd": -2.77202659,
     "shared_wallet_open_positions": []
   },
   "strategies": [
@@ -534,10 +534,10 @@
         "paper_execution_enabled": true,
         "symbol": "XAUUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 3680.350098,
+        "last_price_usd": 3680.370117,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": -8.8,
-        "quote_timestamp": "2026-11-30T09:01:59Z",
+        "quote_age_seconds": -12.0,
+        "quote_timestamp": "2026-11-30T10:29:29Z",
         "history_interval": "1d",
         "closed_daily_bars": 21,
         "latest_closed_candle": 1795737600,
@@ -549,10 +549,10 @@
         "paper_execution_enabled": true,
         "symbol": "XAGUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 44.220001,
+        "last_price_usd": 44.173,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": -8.8,
-        "quote_timestamp": "2026-11-30T09:01:59Z",
+        "quote_age_seconds": -12.0,
+        "quote_timestamp": "2026-11-30T10:29:29Z",
         "history_interval": "1d",
         "closed_daily_bars": 21,
         "latest_closed_candle": 1795737600,
@@ -566,8 +566,8 @@
         "provider": "Gold-API public spot (approximately 30-second refresh)",
         "last_price_usd": 5.564974,
         "price_unit": "pound",
-        "quote_age_seconds": 27.3,
-        "quote_timestamp": "2026-11-30T09:02:02Z",
+        "quote_age_seconds": 22.5,
+        "quote_timestamp": "2026-11-30T10:29:32Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -579,10 +579,10 @@
         "paper_execution_enabled": false,
         "symbol": "XPTUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 1315.050049,
+        "last_price_usd": 1320.0,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": 26.3,
-        "quote_timestamp": "2026-11-30T09:02:03Z",
+        "quote_age_seconds": 22.5,
+        "quote_timestamp": "2026-11-30T10:29:32Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -594,10 +594,10 @@
         "paper_execution_enabled": false,
         "symbol": "XPDUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 892.5,
+        "last_price_usd": 897.0,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": 28.3,
-        "quote_timestamp": "2026-11-30T09:02:01Z",
+        "quote_age_seconds": 23.5,
+        "quote_timestamp": "2026-11-30T10:29:31Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -612,7 +612,6 @@
       "AAVE/USD",
       "ADA/USD",
       "AKE/USD",
-      "ALGO/USD",
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
@@ -652,6 +651,7 @@
       "QNT/USD",
       "SEI/USD",
       "SHIB/USD",
+      "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
       "SUI/USD",
@@ -676,148 +676,202 @@
     ],
     "markets_with_errors": {},
     "seeded_markets": [],
-    "processed_closed_candles": 1898,
+    "processed_closed_candles": 506,
     "events_this_run": [
       {
         "event": "CLOSE",
-        "market": "ADA/USD",
+        "market": "ETH/USD",
         "strategy": "sma_trend",
-        "timestamp": 1796025600,
-        "position_id": "multi-ADA_USD-sma_trend",
-        "asset": "ADA/USD",
-        "entry_price": 0.1445252265,
-        "exit_price": 0.1438330475,
-        "units": 13.408606474021672,
-        "gross_proceeds_usd": 1.9286007318867668,
-        "fees_usd": 0.0038664826195941157,
-        "pnl_usd": -0.013147638440175824
+        "timestamp": 1796029200,
+        "position_id": "multi-ETH_USD-sma_trend",
+        "asset": "ETH/USD",
+        "entry_price": 1661.220195,
+        "exit_price": 1646.486345,
+        "units": 0.0011762095894040385,
+        "gross_proceeds_usd": 1.936613027811806,
+        "fees_usd": 0.0038905561512824535,
+        "pnl_usd": -0.021220651810123125
       },
       {
         "event": "OPEN",
-        "market": "ADA/USD",
-        "strategy": "ema_trend",
-        "timestamp": 1796022000,
-        "position_id": "multi-ADA_USD-ema_trend",
-        "asset": "ADA/USD",
-        "units": 13.499144750560127,
-        "entry_price": 0.14435113949999998,
-        "entry_notional_usd": 1.9486169270187972,
-        "entry_fee_usd": 0.0019486169270187972,
-        "cash_usd": 48.9632801903
+        "market": "ETH/USD",
+        "strategy": "rsi_momentum",
+        "timestamp": 1796029200,
+        "position_id": "multi-ETH_USD-rsi_momentum",
+        "asset": "ETH/USD",
+        "units": 0.0011801183865410587,
+        "entry_price": 1648.1336549999999,
+        "entry_notional_usd": 1.9449928297426176,
+        "entry_fee_usd": 0.0019449928297426177,
+        "cash_usd": 48.977620343
       },
       {
         "event": "CLOSE",
-        "market": "LIGHTER/USD",
-        "strategy": "sma_trend",
-        "timestamp": 1796025600,
-        "position_id": "multi-LIGHTER_USD-sma_trend",
-        "asset": "LIGHTER/USD",
-        "entry_price": 2.7843915,
-        "exit_price": 2.830584,
-        "units": 0.6991236204810114,
-        "gross_proceeds_usd": 1.978928134155623,
-        "fees_usd": 0.0039255620004721775,
-        "pnl_usd": 0.02836870583859707
+        "market": "ADA/USD",
+        "strategy": "ema_trend",
+        "timestamp": 1796029200,
+        "position_id": "multi-ADA_USD-ema_trend",
+        "asset": "ADA/USD",
+        "entry_price": 0.14435113949999998,
+        "exit_price": 0.143254337,
+        "units": 13.499144750560127,
+        "gross_proceeds_usd": 1.9338110313085215,
+        "fees_usd": 0.0038824279583273185,
+        "pnl_usd": -0.018688323668603003
       },
       {
         "event": "OPEN",
-        "market": "LIGHTER/USD",
+        "market": "PEPE/USD",
+        "strategy": "sma_trend",
+        "timestamp": 1796029200,
+        "position_id": "multi-PEPE_USD-sma_trend",
+        "asset": "PEPE/USD",
+        "units": 553976.698881497,
+        "entry_price": 3.5107545e-06,
+        "entry_notional_usd": 1.9448761884933605,
+        "entry_fee_usd": 0.0019448761884933606,
+        "cash_usd": 48.9626764986
+      },
+      {
+        "event": "CLOSE",
+        "market": "JUP/USD",
+        "strategy": "sma_trend",
+        "timestamp": 1796029200,
+        "position_id": "multi-JUP_USD-sma_trend",
+        "asset": "JUP/USD",
+        "entry_price": 0.2505252,
+        "exit_price": 0.24297845,
+        "units": 7.256418699671179,
+        "gross_proceeds_usd": 1.7631533681971185,
+        "fees_usd": 0.0035810691142159805,
+        "pnl_usd": -0.0583434469359595
+      },
+      {
+        "event": "OPEN",
+        "market": "JUP/USD",
         "strategy": "ema_trend",
-        "timestamp": 1796022000,
-        "position_id": "multi-LIGHTER_USD-ema_trend",
-        "asset": "LIGHTER/USD",
-        "units": 0.6886228901956869,
-        "entry_price": 2.829414,
-        "entry_notional_usd": 1.9483992462401392,
-        "entry_fee_usd": 0.0019483992462401391,
-        "cash_usd": 48.9898817508
+        "timestamp": 1796029200,
+        "position_id": "multi-JUP_USD-ema_trend",
+        "asset": "JUP/USD",
+        "units": 7.995835707149456,
+        "entry_price": 0.24322155,
+        "entry_notional_usd": 1.9447595542382368,
+        "entry_fee_usd": 0.0019447595542382368,
+        "cash_usd": 48.7773623996
+      },
+      {
+        "event": "CLOSE",
+        "market": "CFG/USD",
+        "strategy": "ema50_200_regime",
+        "timestamp": 1796029200,
+        "position_id": "multi-CFG_USD-ema50_200_regime",
+        "asset": "CFG/USD",
+        "entry_price": 0.05772885,
+        "exit_price": 0.053973,
+        "units": 24.132455339854147,
+        "gross_proceeds_usd": 1.3025010120579479,
+        "fees_usd": 0.0026956399065040867,
+        "pnl_usd": -0.09333352229469516
+      },
+      {
+        "event": "OPEN",
+        "market": "CFG/USD",
+        "strategy": "bollinger_mean_reversion",
+        "timestamp": 1796029200,
+        "position_id": "multi-CFG_USD-bollinger_mean_reversion",
+        "asset": "CFG/USD",
+        "units": 25.758875205453528,
+        "entry_price": 0.054027,
+        "entry_notional_usd": 1.3916747507250378,
+        "entry_fee_usd": 0.0013916747507250378,
+        "cash_usd": 48.6854944851
       }
     ],
     "strategy_diagnostics": {
       "sma_trend": {
-        "candles_evaluated": 239,
-        "entry_signals": 115,
-        "exit_signals": 124,
-        "opened": 0,
-        "blocked": 105,
+        "candles_evaluated": 65,
+        "entry_signals": 26,
+        "exit_signals": 39,
+        "opened": 1,
+        "blocked": 23,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 105
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 23
         }
       },
       "ema_trend": {
-        "candles_evaluated": 237,
-        "entry_signals": 111,
-        "exit_signals": 126,
-        "opened": 2,
-        "blocked": 105,
+        "candles_evaluated": 63,
+        "entry_signals": 33,
+        "exit_signals": 30,
+        "opened": 1,
+        "blocked": 30,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 105
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 30
         }
       },
       "rsi_momentum": {
-        "candles_evaluated": 237,
-        "entry_signals": 74,
-        "exit_signals": 163,
-        "opened": 0,
-        "blocked": 74,
+        "candles_evaluated": 63,
+        "entry_signals": 30,
+        "exit_signals": 33,
+        "opened": 1,
+        "blocked": 29,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 74
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 29
         }
       },
       "sma200_regime": {
-        "candles_evaluated": 237,
-        "entry_signals": 45,
-        "exit_signals": 192,
+        "candles_evaluated": 63,
+        "entry_signals": 17,
+        "exit_signals": 46,
         "opened": 0,
-        "blocked": 45,
+        "blocked": 17,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 45
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 17
         }
       },
       "ema50_200_regime": {
-        "candles_evaluated": 237,
-        "entry_signals": 57,
-        "exit_signals": 180,
+        "candles_evaluated": 63,
+        "entry_signals": 29,
+        "exit_signals": 34,
         "opened": 0,
-        "blocked": 43,
+        "blocked": 23,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 43
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 23
         }
       },
       "bollinger_mean_reversion": {
-        "candles_evaluated": 237,
-        "entry_signals": 9,
+        "candles_evaluated": 63,
+        "entry_signals": 4,
         "exit_signals": 0,
-        "opened": 0,
-        "blocked": 9,
+        "opened": 1,
+        "blocked": 3,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 9
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 3
         }
       },
       "rsi14_mean_reversion": {
-        "candles_evaluated": 237,
-        "entry_signals": 15,
+        "candles_evaluated": 63,
+        "entry_signals": 6,
         "exit_signals": 0,
         "opened": 0,
-        "blocked": 15,
+        "blocked": 6,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 15
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 6
         }
       },
       "compound_momentum": {
-        "candles_evaluated": 237,
-        "entry_signals": 78,
-        "exit_signals": 140,
+        "candles_evaluated": 63,
+        "entry_signals": 20,
+        "exit_signals": 32,
         "opened": 0,
-        "blocked": 78,
+        "blocked": 20,
         "block_reasons": {
-          "MIN_TRADE_OR_INSUFFICIENT_CASH": 78
+          "MIN_TRADE_OR_INSUFFICIENT_CASH": 20
         }
       }
     },
     "daily_loss_paused": false,
     "drawdown_paused": false,
-    "drawdown_pct": 5.46,
+    "drawdown_pct": 5.6433,
     "max_open_positions": null,
     "trade_allocation_pct": 2.0,
     "live_orders_enabled": false,
