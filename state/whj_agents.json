@@ -12,7 +12,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BLESS/USD",
           "BNB/USD",
           "CC/USD",
@@ -46,6 +45,7 @@
           "QNT/USD",
           "SEI/USD",
           "SHIB/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "SUI/USD",
@@ -79,7 +79,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BLESS/USD",
           "BNB/USD",
           "CC/USD",
@@ -113,6 +112,7 @@
           "QNT/USD",
           "SEI/USD",
           "SHIB/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "SUI/USD",
@@ -145,7 +145,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BLESS/USD",
           "BNB/USD",
           "CC/USD",
@@ -179,6 +178,7 @@
           "QNT/USD",
           "SEI/USD",
           "SHIB/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "SUI/USD",
@@ -253,22 +253,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 296,
-        "equity_usd": 97.4192,
+        "equity_usd": 97.8262,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -2.5808,
-        "return_pct": -2.5808,
+        "pnl_usd": -2.1738,
+        "return_pct": -2.1738,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-30T02:36:25.764372+00:00",
+  "generated_at_utc": "2026-11-30T03:45:49.746841+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-30T02:36:25.424784+00:00",
+  "source_updated_at": "2026-11-30T03:45:49.380746+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -281,7 +281,6 @@
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
-      "BFI/USD",
       "BLESS/USD",
       "BNB/USD",
       "CC/USD",
@@ -315,6 +314,7 @@
       "QNT/USD",
       "SEI/USD",
       "SHIB/USD",
+      "SKY/USD",
       "SOFID/USD",
       "SOL/USD",
       "SUI/USD",
@@ -418,17 +418,6 @@
         "watch_only": true
       },
       "BCH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "BFI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -813,6 +802,17 @@
         "watch_only": true
       },
       "SHIB/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "SKY/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
