@@ -7,14 +7,12 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
-          "AKE/USD",
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
           "BNB/USD",
           "CC/USD",
-          "CFG/USD",
           "CRV/USD",
           "DOT/USD",
           "DRV/USD",
@@ -40,6 +38,7 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -75,14 +74,12 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AKE/USD",
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
           "BNB/USD",
           "CC/USD",
-          "CFG/USD",
           "CRV/USD",
           "DOT/USD",
           "DRV/USD",
@@ -108,6 +105,7 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -142,14 +140,12 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AKE/USD",
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
           "BNB/USD",
           "CC/USD",
-          "CFG/USD",
           "CRV/USD",
           "DOT/USD",
           "DRV/USD",
@@ -175,6 +171,7 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -255,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 319,
-        "equity_usd": 96.3833,
+        "closed_trades": 320,
+        "equity_usd": 96.7084,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.6167,
-        "return_pct": -3.6167,
+        "pnl_usd": -3.2916,
+        "return_pct": -3.2916,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-30T21:15:21.569046+00:00",
+  "generated_at_utc": "2026-11-30T22:14:26.998854+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-30T21:15:21.115335+00:00",
+  "source_updated_at": "2026-11-30T22:14:26.540991+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -279,14 +276,12 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
-      "AKE/USD",
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
       "BFI/USD",
       "BNB/USD",
       "CC/USD",
-      "CFG/USD",
       "CRV/USD",
       "DOT/USD",
       "DRV/USD",
@@ -312,6 +307,7 @@
       "NIGHT/USD",
       "ONDO/USD",
       "PAXG/USD",
+      "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
@@ -367,17 +363,6 @@
         "watch_only": true
       },
       "ADA/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "AKE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -465,17 +450,6 @@
         "watch_only": true
       },
       "CC/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "CFG/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -751,6 +725,17 @@
         "watch_only": true
       },
       "PAXG/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "PENGU/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
