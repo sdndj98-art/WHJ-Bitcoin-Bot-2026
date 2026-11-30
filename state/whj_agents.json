@@ -9,7 +9,6 @@
           "ADA/USD",
           "AKE/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
@@ -17,6 +16,7 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
+          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -40,7 +40,6 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -52,6 +51,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -77,7 +77,6 @@
           "ADA/USD",
           "AKE/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
@@ -85,6 +84,7 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
+          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -108,7 +108,6 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -120,6 +119,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -144,7 +144,6 @@
           "ADA/USD",
           "AKE/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BFI/USD",
@@ -152,6 +151,7 @@
           "CC/USD",
           "CFG/USD",
           "CRV/USD",
+          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -175,7 +175,6 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -187,6 +186,7 @@
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -255,23 +255,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 317,
-        "equity_usd": 96.1398,
+        "closed_trades": 319,
+        "equity_usd": 96.3833,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.8602,
-        "return_pct": -3.8602,
+        "pnl_usd": -3.6167,
+        "return_pct": -3.6167,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-30T20:25:14.130839+00:00",
+  "generated_at_utc": "2026-11-30T21:15:21.569046+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-30T20:25:13.778566+00:00",
+  "source_updated_at": "2026-11-30T21:15:21.115335+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -281,7 +281,6 @@
       "ADA/USD",
       "AKE/USD",
       "ARB/USD",
-      "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
       "BFI/USD",
@@ -289,6 +288,7 @@
       "CC/USD",
       "CFG/USD",
       "CRV/USD",
+      "DOT/USD",
       "DRV/USD",
       "ENA/USD",
       "ETH/USD",
@@ -312,7 +312,6 @@
       "NIGHT/USD",
       "ONDO/USD",
       "PAXG/USD",
-      "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
@@ -324,6 +323,7 @@
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
+      "TON/USD",
       "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
@@ -389,17 +389,6 @@
         "watch_only": true
       },
       "ARB/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ASTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -498,6 +487,17 @@
         "watch_only": true
       },
       "CRV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "DOT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -761,17 +761,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PENGU/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "PEPE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -883,6 +872,17 @@
         "watch_only": true
       },
       "TAO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
