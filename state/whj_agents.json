@@ -32,7 +32,6 @@
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -46,9 +45,10 @@
           "PUMP/USD",
           "QNT/USD",
           "RE/USD",
+          "RLUSD/USDT",
           "SEI/USD",
           "SKY/USD",
-          "SOFID/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -100,7 +100,6 @@
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -114,9 +113,10 @@
           "PUMP/USD",
           "QNT/USD",
           "RE/USD",
+          "RLUSD/USDT",
           "SEI/USD",
           "SKY/USD",
-          "SOFID/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -167,7 +167,6 @@
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KAS/USD",
           "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -181,9 +180,10 @@
           "PUMP/USD",
           "QNT/USD",
           "RE/USD",
+          "RLUSD/USDT",
           "SEI/USD",
           "SKY/USD",
-          "SOFID/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -256,22 +256,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 317,
-        "equity_usd": 96.4748,
+        "equity_usd": 96.6878,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.5252,
-        "return_pct": -3.5252,
+        "pnl_usd": -3.3122,
+        "return_pct": -3.3122,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-30T17:29:25.992795+00:00",
+  "generated_at_utc": "2026-11-30T18:23:20.440562+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-30T17:29:25.508170+00:00",
+  "source_updated_at": "2026-11-30T18:23:19.978049+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -304,7 +304,6 @@
       "ICP/USD",
       "INJ/USD",
       "JUP/USD",
-      "KAS/USD",
       "KNTQ/USD",
       "LIGHTER/USD",
       "LINK/USD",
@@ -318,9 +317,10 @@
       "PUMP/USD",
       "QNT/USD",
       "RE/USD",
+      "RLUSD/USDT",
       "SEI/USD",
       "SKY/USD",
-      "SOFID/USD",
+      "SOFID/USDT",
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
@@ -673,17 +673,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "KAS/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "KNTQ/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -827,6 +816,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "RLUSD/USDT": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "SEI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -849,7 +849,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "SOFID/USD": {
+      "SOFID/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
