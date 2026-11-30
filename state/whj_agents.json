@@ -11,7 +11,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BLESS/USD",
           "BNB/USD",
           "CC/USD",
@@ -37,12 +36,14 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
+          "ONDO/USD",
           "PAXG/USD",
           "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RE/USD",
           "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
@@ -64,7 +65,6 @@
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
-          "XPL/USD",
           "XRP/USD",
           "ZEC/USD",
           "ZRO/USD"
@@ -78,7 +78,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BLESS/USD",
           "BNB/USD",
           "CC/USD",
@@ -104,12 +103,14 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
+          "ONDO/USD",
           "PAXG/USD",
           "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RE/USD",
           "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
@@ -130,7 +131,6 @@
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
-          "XPL/USD",
           "XRP/USD",
           "ZEC/USD",
           "ZRO/USD"
@@ -144,7 +144,6 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BLESS/USD",
           "BNB/USD",
           "CC/USD",
@@ -170,12 +169,14 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
+          "ONDO/USD",
           "PAXG/USD",
           "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RE/USD",
           "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
@@ -196,7 +197,6 @@
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
-          "XPL/USD",
           "XRP/USD",
           "ZEC/USD",
           "ZRO/USD"
@@ -253,22 +253,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 306,
-        "equity_usd": 97.5072,
+        "equity_usd": 97.2602,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -2.4928,
-        "return_pct": -2.4928,
+        "pnl_usd": -2.7398,
+        "return_pct": -2.7398,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-30T11:36:00.737623+00:00",
+  "generated_at_utc": "2026-11-30T12:38:35.664784+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-30T11:36:00.256299+00:00",
+  "source_updated_at": "2026-11-30T12:38:35.180053+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -280,7 +280,6 @@
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
-      "BFI/USD",
       "BLESS/USD",
       "BNB/USD",
       "CC/USD",
@@ -306,12 +305,14 @@
       "MON/USD",
       "NEAR/USD",
       "NIGHT/USD",
+      "ONDO/USD",
       "PAXG/USD",
       "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
+      "RE/USD",
       "SEI/USD",
       "SHIB/USD",
       "SKY/USD",
@@ -332,7 +333,6 @@
       "XDG/USD",
       "XLM/USD",
       "XMR/USD",
-      "XPL/USD",
       "XRP/USD",
       "ZEC/USD",
       "ZRO/USD"
@@ -407,17 +407,6 @@
         "watch_only": true
       },
       "BCH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "BFI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -724,6 +713,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "ONDO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PAXG/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -780,6 +780,17 @@
         "watch_only": true
       },
       "QNT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "RE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -1012,17 +1023,6 @@
         "watch_only": true
       },
       "XMR/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "XPL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
