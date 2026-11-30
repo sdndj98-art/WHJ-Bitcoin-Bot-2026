@@ -26,6 +26,7 @@
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
+          "ICP/USD",
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
@@ -47,7 +48,6 @@
           "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
-          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -93,6 +93,7 @@
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
+          "ICP/USD",
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
@@ -114,7 +115,6 @@
           "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
-          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -159,6 +159,7 @@
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
+          "ICP/USD",
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
@@ -180,7 +181,6 @@
           "SEI/USD",
           "SHIB/USD",
           "SKY/USD",
-          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -252,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 306,
-        "equity_usd": 97.2602,
+        "closed_trades": 311,
+        "equity_usd": 96.7085,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -2.7398,
-        "return_pct": -2.7398,
+        "pnl_usd": -3.2915,
+        "return_pct": -3.2915,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-11-30T12:38:35.664784+00:00",
+  "generated_at_utc": "2026-11-30T14:01:29.096686+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-11-30T12:38:35.180053+00:00",
+  "source_updated_at": "2026-11-30T14:01:28.669571+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -295,6 +295,7 @@
       "HBAR/USD",
       "HYPE/USD",
       "ICNT/USD",
+      "ICP/USD",
       "INJ/USD",
       "JUP/USD",
       "KAS/USD",
@@ -316,7 +317,6 @@
       "SEI/USD",
       "SHIB/USD",
       "SKY/USD",
-      "SOFID/USDT",
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
@@ -603,6 +603,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "ICP/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "INJ/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -824,17 +835,6 @@
         "watch_only": true
       },
       "SKY/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "SOFID/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
