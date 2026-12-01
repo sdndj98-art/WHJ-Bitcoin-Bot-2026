@@ -467,6 +467,16 @@ def build_strategy_attribution(book, shared, strategy_state=None):
             "daily_loss_paused": detail["daily_loss_paused"],
             "paused_for_loss_streak": detail["paused_for_loss_streak"],
         })
+    attributed_equity = sum(row["equity_usd"] for row in strategy_rows)
+    attributed_pnl = sum(row["net_pnl_usd"] for row in strategy_rows)
+    attributed_fees = sum(row["fees_usd"] for row in strategy_rows)
+    for label, actual, expected in (
+        ("equity", attributed_equity, float(shared["equity_usd"])),
+        ("PnL", attributed_pnl, float(shared["pnl_usd"])),
+        ("fees", attributed_fees, float(shared["fees_paid_usd"])),
+    ):
+        if not math.isfinite(expected) or not math.isclose(actual, expected, rel_tol=0.0, abs_tol=1e-6):
+            raise ValueError("Per-strategy " + label + " does not reconcile to the shared wallet")
     return strategy_rows, by_strategy
 
 
