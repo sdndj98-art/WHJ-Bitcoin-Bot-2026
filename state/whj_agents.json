@@ -12,7 +12,6 @@
           "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BNB/USD",
           "CRV/USD",
           "DASH/USD",
@@ -33,6 +32,7 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
+          "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -78,7 +78,6 @@
           "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BNB/USD",
           "CRV/USD",
           "DASH/USD",
@@ -99,6 +98,7 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
+          "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -143,7 +143,6 @@
           "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BFI/USD",
           "BNB/USD",
           "CRV/USD",
           "DASH/USD",
@@ -164,6 +163,7 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
+          "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -249,23 +249,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 334,
-        "equity_usd": 97.004,
+        "closed_trades": 336,
+        "equity_usd": 98.0226,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -2.996,
-        "return_pct": -2.996,
+        "pnl_usd": -1.9774,
+        "return_pct": -1.9774,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-01T06:25:41.146036+00:00",
+  "generated_at_utc": "2026-12-01T08:59:45.238924+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-01T06:25:40.769056+00:00",
+  "source_updated_at": "2026-12-01T08:59:44.763112+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -278,7 +278,6 @@
       "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
-      "BFI/USD",
       "BNB/USD",
       "CRV/USD",
       "DASH/USD",
@@ -299,6 +298,7 @@
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
+      "MON/USD",
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
@@ -414,17 +414,6 @@
         "watch_only": true
       },
       "BCH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "BFI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -666,6 +655,17 @@
         "watch_only": true
       },
       "LTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "MON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
