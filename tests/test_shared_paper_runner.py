@@ -141,6 +141,14 @@ class SharedPaperRunnerTests(unittest.TestCase):
             self.assertEqual(details["sma_trend"]["equity_usd"], by_name["sma_trend"]["equity_usd"])
             self.assertIn("peak_strategy_equity_usd", state["sma_trend"])
 
+    def test_strategy_attribution_fails_closed_when_wallet_totals_do_not_reconcile(self):
+        with tempfile.TemporaryDirectory() as directory:
+            book = SharedPaperPortfolio(Path(directory) / "ledger.json", 100)
+            shared = book.snapshot({})
+            rows = [[i * 3600, 1, 1, 1, 100 + i, 0] for i in range(220)]
+            with self.assertRaisesRegex(ValueError, "does not reconcile"):
+                build_strategy_attribution(book, {**shared, "equity_usd": 99.0}, _new_strategy_state(rows))
+
     def test_btc_runner_marks_other_shared_assets_from_fresh_snapshot(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
