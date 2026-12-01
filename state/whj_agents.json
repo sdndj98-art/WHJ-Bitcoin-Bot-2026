@@ -39,7 +39,6 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -67,6 +66,7 @@
           "XRP/USD",
           "ZCHF/USD",
           "ZEC/USD",
+          "ZEUS/USD",
           "ZRO/USD"
         ],
         "markets": [
@@ -106,7 +106,6 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -133,6 +132,7 @@
           "XRP/USD",
           "ZCHF/USD",
           "ZEC/USD",
+          "ZEUS/USD",
           "ZRO/USD"
         ],
         "markets_scanned": [
@@ -172,7 +172,6 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -199,6 +198,7 @@
           "XRP/USD",
           "ZCHF/USD",
           "ZEC/USD",
+          "ZEUS/USD",
           "ZRO/USD"
         ],
         "shared_wallet": true
@@ -252,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 379,
-        "equity_usd": 97.0421,
+        "closed_trades": 384,
+        "equity_usd": 96.7649,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -2.9579,
-        "return_pct": -2.9579,
+        "pnl_usd": -3.2351,
+        "return_pct": -3.2351,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-01T19:14:57.889850+00:00",
+  "generated_at_utc": "2026-12-01T21:09:26.007362+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-01T19:14:57.417243+00:00",
+  "source_updated_at": "2026-12-01T21:09:25.576285+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -308,7 +308,6 @@
       "ONDO/USD",
       "PAXG/USD",
       "PEARL/USD",
-      "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
@@ -335,6 +334,7 @@
       "XRP/USD",
       "ZCHF/USD",
       "ZEC/USD",
+      "ZEUS/USD",
       "ZRO/USD"
     ],
     "paper_only": true,
@@ -746,17 +746,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PENGU/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "PEPE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -1045,6 +1034,17 @@
         "watch_only": true
       },
       "ZEC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ZEUS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
