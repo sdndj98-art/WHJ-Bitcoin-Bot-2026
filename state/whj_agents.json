@@ -14,14 +14,15 @@
           "BFI/USD",
           "BNB/USD",
           "CRV/USD",
+          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
-          "FIDD/USD",
           "FIGHT/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
@@ -36,7 +37,7 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
-          "PENGU/USD",
+          "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -80,14 +81,15 @@
           "BFI/USD",
           "BNB/USD",
           "CRV/USD",
+          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
-          "FIDD/USD",
           "FIGHT/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
@@ -102,7 +104,7 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
-          "PENGU/USD",
+          "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -145,14 +147,15 @@
           "BFI/USD",
           "BNB/USD",
           "CRV/USD",
+          "DASH/USD",
           "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
-          "FIDD/USD",
           "FIGHT/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICNT/USD",
@@ -167,7 +170,7 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PAXG/USD",
-          "PENGU/USD",
+          "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
@@ -249,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 326,
-        "equity_usd": 96.6133,
+        "closed_trades": 331,
+        "equity_usd": 96.773,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.3867,
-        "return_pct": -3.3867,
+        "pnl_usd": -3.227,
+        "return_pct": -3.227,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-01T02:06:17.667987+00:00",
+  "generated_at_utc": "2026-12-01T04:06:59.191904+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-01T02:06:17.194282+00:00",
+  "source_updated_at": "2026-12-01T04:06:58.742889+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -280,14 +283,15 @@
       "BFI/USD",
       "BNB/USD",
       "CRV/USD",
+      "DASH/USD",
       "DOT/USD",
       "DRV/USD",
       "ENA/USD",
       "ETH/USD",
       "EUL/USD",
       "EVAA/USD",
-      "FIDD/USD",
       "FIGHT/USD",
+      "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICNT/USD",
@@ -302,7 +306,7 @@
       "NIGHT/USD",
       "ONDO/USD",
       "PAXG/USD",
-      "PENGU/USD",
+      "PEARL/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
@@ -467,6 +471,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "DASH/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "DOT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -533,7 +548,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIDD/USD": {
+      "FIGHT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -544,7 +559,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIGHT/USD": {
+      "GRASS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -709,7 +724,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PENGU/USD": {
+      "PEARL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
