@@ -7,6 +7,7 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
@@ -25,11 +26,9 @@
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -65,6 +64,7 @@
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
+          "ZCHF/USD",
           "ZEC/USD",
           "ZRO/USD"
         ],
@@ -73,6 +73,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
@@ -91,11 +92,9 @@
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -130,6 +129,7 @@
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
+          "ZCHF/USD",
           "ZEC/USD",
           "ZRO/USD"
         ],
@@ -138,6 +138,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
@@ -156,11 +157,9 @@
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
-          "KNTQ/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -195,6 +194,7 @@
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
+          "ZCHF/USD",
           "ZEC/USD",
           "ZRO/USD"
         ],
@@ -249,23 +249,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 338,
-        "equity_usd": 97.7599,
+        "closed_trades": 339,
+        "equity_usd": 97.8156,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -2.2401,
-        "return_pct": -2.2401,
+        "pnl_usd": -2.1844,
+        "return_pct": -2.1844,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-01T13:18:56.806963+00:00",
+  "generated_at_utc": "2026-12-01T15:38:28.846514+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-01T13:18:56.245774+00:00",
+  "source_updated_at": "2026-12-01T15:38:28.472390+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,6 +273,7 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
+      "AERO/USD",
       "AKE/USD",
       "ALGO/USD",
       "ARB/USD",
@@ -291,11 +292,9 @@
       "FIGHT/USD",
       "HBAR/USD",
       "HYPE/USD",
-      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "JUP/USD",
-      "KNTQ/USD",
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
@@ -330,6 +329,7 @@
       "XLM/USD",
       "XMR/USDT",
       "XRP/USD",
+      "ZCHF/USD",
       "ZEC/USD",
       "ZRO/USD"
     ],
@@ -359,6 +359,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AERO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -588,17 +599,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "ICNT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "ICP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -622,17 +622,6 @@
         "watch_only": true
       },
       "JUP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "KNTQ/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -1019,6 +1008,17 @@
         "watch_only": true
       },
       "XRP/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ZCHF/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
