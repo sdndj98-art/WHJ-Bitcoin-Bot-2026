@@ -11,10 +11,10 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
-          "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DOT/USD",
@@ -78,10 +78,10 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
-          "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DOT/USD",
@@ -144,10 +144,10 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
-          "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DOT/USD",
@@ -252,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 384,
-        "equity_usd": 96.7649,
+        "closed_trades": 386,
+        "equity_usd": 96.7094,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.2351,
-        "return_pct": -3.2351,
+        "pnl_usd": -3.2906,
+        "return_pct": -3.2906,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-01T21:09:26.007362+00:00",
+  "generated_at_utc": "2026-12-01T22:49:00.973457+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-01T21:09:25.576285+00:00",
+  "source_updated_at": "2026-12-01T22:49:00.439860+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -280,10 +280,10 @@
       "AKE/USD",
       "ALGO/USD",
       "ARB/USD",
+      "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
-      "CC/USD",
       "CRV/USD",
       "DASH/USD",
       "DOT/USD",
@@ -417,6 +417,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "ASTER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "AVAX/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -461,17 +472,6 @@
         "strategy_signal": "HOLD"
       },
       "BTC/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "CC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
