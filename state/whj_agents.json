@@ -11,7 +11,6 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -56,6 +55,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
           "XAUT/USD",
@@ -78,7 +78,6 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -123,6 +122,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
           "XAUT/USD",
@@ -144,7 +144,6 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -189,6 +188,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
           "XAUT/USD",
@@ -252,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 405,
-        "equity_usd": 96.1691,
+        "closed_trades": 407,
+        "equity_usd": 95.8389,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.8309,
-        "return_pct": -3.8309,
+        "pnl_usd": -4.1611,
+        "return_pct": -4.1611,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-02T00:27:27.069922+00:00",
+  "generated_at_utc": "2026-12-02T02:49:43.892550+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-02T00:27:26.754231+00:00",
+  "source_updated_at": "2026-12-02T02:49:43.373534+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -280,7 +280,6 @@
       "AKE/USD",
       "ALGO/USD",
       "ARB/USD",
-      "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
@@ -325,6 +324,7 @@
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
+      "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
       "XAUT/USD",
@@ -407,17 +407,6 @@
         "watch_only": true
       },
       "ARB/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ASTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -923,6 +912,17 @@
         "watch_only": true
       },
       "VVV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "WLD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
