@@ -8,7 +8,6 @@
           "AAVE/USD",
           "ADA/USD",
           "AKE/USD",
-          "ALGO/USD",
           "ARB/USD",
           "ATOM/USD",
           "AVAX/USD",
@@ -24,6 +23,7 @@
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
+          "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -45,6 +45,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -63,7 +64,6 @@
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
-          "ZCHF/USD",
           "ZEC/USD",
           "ZEUS/USD",
           "ZRO/USD"
@@ -74,7 +74,6 @@
           "AAVE/USD",
           "ADA/USD",
           "AKE/USD",
-          "ALGO/USD",
           "ARB/USD",
           "ATOM/USD",
           "AVAX/USD",
@@ -90,6 +89,7 @@
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
+          "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -111,6 +111,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -128,7 +129,6 @@
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
-          "ZCHF/USD",
           "ZEC/USD",
           "ZEUS/USD",
           "ZRO/USD"
@@ -139,7 +139,6 @@
           "AAVE/USD",
           "ADA/USD",
           "AKE/USD",
-          "ALGO/USD",
           "ARB/USD",
           "ATOM/USD",
           "AVAX/USD",
@@ -155,6 +154,7 @@
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
+          "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -176,6 +176,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "SUI/USD",
           "TAO/USD",
@@ -193,7 +194,6 @@
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
-          "ZCHF/USD",
           "ZEC/USD",
           "ZEUS/USD",
           "ZRO/USD"
@@ -249,23 +249,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 427,
-        "equity_usd": 95.1089,
+        "closed_trades": 432,
+        "equity_usd": 94.5798,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -4.8911,
-        "return_pct": -4.8911,
+        "pnl_usd": -5.4202,
+        "return_pct": -5.4202,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-02T13:44:19.777077+00:00",
+  "generated_at_utc": "2026-12-02T15:57:29.284423+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-02T13:44:19.398834+00:00",
+  "source_updated_at": "2026-12-02T15:57:28.715689+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -274,7 +274,6 @@
       "AAVE/USD",
       "ADA/USD",
       "AKE/USD",
-      "ALGO/USD",
       "ARB/USD",
       "ATOM/USD",
       "AVAX/USD",
@@ -290,6 +289,7 @@
       "ETH/USD",
       "EUL/USD",
       "EVAA/USD",
+      "FARTCOIN/USD",
       "FET/USD",
       "FIGHT/USD",
       "HBAR/USD",
@@ -311,6 +311,7 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
+      "SOFID/USDT",
       "SOL/USD",
       "SUI/USD",
       "TAO/USD",
@@ -328,7 +329,6 @@
       "XLM/USD",
       "XMR/USDT",
       "XRP/USD",
-      "ZCHF/USD",
       "ZEC/USD",
       "ZEUS/USD",
       "ZRO/USD"
@@ -370,17 +370,6 @@
         "watch_only": true
       },
       "AKE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ALGO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -567,6 +556,17 @@
         "watch_only": true
       },
       "EVAA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "FARTCOIN/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -808,6 +808,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "SOFID/USDT": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "SOL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -997,17 +1008,6 @@
         "watch_only": true
       },
       "XRP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ZCHF/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
