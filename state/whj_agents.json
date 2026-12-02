@@ -11,13 +11,12 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
           "CC/USD",
-          "CRV/USD",
           "DASH/USD",
-          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -26,6 +25,7 @@
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
@@ -35,7 +35,6 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
-          "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
@@ -78,13 +77,12 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
           "CC/USD",
-          "CRV/USD",
           "DASH/USD",
-          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -93,6 +91,7 @@
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
@@ -102,7 +101,6 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
-          "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
@@ -144,13 +142,12 @@
           "AKE/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ATOM/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
           "CC/USD",
-          "CRV/USD",
           "DASH/USD",
-          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -159,6 +156,7 @@
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "JUP/USD",
@@ -168,7 +166,6 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
-          "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
@@ -252,23 +249,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 407,
-        "equity_usd": 95.8389,
+        "closed_trades": 412,
+        "equity_usd": 95.7858,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -4.1611,
-        "return_pct": -4.1611,
+        "pnl_usd": -4.2142,
+        "return_pct": -4.2142,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-02T02:49:43.892550+00:00",
+  "generated_at_utc": "2026-12-02T04:53:53.705707+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-02T02:49:43.373534+00:00",
+  "source_updated_at": "2026-12-02T04:53:53.373444+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -280,13 +277,12 @@
       "AKE/USD",
       "ALGO/USD",
       "ARB/USD",
+      "ATOM/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
       "CC/USD",
-      "CRV/USD",
       "DASH/USD",
-      "DOT/USD",
       "DRV/USD",
       "ENA/USD",
       "ETH/USD",
@@ -295,6 +291,7 @@
       "FIGHT/USD",
       "HBAR/USD",
       "HYPE/USD",
+      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "JUP/USD",
@@ -304,7 +301,6 @@
       "MON/USD",
       "NEAR/USD",
       "NIGHT/USD",
-      "ONDO/USD",
       "PAXG/USD",
       "PEARL/USD",
       "PEPE/USD",
@@ -417,6 +413,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "ATOM/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "AVAX/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -482,29 +489,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "CRV/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "DASH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "DOT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -593,6 +578,17 @@
         "watch_only": true
       },
       "HYPE/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -692,17 +688,6 @@
         "watch_only": true
       },
       "NIGHT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ONDO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
