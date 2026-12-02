@@ -15,6 +15,7 @@
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
+          "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DOT/USD",
@@ -23,7 +24,6 @@
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
-          "FARTCOIN/USD",
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -44,7 +44,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
-          "RLUSD/USD",
+          "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -82,6 +82,7 @@
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
+          "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DOT/USD",
@@ -90,7 +91,6 @@
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
-          "FARTCOIN/USD",
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -111,7 +111,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
-          "RLUSD/USD",
+          "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -148,6 +148,7 @@
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
+          "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DOT/USD",
@@ -156,7 +157,6 @@
           "ETH/USD",
           "EUL/USD",
           "EVAA/USD",
-          "FARTCOIN/USD",
           "FIGHT/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -177,7 +177,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
-          "RLUSD/USD",
+          "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
@@ -252,23 +252,23 @@
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
-        "closed_trades": 386,
-        "equity_usd": 96.7094,
+        "closed_trades": 405,
+        "equity_usd": 96.1691,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -3.2906,
-        "return_pct": -3.2906,
+        "pnl_usd": -3.8309,
+        "return_pct": -3.8309,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-01T22:49:00.973457+00:00",
+  "generated_at_utc": "2026-12-02T00:27:27.069922+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-01T22:49:00.439860+00:00",
+  "source_updated_at": "2026-12-02T00:27:26.754231+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -284,6 +284,7 @@
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
+      "CC/USD",
       "CRV/USD",
       "DASH/USD",
       "DOT/USD",
@@ -292,7 +293,6 @@
       "ETH/USD",
       "EUL/USD",
       "EVAA/USD",
-      "FARTCOIN/USD",
       "FIGHT/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -313,7 +313,7 @@
       "PUMP/USD",
       "QNT/USD",
       "RIVER/USD",
-      "RLUSD/USD",
+      "RLUSD/USDT",
       "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
@@ -482,6 +482,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "CC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "CRV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -560,17 +571,6 @@
         "watch_only": true
       },
       "EVAA/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FARTCOIN/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -801,7 +801,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "RLUSD/USD": {
+      "RLUSD/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
