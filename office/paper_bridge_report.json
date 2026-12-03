@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T22:14:35+00:00",
+  "generated_at_utc": "2026-12-03T23:57:10+00:00",
   "status": "CONNECTED",
   "bridge_mode": "READ_ONLY_PAPER_AUDIT",
   "paper_only": true,
   "live_trading_enabled": false,
   "orders_submitted": false,
-  "source_workflow_run_id": "47215067392",
+  "source_workflow_run_id": "47231831784",
   "six_agent_office": {
     "status": "PAPER_RUNNING",
     "portfolio_decision": "UNKNOWN",
@@ -19,50 +19,47 @@
       "LOGGER",
       "EQUITY"
     ],
-    "generated_at_utc": "2026-12-03T22:14:35.326459+00:00"
+    "generated_at_utc": "2026-12-03T23:57:10.170973+00:00"
   },
   "shared_wallet": {
     "initial_capital_usd": 100.0,
     "cash_usd": 83.4902469263,
     "open_positions": 1,
     "closed_trades": 494,
-    "equity_usd": 92.9135,
-    "pnl_usd": -7.0865,
-    "return_pct": -7.0865
+    "equity_usd": 92.9124,
+    "pnl_usd": -7.0876,
+    "return_pct": -7.0876
   },
   "multi_asset_engine": {
     "status": "PAPER_ONLY",
     "markets_scanned": 63,
     "markets_with_errors": 0,
-    "processed_closed_candles": 1074,
+    "processed_closed_candles": 498,
     "events_this_run": 0,
-    "strategy_entry_signals": 177,
+    "strategy_entry_signals": 127,
     "positions_opened_this_run": 0,
-    "entries_blocked_by_guards": 177,
+    "entries_blocked_by_guards": 127,
     "block_reasons": {
       "sma_trend": {
-        "RISK_PAUSED": 51
+        "RISK_PAUSED": 43
       },
       "ema_trend": {
-        "RISK_PAUSED": 23
-      },
-      "rsi_momentum": {
-        "RISK_PAUSED": 30
-      },
-      "sma200_regime": {
         "RISK_PAUSED": 13
       },
-      "ema50_200_regime": {
-        "RISK_PAUSED": 33
+      "rsi_momentum": {
+        "RISK_PAUSED": 35
       },
-      "bollinger_mean_reversion": {
-        "RISK_PAUSED": 5
+      "sma200_regime": {
+        "RISK_PAUSED": 8
+      },
+      "ema50_200_regime": {
+        "RISK_PAUSED": 17
       },
       "rsi14_mean_reversion": {
-        "RISK_PAUSED": 7
+        "RISK_PAUSED": 1
       },
       "compound_momentum": {
-        "RISK_PAUSED": 15
+        "RISK_PAUSED": 10
       }
     }
   },

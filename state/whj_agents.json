@@ -7,6 +7,7 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -24,7 +25,6 @@
           "ETHFI/USD",
           "EVAA/USD",
           "FARTCOIN/USD",
-          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -73,6 +73,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -90,7 +91,6 @@
           "ETHFI/USD",
           "EVAA/USD",
           "FARTCOIN/USD",
-          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -138,6 +138,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -155,7 +156,6 @@
           "ETHFI/USD",
           "EVAA/USD",
           "FARTCOIN/USD",
-          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -250,22 +250,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 494,
-        "equity_usd": 92.9135,
+        "equity_usd": 92.9124,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.0865,
-        "return_pct": -7.0865,
+        "pnl_usd": -7.0876,
+        "return_pct": -7.0876,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-03T22:14:35.326459+00:00",
+  "generated_at_utc": "2026-12-03T23:57:10.170973+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-03T22:14:34.734834+00:00",
+  "source_updated_at": "2026-12-03T23:57:09.854201+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,6 +273,7 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
+      "AERO/USD",
       "ALGO/USD",
       "ARB/USD",
       "ASTER/USD",
@@ -290,7 +291,6 @@
       "ETHFI/USD",
       "EVAA/USD",
       "FARTCOIN/USD",
-      "FET/USD",
       "FIDD/USD",
       "FIGHT/USD",
       "HBAR/USD",
@@ -359,6 +359,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AERO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -567,17 +578,6 @@
         "watch_only": true
       },
       "FARTCOIN/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FET/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
