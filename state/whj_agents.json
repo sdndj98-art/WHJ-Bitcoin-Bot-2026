@@ -18,7 +18,6 @@
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
-          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -58,6 +57,7 @@
           "USELESS/USD",
           "VVV/USD",
           "WBTC/USD",
+          "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
           "XAUUSD",
@@ -84,7 +84,6 @@
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
-          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -124,6 +123,7 @@
           "USELESS/USD",
           "VVV/USD",
           "WBTC/USD",
+          "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
           "XDG/USD",
@@ -149,7 +149,6 @@
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
-          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -189,6 +188,7 @@
           "USELESS/USD",
           "VVV/USD",
           "WBTC/USD",
+          "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
           "XDG/USD",
@@ -238,34 +238,34 @@
       "status": "PAPER_READY"
     },
     {
-      "detail": "Found trade events in the portfolio snapshot.",
+      "detail": "Logger is online; no new trade events were generated in this cycle.",
       "metrics": {
         "logger_ready": true,
-        "new_trade_events": 2
+        "new_trade_events": 0
       },
       "name": "LOGGER",
-      "status": "RECORDS_AVAILABLE"
+      "status": "READY_NO_EVENTS"
     },
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 494,
-        "equity_usd": 93.084,
+        "equity_usd": 92.7568,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -6.916,
-        "return_pct": -6.916,
+        "pnl_usd": -7.2432,
+        "return_pct": -7.2432,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-03T16:17:25.359531+00:00",
+  "generated_at_utc": "2026-12-03T18:25:02.268331+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-03T16:17:24.942246+00:00",
+  "source_updated_at": "2026-12-03T18:25:01.838993+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -284,7 +284,6 @@
       "CRV/USD",
       "DASH/USD",
       "DGAI/USD",
-      "DOT/USD",
       "DRV/USD",
       "ENA/USD",
       "ETH/USD",
@@ -324,6 +323,7 @@
       "USELESS/USD",
       "VVV/USD",
       "WBTC/USD",
+      "WLD/USD",
       "XAGUSD",
       "XAUT/USD",
       "XDG/USD",
@@ -501,17 +501,6 @@
         "watch_only": true
       },
       "DGAI/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "DOT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -941,6 +930,17 @@
         "watch_only": true
       },
       "WBTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "WLD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
