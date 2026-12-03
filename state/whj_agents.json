@@ -12,12 +12,12 @@
           "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BILL/USD",
           "BNB/USD",
           "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
+          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -45,7 +45,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "RLUSD/USDT",
+          "RLUSD/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -78,12 +78,12 @@
           "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BILL/USD",
           "BNB/USD",
           "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
+          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -111,7 +111,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "RLUSD/USDT",
+          "RLUSD/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -143,12 +143,12 @@
           "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
-          "BILL/USD",
           "BNB/USD",
           "CC/USD",
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
+          "DOT/USD",
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
@@ -176,7 +176,7 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
-          "RLUSD/USDT",
+          "RLUSD/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -250,22 +250,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 494,
-        "equity_usd": 92.7568,
+        "equity_usd": 92.4969,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.2432,
-        "return_pct": -7.2432,
+        "pnl_usd": -7.5031,
+        "return_pct": -7.5031,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-03T18:25:02.268331+00:00",
+  "generated_at_utc": "2026-12-03T20:30:17.567312+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-03T18:25:01.838993+00:00",
+  "source_updated_at": "2026-12-03T20:30:17.180696+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -278,12 +278,12 @@
       "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
-      "BILL/USD",
       "BNB/USD",
       "CC/USD",
       "CRV/USD",
       "DASH/USD",
       "DGAI/USD",
+      "DOT/USD",
       "DRV/USD",
       "ENA/USD",
       "ETH/USD",
@@ -311,7 +311,7 @@
       "PUMP/USD",
       "QNT/USD",
       "RENDER/USD",
-      "RLUSD/USDT",
+      "RLUSD/USD",
       "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
@@ -424,17 +424,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "BILL/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "BNB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -501,6 +490,17 @@
         "watch_only": true
       },
       "DGAI/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "DOT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -808,7 +808,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "RLUSD/USDT": {
+      "RLUSD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
