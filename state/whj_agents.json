@@ -23,10 +23,9 @@
           "ENA/USD",
           "ETH/USD",
           "EVAA/USD",
+          "FARTCOIN/USD",
           "FET/USD",
-          "FIDD/USD",
           "FIGHT/USD",
-          "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -44,6 +43,7 @@
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "RLUSD/USDT",
           "SOFID/USDT",
@@ -89,10 +89,9 @@
           "ENA/USD",
           "ETH/USD",
           "EVAA/USD",
+          "FARTCOIN/USD",
           "FET/USD",
-          "FIDD/USD",
           "FIGHT/USD",
-          "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -110,6 +109,7 @@
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "RLUSD/USDT",
           "SOFID/USDT",
@@ -154,10 +154,9 @@
           "ENA/USD",
           "ETH/USD",
           "EVAA/USD",
+          "FARTCOIN/USD",
           "FET/USD",
-          "FIDD/USD",
           "FIGHT/USD",
-          "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -175,6 +174,7 @@
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "RLUSD/USDT",
           "SOFID/USDT",
@@ -250,22 +250,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 493,
-        "equity_usd": 92.8053,
+        "equity_usd": 92.5884,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.1947,
-        "return_pct": -7.1947,
+        "pnl_usd": -7.4116,
+        "return_pct": -7.4116,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-03T11:49:02.109440+00:00",
+  "generated_at_utc": "2026-12-03T13:48:34.855786+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-03T11:49:01.518144+00:00",
+  "source_updated_at": "2026-12-03T13:48:34.449773+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -289,10 +289,9 @@
       "ENA/USD",
       "ETH/USD",
       "EVAA/USD",
+      "FARTCOIN/USD",
       "FET/USD",
-      "FIDD/USD",
       "FIGHT/USD",
-      "FIL/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICP/USD",
@@ -310,6 +309,7 @@
       "PEPE/USD",
       "PUMP/USD",
       "QNT/USD",
+      "RENDER/USD",
       "RIVER/USD",
       "RLUSD/USDT",
       "SOFID/USDT",
@@ -467,6 +467,17 @@
         ],
         "strategy_signal": "HOLD"
       },
+      "BTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "CC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -555,6 +566,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "FARTCOIN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "FET/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -566,29 +588,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIDD/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "FIGHT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FIL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -776,6 +776,17 @@
         "watch_only": true
       },
       "QNT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "RENDER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
