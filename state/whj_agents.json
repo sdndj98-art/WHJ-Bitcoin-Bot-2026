@@ -37,7 +37,6 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -55,6 +54,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -103,7 +103,6 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -121,6 +120,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -168,7 +168,6 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -186,6 +185,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T21:19:45.292507+00:00",
+  "generated_at_utc": "2026-12-04T22:17:02.247240+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T21:19:44.949794+00:00",
+  "source_updated_at": "2026-12-04T22:17:01.815053+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -303,7 +303,6 @@
       "ONDO/USD",
       "OP/USD",
       "PAXG/USD",
-      "PENGU/USD",
       "PEPE/USD",
       "PUMP/USD",
       "QNT/USD",
@@ -321,6 +320,7 @@
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
+      "WBTC/USD",
       "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
@@ -709,17 +709,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PENGU/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "PEPE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -897,6 +886,17 @@
         "watch_only": true
       },
       "VVV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "WBTC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
