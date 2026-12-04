@@ -35,7 +35,6 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
           "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
@@ -52,6 +51,7 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -101,7 +101,6 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
           "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
@@ -118,6 +117,7 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -166,7 +166,6 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
           "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
@@ -183,6 +182,7 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T10:38:36.458777+00:00",
+  "generated_at_utc": "2026-12-04T11:40:21.875476+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T10:38:36.090177+00:00",
+  "source_updated_at": "2026-12-04T11:40:21.398235+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -301,7 +301,6 @@
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
-      "MON/USD",
       "MORPHO/USD",
       "NEAR/USD",
       "NIGHT/USD",
@@ -318,6 +317,7 @@
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
+      "TON/USD",
       "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
@@ -687,17 +687,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "MON/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "MORPHO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -864,6 +853,17 @@
         "watch_only": true
       },
       "TAO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
