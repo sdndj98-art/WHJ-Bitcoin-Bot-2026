@@ -21,7 +21,6 @@
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
-          "ETHFI/USD",
           "EVAA/USD",
           "FET/USD",
           "FIDD/USD",
@@ -42,6 +41,7 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -87,7 +87,6 @@
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
-          "ETHFI/USD",
           "EVAA/USD",
           "FET/USD",
           "FIDD/USD",
@@ -108,6 +107,7 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -152,7 +152,6 @@
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
-          "ETHFI/USD",
           "EVAA/USD",
           "FET/USD",
           "FIDD/USD",
@@ -173,6 +172,7 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T12:46:45.543089+00:00",
+  "generated_at_utc": "2026-12-04T14:02:47.867941+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T12:46:44.957847+00:00",
+  "source_updated_at": "2026-12-04T14:02:47.418690+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -287,7 +287,6 @@
       "DRV/USD",
       "ENA/USD",
       "ETH/USD",
-      "ETHFI/USD",
       "EVAA/USD",
       "FET/USD",
       "FIDD/USD",
@@ -308,6 +307,7 @@
       "ONDO/USD",
       "PAXG/USD",
       "PEARL/USD",
+      "PENGU/USD",
       "PEPE/USD",
       "PUMP/USD",
       "QNT/USD",
@@ -533,17 +533,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "ETHFI/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "EVAA/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -754,6 +743,17 @@
         "watch_only": true
       },
       "PEARL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "PENGU/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
