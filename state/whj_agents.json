@@ -22,7 +22,6 @@
           "ENA/USD",
           "ETH/USD",
           "EVAA/USD",
-          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "FIL/USD",
@@ -34,11 +33,10 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
-          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -58,9 +56,11 @@
           "USELESS/USD",
           "VVV/USD",
           "WLD/USD",
+          "WLFI/USD",
           "XAGUSD",
           "XAUT/USD",
           "XAUUSD",
+          "XDC/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -88,7 +88,6 @@
           "ENA/USD",
           "ETH/USD",
           "EVAA/USD",
-          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "FIL/USD",
@@ -100,11 +99,10 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
-          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -124,8 +122,10 @@
           "USELESS/USD",
           "VVV/USD",
           "WLD/USD",
+          "WLFI/USD",
           "XAGUSD",
           "XAUT/USD",
+          "XDC/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -153,7 +153,6 @@
           "ENA/USD",
           "ETH/USD",
           "EVAA/USD",
-          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "FIL/USD",
@@ -165,11 +164,10 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
-          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -189,8 +187,10 @@
           "USELESS/USD",
           "VVV/USD",
           "WLD/USD",
+          "WLFI/USD",
           "XAGUSD",
           "XAUT/USD",
+          "XDC/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T14:02:47.867941+00:00",
+  "generated_at_utc": "2026-12-04T15:16:25.246956+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T14:02:47.418690+00:00",
+  "source_updated_at": "2026-12-04T15:16:24.886533+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -288,7 +288,6 @@
       "ENA/USD",
       "ETH/USD",
       "EVAA/USD",
-      "FET/USD",
       "FIDD/USD",
       "FIGHT/USD",
       "FIL/USD",
@@ -300,11 +299,10 @@
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
-      "MON/USD",
-      "MORPHO/USD",
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
+      "OP/USD",
       "PAXG/USD",
       "PEARL/USD",
       "PENGU/USD",
@@ -324,8 +322,10 @@
       "USELESS/USD",
       "VVV/USD",
       "WLD/USD",
+      "WLFI/USD",
       "XAGUSD",
       "XAUT/USD",
+      "XDC/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
@@ -544,17 +544,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FET/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "FIDD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -676,28 +665,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "MON/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "MORPHO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "NEAR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -721,6 +688,17 @@
         "watch_only": true
       },
       "ONDO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "OP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -940,6 +918,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "WLFI/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "XAGUSD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -973,6 +962,17 @@
           "POSITION_SIZE_INVALID"
         ],
         "strategy_signal": "HOLD"
+      },
+      "XDC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
       },
       "XDG/USD": {
         "approved_by_consensus": false,

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T14:02:48+00:00",
+  "generated_at_utc": "2026-12-04T15:16:25+00:00",
   "status": "CONNECTED",
   "bridge_mode": "READ_ONLY_PAPER_AUDIT",
   "paper_only": true,
   "live_trading_enabled": false,
   "orders_submitted": false,
-  "source_workflow_run_id": "47349623089",
+  "source_workflow_run_id": "47362786357",
   "six_agent_office": {
     "status": "PAPER_RUNNING",
     "portfolio_decision": "UNKNOWN",
@@ -19,7 +19,7 @@
       "LOGGER",
       "EQUITY"
     ],
-    "generated_at_utc": "2026-12-04T14:02:47.867941+00:00"
+    "generated_at_utc": "2026-12-04T15:16:25.246956+00:00"
   },
   "shared_wallet": {
     "initial_capital_usd": 100.0,
@@ -34,35 +34,35 @@
     "status": "PAPER_ONLY",
     "markets_scanned": 62,
     "markets_with_errors": 0,
-    "processed_closed_candles": 1482,
+    "processed_closed_candles": 1642,
     "events_this_run": 0,
-    "strategy_entry_signals": 210,
+    "strategy_entry_signals": 334,
     "positions_opened_this_run": 0,
-    "entries_blocked_by_guards": 210,
+    "entries_blocked_by_guards": 334,
     "block_reasons": {
       "sma_trend": {
-        "RISK_PAUSED": 34
+        "RISK_PAUSED": 61
       },
       "ema_trend": {
-        "RISK_PAUSED": 24
-      },
-      "rsi_momentum": {
-        "RISK_PAUSED": 17
-      },
-      "sma200_regime": {
-        "RISK_PAUSED": 10
-      },
-      "ema50_200_regime": {
-        "RISK_PAUSED": 50
-      },
-      "bollinger_mean_reversion": {
-        "RISK_PAUSED": 12
-      },
-      "rsi14_mean_reversion": {
         "RISK_PAUSED": 55
       },
+      "rsi_momentum": {
+        "RISK_PAUSED": 42
+      },
+      "sma200_regime": {
+        "RISK_PAUSED": 30
+      },
+      "ema50_200_regime": {
+        "RISK_PAUSED": 56
+      },
+      "bollinger_mean_reversion": {
+        "RISK_PAUSED": 21
+      },
+      "rsi14_mean_reversion": {
+        "RISK_PAUSED": 42
+      },
       "compound_momentum": {
-        "RISK_PAUSED": 8
+        "RISK_PAUSED": 27
       }
     }
   },
