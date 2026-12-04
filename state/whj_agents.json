@@ -9,7 +9,6 @@
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -21,6 +20,7 @@
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FIDD/USD",
           "FIL/USD",
           "FLR/USD",
@@ -37,6 +37,7 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -54,7 +55,6 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
-          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -75,7 +75,6 @@
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -87,6 +86,7 @@
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FIDD/USD",
           "FIL/USD",
           "FLR/USD",
@@ -103,6 +103,7 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -120,7 +121,6 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
-          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -140,7 +140,6 @@
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -152,6 +151,7 @@
           "DRV/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FIDD/USD",
           "FIL/USD",
           "FLR/USD",
@@ -168,6 +168,7 @@
           "ONDO/USD",
           "OP/USD",
           "PAXG/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -185,7 +186,6 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
-          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T20:29:28.024402+00:00",
+  "generated_at_utc": "2026-12-04T21:19:45.292507+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T20:29:27.702925+00:00",
+  "source_updated_at": "2026-12-04T21:19:44.949794+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -275,7 +275,6 @@
       "ADA/USD",
       "ALGO/USD",
       "ARB/USD",
-      "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
@@ -287,6 +286,7 @@
       "DRV/USD",
       "ENA/USD",
       "ETH/USD",
+      "FARTCOIN/USD",
       "FIDD/USD",
       "FIL/USD",
       "FLR/USD",
@@ -303,6 +303,7 @@
       "ONDO/USD",
       "OP/USD",
       "PAXG/USD",
+      "PENGU/USD",
       "PEPE/USD",
       "PUMP/USD",
       "QNT/USD",
@@ -320,7 +321,6 @@
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
-      "WBTC/USD",
       "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
@@ -381,17 +381,6 @@
         "watch_only": true
       },
       "ARB/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ASTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -523,6 +512,17 @@
         "watch_only": true
       },
       "ETH/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "FARTCOIN/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -699,6 +699,17 @@
         "watch_only": true
       },
       "PAXG/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "PENGU/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -886,17 +897,6 @@
         "watch_only": true
       },
       "VVV/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "WBTC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
