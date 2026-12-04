@@ -7,7 +7,6 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -36,6 +35,7 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
+          "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -73,7 +73,6 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -102,6 +101,7 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
+          "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -138,7 +138,6 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -167,6 +166,7 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
+          "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T04:54:55.236955+00:00",
+  "generated_at_utc": "2026-12-04T05:51:40.319512+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T04:54:54.721656+00:00",
+  "source_updated_at": "2026-12-04T05:51:39.882985+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,7 +273,6 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
-      "AERO/USD",
       "ALGO/USD",
       "ARB/USD",
       "ASTER/USD",
@@ -302,6 +301,7 @@
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
+      "MON/USD",
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
@@ -359,17 +359,6 @@
         "watch_only": true
       },
       "ADA/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "AERO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -688,6 +677,17 @@
         "watch_only": true
       },
       "LTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "MON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
