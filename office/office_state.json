@@ -1,28 +1,7 @@
 {
-  "cycle": 130,
-  "last_role_index": 3,
+  "cycle": 131,
+  "last_role_index": 4,
   "history": [
-    {
-      "cycle": 81,
-      "timestamp_utc": "2026-11-28T15:07:25+00:00",
-      "current_owner": "Paper-engine QA",
-      "current_task": "verify simulated entry/exit and ledger consistency",
-      "handoff_to": "Dashboard QA",
-      "handoff_task": "verify report/dashboard fields and refresh",
-      "paper_engine_bridge": {
-        "status": "CONNECTED",
-        "generated_at_utc": "2026-11-28T14:57:29+00:00",
-        "paper_status": "PAPER_RUNNING",
-        "agent_count": 6,
-        "markets_scanned": 67,
-        "open_positions": 17,
-        "closed_trades": 245,
-        "equity_usd": 97.0827,
-        "live_trading_enabled": false,
-        "orders_submitted": false
-      },
-      "reminder": "Cycle 81: Paper-engine QA must hand off to Dashboard QA before the next scheduled cycle."
-    },
     {
       "cycle": 82,
       "timestamp_utc": "2026-11-28T17:09:26+00:00",
@@ -1051,29 +1030,50 @@
         "orders_submitted": false
       },
       "reminder": "Cycle 130: Paper-engine QA must hand off to Dashboard QA before the next scheduled cycle."
+    },
+    {
+      "cycle": 131,
+      "timestamp_utc": "2026-12-04T02:44:28+00:00",
+      "current_owner": "Dashboard QA",
+      "current_task": "verify report/dashboard fields and refresh",
+      "handoff_to": "Risk QA",
+      "handoff_task": "verify drawdown, stale-data and duplicate-entry guards",
+      "paper_engine_bridge": {
+        "status": "CONNECTED",
+        "generated_at_utc": "2026-12-04T01:55:00+00:00",
+        "paper_status": "PAPER_RUNNING",
+        "agent_count": 6,
+        "markets_scanned": 63,
+        "open_positions": 1,
+        "closed_trades": 494,
+        "equity_usd": 92.7613,
+        "live_trading_enabled": false,
+        "orders_submitted": false
+      },
+      "reminder": "Cycle 131: Dashboard QA must hand off to Risk QA before the next scheduled cycle."
     }
   ],
-  "updated_at_utc": "2026-12-04T00:04:25+00:00",
+  "updated_at_utc": "2026-12-04T02:44:28+00:00",
   "current_handoff": {
-    "cycle": 130,
-    "timestamp_utc": "2026-12-04T00:04:25+00:00",
-    "current_owner": "Paper-engine QA",
-    "current_task": "verify simulated entry/exit and ledger consistency",
-    "handoff_to": "Dashboard QA",
-    "handoff_task": "verify report/dashboard fields and refresh",
+    "cycle": 131,
+    "timestamp_utc": "2026-12-04T02:44:28+00:00",
+    "current_owner": "Dashboard QA",
+    "current_task": "verify report/dashboard fields and refresh",
+    "handoff_to": "Risk QA",
+    "handoff_task": "verify drawdown, stale-data and duplicate-entry guards",
     "paper_engine_bridge": {
       "status": "CONNECTED",
-      "generated_at_utc": "2026-12-03T23:57:10+00:00",
+      "generated_at_utc": "2026-12-04T01:55:00+00:00",
       "paper_status": "PAPER_RUNNING",
       "agent_count": 6,
       "markets_scanned": 63,
       "open_positions": 1,
       "closed_trades": 494,
-      "equity_usd": 92.9124,
+      "equity_usd": 92.7613,
       "live_trading_enabled": false,
       "orders_submitted": false
     },
-    "reminder": "Cycle 130: Paper-engine QA must hand off to Dashboard QA before the next scheduled cycle."
+    "reminder": "Cycle 131: Dashboard QA must hand off to Risk QA before the next scheduled cycle."
   },
   "mode": "coordination_only_paper_trading",
   "live_orders_enabled": false
