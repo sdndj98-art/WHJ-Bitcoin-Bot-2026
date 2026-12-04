@@ -44,17 +44,17 @@
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
-          "SOFID/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
-          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -63,7 +63,7 @@
           "XDC/USD",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USDT",
+          "XMR/USD",
           "XRP/USD",
           "ZEC/USD",
           "ZRO/USD"
@@ -110,17 +110,17 @@
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
-          "SOFID/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
-          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -128,7 +128,7 @@
           "XDC/USD",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USDT",
+          "XMR/USD",
           "XRP/USD",
           "ZEC/USD",
           "ZRO/USD"
@@ -175,17 +175,17 @@
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
-          "SOFID/USD",
+          "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
+          "TON/USD",
           "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
-          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -193,7 +193,7 @@
           "XDC/USD",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USDT",
+          "XMR/USD",
           "XRP/USD",
           "ZEC/USD",
           "ZRO/USD"
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T17:27:36.532287+00:00",
+  "generated_at_utc": "2026-12-04T18:22:46.007618+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T17:27:36.095241+00:00",
+  "source_updated_at": "2026-12-04T18:22:45.673550+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -310,17 +310,17 @@
       "QNT/USD",
       "RENDER/USD",
       "RLUSD/USD",
-      "SOFID/USD",
+      "SOFID/USDT",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
+      "TON/USD",
       "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
-      "WBTC/USD",
       "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
@@ -328,7 +328,7 @@
       "XDC/USD",
       "XDG/USD",
       "XLM/USD",
-      "XMR/USDT",
+      "XMR/USD",
       "XRP/USD",
       "ZEC/USD",
       "ZRO/USD"
@@ -786,7 +786,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "SOFID/USD": {
+      "SOFID/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -831,6 +831,17 @@
         "watch_only": true
       },
       "TAO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -886,17 +897,6 @@
         "watch_only": true
       },
       "VVV/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "WBTC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -996,7 +996,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "XMR/USDT": {
+      "XMR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
