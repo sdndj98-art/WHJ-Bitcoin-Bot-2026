@@ -23,8 +23,8 @@
           "ENA/USD",
           "ETH/USD",
           "ETHFI/USD",
-          "EVAA/USD",
           "FARTCOIN/USD",
+          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -89,8 +89,8 @@
           "ENA/USD",
           "ETH/USD",
           "ETHFI/USD",
-          "EVAA/USD",
           "FARTCOIN/USD",
+          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -154,8 +154,8 @@
           "ENA/USD",
           "ETH/USD",
           "ETHFI/USD",
-          "EVAA/USD",
           "FARTCOIN/USD",
+          "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
           "HBAR/USD",
@@ -250,22 +250,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 494,
-        "equity_usd": 92.9124,
+        "equity_usd": 92.7613,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.0876,
-        "return_pct": -7.0876,
+        "pnl_usd": -7.2387,
+        "return_pct": -7.2387,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-03T23:57:10.170973+00:00",
+  "generated_at_utc": "2026-12-04T01:54:59.900753+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-03T23:57:09.854201+00:00",
+  "source_updated_at": "2026-12-04T01:54:59.431944+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -289,8 +289,8 @@
       "ENA/USD",
       "ETH/USD",
       "ETHFI/USD",
-      "EVAA/USD",
       "FARTCOIN/USD",
+      "FET/USD",
       "FIDD/USD",
       "FIGHT/USD",
       "HBAR/USD",
@@ -566,7 +566,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "EVAA/USD": {
+      "FARTCOIN/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -577,7 +577,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FARTCOIN/USD": {
+      "FET/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
