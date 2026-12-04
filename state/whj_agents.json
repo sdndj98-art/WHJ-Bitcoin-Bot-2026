@@ -238,13 +238,13 @@
       "status": "PAPER_READY"
     },
     {
-      "detail": "Found trade events in the portfolio snapshot.",
+      "detail": "Logger is online; no new trade events were generated in this cycle.",
       "metrics": {
         "logger_ready": true,
-        "new_trade_events": 1
+        "new_trade_events": 0
       },
       "name": "LOGGER",
-      "status": "RECORDS_AVAILABLE"
+      "status": "READY_NO_EVENTS"
     },
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T03:32:39.149663+00:00",
+  "generated_at_utc": "2026-12-04T04:54:55.236955+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T03:32:38.766904+00:00",
+  "source_updated_at": "2026-12-04T04:54:54.721656+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
