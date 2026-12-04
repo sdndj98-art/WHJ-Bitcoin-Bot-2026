@@ -23,7 +23,6 @@
           "ETH/USD",
           "EVAA/USD",
           "FIDD/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -55,6 +54,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -89,7 +89,6 @@
           "ETH/USD",
           "EVAA/USD",
           "FIDD/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -121,6 +120,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -154,7 +154,6 @@
           "ETH/USD",
           "EVAA/USD",
           "FIDD/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -186,6 +185,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "WLFI/USD",
           "XAGUSD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-04T16:28:55.385823+00:00",
+  "generated_at_utc": "2026-12-04T17:27:36.532287+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-04T16:28:54.916656+00:00",
+  "source_updated_at": "2026-12-04T17:27:36.095241+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -289,7 +289,6 @@
       "ETH/USD",
       "EVAA/USD",
       "FIDD/USD",
-      "FIGHT/USD",
       "FIL/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -321,6 +320,7 @@
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
+      "WBTC/USD",
       "WLD/USD",
       "WLFI/USD",
       "XAGUSD",
@@ -545,17 +545,6 @@
         "watch_only": true
       },
       "FIDD/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FIGHT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -897,6 +886,17 @@
         "watch_only": true
       },
       "VVV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "WBTC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
