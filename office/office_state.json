@@ -1,28 +1,7 @@
 {
-  "cycle": 141,
-  "last_role_index": 0,
+  "cycle": 142,
+  "last_role_index": 1,
   "history": [
-    {
-      "cycle": 92,
-      "timestamp_utc": "2026-11-29T13:26:21+00:00",
-      "current_owner": "Coordinator",
-      "current_task": "select/sequence next backlog item",
-      "handoff_to": "Market-data QA",
-      "handoff_task": "check source freshness and candle integrity",
-      "paper_engine_bridge": {
-        "status": "CONNECTED",
-        "generated_at_utc": "2026-11-29T12:32:46+00:00",
-        "paper_status": "PAPER_RUNNING",
-        "agent_count": 6,
-        "markets_scanned": 65,
-        "open_positions": 16,
-        "closed_trades": 276,
-        "equity_usd": 96.499,
-        "live_trading_enabled": false,
-        "orders_submitted": false
-      },
-      "reminder": "Cycle 92: Coordinator must hand off to Market-data QA before the next scheduled cycle."
-    },
     {
       "cycle": 93,
       "timestamp_utc": "2026-11-29T15:05:28+00:00",
@@ -1051,19 +1030,40 @@
         "orders_submitted": false
       },
       "reminder": "Cycle 141: Coordinator must hand off to Market-data QA before the next scheduled cycle."
+    },
+    {
+      "cycle": 142,
+      "timestamp_utc": "2026-12-05T01:51:01+00:00",
+      "current_owner": "Market-data QA",
+      "current_task": "check source freshness and candle integrity",
+      "handoff_to": "Strategy QA",
+      "handoff_task": "review paper strategy gates and signal sanity",
+      "paper_engine_bridge": {
+        "status": "CONNECTED",
+        "generated_at_utc": "2026-12-05T00:20:33+00:00",
+        "paper_status": "PAPER_RUNNING",
+        "agent_count": 6,
+        "markets_scanned": 62,
+        "open_positions": 0,
+        "closed_trades": 495,
+        "equity_usd": 92.7007,
+        "live_trading_enabled": false,
+        "orders_submitted": false
+      },
+      "reminder": "Cycle 142: Market-data QA must hand off to Strategy QA before the next scheduled cycle."
     }
   ],
-  "updated_at_utc": "2026-12-04T23:16:00+00:00",
+  "updated_at_utc": "2026-12-05T01:51:01+00:00",
   "current_handoff": {
-    "cycle": 141,
-    "timestamp_utc": "2026-12-04T23:16:00+00:00",
-    "current_owner": "Coordinator",
-    "current_task": "select/sequence next backlog item",
-    "handoff_to": "Market-data QA",
-    "handoff_task": "check source freshness and candle integrity",
+    "cycle": 142,
+    "timestamp_utc": "2026-12-05T01:51:01+00:00",
+    "current_owner": "Market-data QA",
+    "current_task": "check source freshness and candle integrity",
+    "handoff_to": "Strategy QA",
+    "handoff_task": "review paper strategy gates and signal sanity",
     "paper_engine_bridge": {
       "status": "CONNECTED",
-      "generated_at_utc": "2026-12-04T22:17:02+00:00",
+      "generated_at_utc": "2026-12-05T00:20:33+00:00",
       "paper_status": "PAPER_RUNNING",
       "agent_count": 6,
       "markets_scanned": 62,
@@ -1073,7 +1073,7 @@
       "live_trading_enabled": false,
       "orders_submitted": false
     },
-    "reminder": "Cycle 141: Coordinator must hand off to Market-data QA before the next scheduled cycle."
+    "reminder": "Cycle 142: Market-data QA must hand off to Strategy QA before the next scheduled cycle."
   },
   "mode": "coordination_only_paper_trading",
   "live_orders_enabled": false
