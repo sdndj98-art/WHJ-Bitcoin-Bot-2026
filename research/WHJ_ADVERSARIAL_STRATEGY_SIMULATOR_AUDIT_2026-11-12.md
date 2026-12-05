@@ -1211,3 +1211,81 @@ A fresh GitHub read after F56 found that the research branch had advanced to a n
 - The branch comparison is large and divergent. Preserve the research-only boundary and reconcile only through small, independently reviewed changes. Do not promote any strategy.
 
 No source, tests, workflows, risk limits, schedules, paper ledgers, balances, credentials, deployment settings, or order pathways were changed in this review. No workflow dispatch was available through the connected GitHub actions, and no local checkout/runtime was available; no new workflow or local test execution is claimed. No live orders, Telegram messages, merge, or strategy promotion occurred.
+
+
+## 2026-12-06 Baghdad artifact re-verification — F58
+
+### Repository and PR state
+
+- Fresh compare `main...research/global-evidence-strategy-lab-20261112`: status `diverged`, **378 commits ahead / 1,281 behind**, merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`. The compared main tip is `770b143caa626fb476e93c6e3a9d2d9aa450d882`. Do not merge or rebase this divergence.
+- PR #122 remains **open and draft**, last updated by GitHub at 2026-12-05T18:22:17Z, with 26 comments. No merge was performed.
+- The last exact branch/PR head SHA explicitly pinned in F57 remains `3eea07a3cd75e5ccb8b7ed5f77930320f35dc1c4`. The current compare now reports one more branch commit than F57, but the connected GitHub read surface did not expose the current head SHA. Do not label 3eea07a3 as the current head.
+- Exact-head CI evidence still available for the pinned F57 SHA: [Termux Repository Audit #2332](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47435167963), push event, success. Tracked Python compilation, unit tests, and `git diff --check` steps succeeded; this run summary did not expose a test count. This does not validate the newer, unresolved branch tip.
+
+### Downloaded and independently checked GitHub artifacts
+
+The three ZIPs below were downloaded from GitHub Actions and their local SHA-256 digests were recomputed; each matched the GitHub artifact digest.
+
+| Evidence | Run / artifact | ZIP SHA-256 | State |
+|---|---|---|---|
+| Coinbase 17-candidate BTC | [Run 43209781278](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/43209781278), artifact 13941375165 | `51c0553191ec54c76c3d6c55c4ed65896325de79612ba934fb8a54dacf68141f` | Downloaded; report JSON and manifests parsed |
+| Slow momentum | [Run 45076926886](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/45076926886), artifact 14776180050 | `4f0d2da12f0117c0a09fb5ec27dcfedc0d94e4ad473e8a4417ebac0368d2e2a8` | Downloaded; report and daily snapshot checked |
+| Bitstamp EMA/ADX replication | [Run 43139124171](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/43139124171), artifact 13909026945 | `52812d9980ce437b4a75a62a0826e676f290dfbce82ec076ba5ad3d011701965` | Downloaded; JSON parsed |
+
+The Coinbase artifact contains report JSON/Markdown and trial manifests, but no candle snapshot. Its report binds the results to dataset SHA-256 `6f46e4002b6025b7aebc3b550a7bbe5f148e57c1dc78b16c82e003e077db855b`; the artifact itself is an older historical run, not a fresh run of the current workflow. The slow-momentum artifact includes `btc_daily_dataset.json.gz`; decompression and SHA-256 recomputation yielded `0b8cf686acfb267bbb0cb400ae200608cd669aab8bd5d1aa556496d1bf4d30f6`, matching the report and manifests.
+
+### BTC — all 17 historical candidate results, Coinbase run #30
+
+- Evaluated code commit: `2a5457eb0d9d8ffaaeb15348081a299a5104b7b4`; 36,000 hourly bars, 2022-10-04T11:00Z to 2026-11-12T10:00Z; 13 short-gap bars flagged as imputed; 10,800 OOS candles; 25% allocation; fixed per-side fee 0.10% and slippage 0.05%.
+- All 17 candidate returns were negative in absolute terms at 1x, and worsened at 2x/3x. The ranking below is **descriptive, least-negative to most-negative by 1x net return**, not a profitability ranking. Drawdown is the report's open-to-open equity drawdown; PF is periodic-return PF, not closed-trade PF.
+
+| Rank | Candidate | Net 1x | Max DD | Period PF | Sharpe | Closed trades | Net 2x | Net 3x |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | rsi14_mean_reversion | -1.36% | 1.41% | 0.350 | -1.888 | 11 | -2.17% | -2.98% |
+| 2 | bollinger_mean_reversion | -8.51% | 8.51% | 0.278 | -4.644 | 83 | -14.04% | -19.23% |
+| 3 | zscore20_mean_reversion | -10.64% | 10.64% | 0.446 | -4.719 | 143 | -19.74% | -27.91% |
+| 4 | volume_confirmed_breakout | -12.16% | 12.43% | 0.541 | -3.942 | 236 | -26.41% | -38.36% |
+| 5 | donchian_55_20_breakout | -12.39% | 12.74% | 0.421 | -4.989 | 190 | -24.03% | -34.13% |
+| 6 | volatility_squeeze_breakout | -12.62% | 12.62% | 0.360 | -6.447 | 197 | -24.63% | -34.99% |
+| 7 | sma200_regime | -14.48% | 16.93% | 0.911 | -1.953 | 182 | -25.39% | -34.92% |
+| 8 | roc_60_momentum | -15.71% | 16.54% | 0.884 | -2.355 | 228 | -28.97% | -40.14% |
+| 9 | roc_120_momentum | -16.47% | 18.85% | 0.884 | -2.407 | 201 | -28.16% | -38.23% |
+| 10 | rsi2_mean_reversion | -16.76% | 16.76% | 0.362 | -6.907 | 232 | -30.06% | -41.24% |
+| 11 | atr_channel_breakout | -18.47% | 18.65% | 0.470 | -5.473 | 317 | -35.73% | -49.34% |
+| 12 | donchian_20_10_breakout | -20.04% | 20.22% | 0.472 | -5.800 | 348 | -38.42% | -52.58% |
+| 13 | roc_20_momentum | -20.15% | 20.75% | 0.827 | -3.336 | 341 | -38.18% | -52.14% |
+| 14 | sma_20_50_trend | -25.06% | 26.74% | 0.787 | -4.278 | 371 | -43.27% | -57.06% |
+| 15 | ema_12_26_trend | -26.56% | 26.62% | 0.825 | -3.953 | 380 | -44.78% | -58.49% |
+| 16 | obv_trend_confirmation | -35.62% | 35.62% | 0.748 | -5.822 | 560 | -57.71% | -72.22% |
+| 17 | stochastic_reversal | -39.05% | 39.05% | 0.279 | -11.773 | 682 | -63.46% | -78.10% |
+
+- The least-negative RSI14 result still had only 11 closed trades, PF 0.350 and negative Sharpe; it fails the 30-trade screen. The remaining candidates also had negative Sharpe and PF below 1. No candidate passed.
+- The artifact's four-fold **adaptive** expanding-window selector (not fixed-candidate ranking) returned -13.40% at 1x versus matched buy-and-hold -2.93%, with -14.98% max open-to-open DD, periodic PF 0.90, Sharpe -1.62 and 148 closed trades. At 2x it returned -22.50% versus -2.96% benchmark; at 3x -30.65% versus -3.00%. It underperformed the benchmark in three of four folds and was negative in all four.
+- Important version gap: the downloaded run #43209781278 JSON predates the current multi-strategy workflow's added `fixed_candidate_walk_forward` and `walk_forward_candidate_ranking` fields. The current workflow source now computes three contiguous expanding-window folds, per-candidate fold results, 1x/2x/3x cost scenarios, regime attribution, and the fixed-candidate ranking; the older artifact has only the adaptive selector and therefore cannot validate that newer output. No newer artifact for the current workflow logic was found in this review.
+- The current workflow explicitly states its final 15% tail is not a pristine holdout because the earlier 70/30 OOS experiments already exposed it. Its regime diagnostics are conditional bar-return attribution, not trade PnL.
+
+### Slow BTC momentum — run #32
+
+- 36,000 Coinbase hourly source bars aggregated to 1,499 complete UTC daily bars; daily coverage 2022-10-15 through 2026-11-21; 13 hourly observations imputed and disclosed; 450 daily OOS bars after the 70/30 split.
+- Daily snapshot hash verified as above. The manifest contains only the three declared lookbacks, not a global experiment census. PBO is 0.40 across those three variants, six partitions, ten splits, and 75 observations per partition; this is a narrow selection-bias diagnostic, not a future-profit probability.
+- 56-day: -2.0545% at 1x, -3.1452% at 2x, -4.2220% at 3x; 7.3557% close-to-close net-liquidation DD; closed-trade PF 0.7126; 15 trades.
+- 84-day: -7.2307%, -7.7005%, -8.1672%; DD 10.2742%; PF 0.0948; 7 trades.
+- 112-day: -11.0823%, -11.9214%, -12.7512%; DD 14.2412%; PF 0.0423; 13 trades.
+- All are negative at all cost levels, below the 30-trade gate, and not forward-paper evidence. The 56-day variant is merely the least-negative historical result.
+
+### Separate Bitstamp EMA/ADX family — do not mix with the 17-candidate ranking
+
+The downloaded 72,000-hourly-bar Bitstamp artifact covers 2018-08-26T02:00Z through 2026-11-12T01:00Z and declares thresholds 15/20/25, with ADX 20 as the predeclared primary. It is a separate EMA50/200 + ADX confirmation experiment, not the 17-candidate universe.
+
+- ADX >=15: +9.63% OOS, PF 1.78, max DD 6.51%, 58 closed trades; at 2x +7.26%, PF 1.53, DD 7.16%.
+- Predeclared ADX >=20: +7.87%, PF 1.57, DD 7.70%, 54 trades; at 2x +5.70%, PF 1.38, DD 8.40%.
+- ADX >=25: +4.26%, PF 1.29, DD 10.35%, 44 trades; at 2x +2.54%, PF 1.16, DD 11.17%.
+- Matched 50/50 buy-and-hold: +1.67% and 20.14% DD. Each 4h/6h sleeve uses 50% allocation, a materially different exposure contract from the 25% cap in the 17-candidate lab.
+- ADX 20 subperiod returns were +7.28%, -0.63%, +1.13% at 1x and +6.50%, -1.44%, +0.56% at 2x. The threshold-selection walk-forward report records that its selected model did not beat matched buy-and-hold in folds 1 or 2. The JSON marks `walk_forward_retrained=false`; describe it as threshold-selection/temporal validation, not model retraining.
+- The PR description separately mentions a later Bitstamp replication with +9.56% for ADX >=15; this review's downloaded JSON is the earlier run with +9.63%. Do not merge those two runs or imply the newer figure was independently artifact-verified here. The ADX 15 threshold was not the predeclared primary and several thresholds were tested; no forward-paper sample exists. This is a research candidate only, not a promoted result.
+
+### Gold and blockers
+
+- The gold workflow is still a GC=F COMEX futures-reference study, not spot XAUUSD. The XAUUSD feed contract and parser exist, but the repository has no broker-exported historical bid/ask sample plus DST-specific session calendar, contract size, commission, slippage, and long/short swap schedule. No XAUUSD Spot backtest/ranking is claimed.
+- The connected GitHub tool surface can read workflows, jobs, and artifacts but exposes no workflow-dispatch action; no local checkout/runtime was available. Therefore no new historical workflow or local unit test was launched in this review. Downloaded artifact ZIP digests and the slow daily snapshot hash were independently recomputed.
+- This F58 entry is a documentation-only audit update. No strategy source, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, or strategy promotion occurred.
