@@ -10,6 +10,7 @@
           "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -18,6 +19,7 @@
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -49,18 +51,16 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TIA/USD",
           "TON/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
           "XAUUSD",
-          "XDC/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -76,6 +76,7 @@
           "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -84,6 +85,7 @@
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -115,17 +117,15 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TIA/USD",
           "TON/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
-          "XDC/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -141,6 +141,7 @@
           "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -149,6 +150,7 @@
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -180,17 +182,15 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TIA/USD",
           "TON/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
-          "XDC/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-05T03:49:51.960072+00:00",
+  "generated_at_utc": "2026-12-05T12:47:26.608326+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-05T03:49:51.428334+00:00",
+  "source_updated_at": "2026-12-05T12:47:26.345447+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -276,6 +276,7 @@
       "AERO/USD",
       "ALGO/USD",
       "ARB/USD",
+      "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
@@ -284,6 +285,7 @@
       "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
+      "DRV/USD",
       "ENA/USD",
       "ETH/USD",
       "FARTCOIN/USD",
@@ -315,17 +317,15 @@
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
-      "TIA/USD",
       "TON/USD",
-      "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
+      "WBTC/USD",
       "WLD/USD",
       "XAGUSD",
       "XAUT/USD",
-      "XDC/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USD",
@@ -392,6 +392,17 @@
         "watch_only": true
       },
       "ARB/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ASTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -490,6 +501,17 @@
         "watch_only": true
       },
       "DOT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "DRV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -841,29 +863,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "TIA/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "TON/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TRUMP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -918,6 +918,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "WBTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "WLD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -962,17 +973,6 @@
           "POSITION_SIZE_INVALID"
         ],
         "strategy_signal": "HOLD"
-      },
-      "XDC/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
       },
       "XDG/USD": {
         "approved_by_consensus": false,
