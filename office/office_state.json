@@ -1,28 +1,7 @@
 {
-  "cycle": 143,
-  "last_role_index": 2,
+  "cycle": 144,
+  "last_role_index": 3,
   "history": [
-    {
-      "cycle": 94,
-      "timestamp_utc": "2026-11-29T17:09:37+00:00",
-      "current_owner": "Strategy QA",
-      "current_task": "review paper strategy gates and signal sanity",
-      "handoff_to": "Paper-engine QA",
-      "handoff_task": "verify simulated entry/exit and ledger consistency",
-      "paper_engine_bridge": {
-        "status": "CONNECTED",
-        "generated_at_utc": "2026-11-29T16:58:00+00:00",
-        "paper_status": "PAPER_RUNNING",
-        "agent_count": 6,
-        "markets_scanned": 64,
-        "open_positions": 17,
-        "closed_trades": 283,
-        "equity_usd": 97.7741,
-        "live_trading_enabled": false,
-        "orders_submitted": false
-      },
-      "reminder": "Cycle 94: Strategy QA must hand off to Paper-engine QA before the next scheduled cycle."
-    },
     {
       "cycle": 95,
       "timestamp_utc": "2026-11-29T19:20:04+00:00",
@@ -1051,19 +1030,40 @@
         "orders_submitted": false
       },
       "reminder": "Cycle 143: Strategy QA must hand off to Paper-engine QA before the next scheduled cycle."
+    },
+    {
+      "cycle": 144,
+      "timestamp_utc": "2026-12-05T05:24:38+00:00",
+      "current_owner": "Paper-engine QA",
+      "current_task": "verify simulated entry/exit and ledger consistency",
+      "handoff_to": "Dashboard QA",
+      "handoff_task": "verify report/dashboard fields and refresh",
+      "paper_engine_bridge": {
+        "status": "CONNECTED",
+        "generated_at_utc": "2026-12-05T03:49:52+00:00",
+        "paper_status": "PAPER_RUNNING",
+        "agent_count": 6,
+        "markets_scanned": 62,
+        "open_positions": 0,
+        "closed_trades": 495,
+        "equity_usd": 92.7007,
+        "live_trading_enabled": false,
+        "orders_submitted": false
+      },
+      "reminder": "Cycle 144: Paper-engine QA must hand off to Dashboard QA before the next scheduled cycle."
     }
   ],
-  "updated_at_utc": "2026-12-05T03:24:46+00:00",
+  "updated_at_utc": "2026-12-05T05:24:38+00:00",
   "current_handoff": {
-    "cycle": 143,
-    "timestamp_utc": "2026-12-05T03:24:46+00:00",
-    "current_owner": "Strategy QA",
-    "current_task": "review paper strategy gates and signal sanity",
-    "handoff_to": "Paper-engine QA",
-    "handoff_task": "verify simulated entry/exit and ledger consistency",
+    "cycle": 144,
+    "timestamp_utc": "2026-12-05T05:24:38+00:00",
+    "current_owner": "Paper-engine QA",
+    "current_task": "verify simulated entry/exit and ledger consistency",
+    "handoff_to": "Dashboard QA",
+    "handoff_task": "verify report/dashboard fields and refresh",
     "paper_engine_bridge": {
       "status": "CONNECTED",
-      "generated_at_utc": "2026-12-05T02:49:54+00:00",
+      "generated_at_utc": "2026-12-05T03:49:52+00:00",
       "paper_status": "PAPER_RUNNING",
       "agent_count": 6,
       "markets_scanned": 62,
@@ -1073,7 +1073,7 @@
       "live_trading_enabled": false,
       "orders_submitted": false
     },
-    "reminder": "Cycle 143: Strategy QA must hand off to Paper-engine QA before the next scheduled cycle."
+    "reminder": "Cycle 144: Paper-engine QA must hand off to Dashboard QA before the next scheduled cycle."
   },
   "mode": "coordination_only_paper_trading",
   "live_orders_enabled": false
