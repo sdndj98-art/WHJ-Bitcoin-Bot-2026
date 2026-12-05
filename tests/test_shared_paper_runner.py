@@ -7,7 +7,8 @@ from unittest.mock import patch
 
 from shared_paper_portfolio import SharedPaperPortfolio, SUPPORTED_STRATEGIES
 from shared_paper_runner import (
-    _make_snapshot, _new_strategy_state, _ensure_strategy_state, liquidation_equity, strategy_signal,
+    FEE_RATE, SLIPPAGE_RATE, _make_snapshot, _new_strategy_state, _ensure_strategy_state,
+    build_strategy_attribution, liquidation_equity, strategy_signal,
 )
 
 
@@ -102,6 +103,51 @@ class SharedPaperRunnerTests(unittest.TestCase):
         self.assertEqual(added, ["compound_momentum"])
         self.assertEqual(state["sma_trend"]["last_timestamp"], 12345)
         self.assertEqual(state["compound_momentum"]["last_timestamp"], rows[-1][0])
+
+    def test_strategy_attribution_reconciles_shared_equity_after_fees(self):
+        with tempfile.TemporaryDirectory() as directory:
+            book = SharedPaperPortfolio(Path(directory) / "ledger.json", 100)
+            book.open_position("sma_trend", "BTC/USD", 100.0, 10.0, "open-sma")
+            book.open_position("ema_trend", "ETH/USD", 100.0, 10.0, "closed-ema")
+            book.close_position("closed-ema", 110.0, reason="TEST_PROFIT")
+
+            shared = book.snapshot({"BTC/USD": 110.0})
+            gross_value = shared["market_value_usd"]
+            net_value = 0.0
+            for position in shared["open_positions"]:
+                net = position["units"] * position["mark_price"] * (1.0 - SLIPPAGE_RATE) * (1.0 - FEE_RATE)
+                position["gross_market_value_usd"] = position["market_value_usd"]
+                position["market_value_usd"] = net
+                net_value += net
+            shared["gross_market_value_usd"] = gross_value
+            shared["estimated_exit_costs_usd"] = gross_value - net_value
+            shared["market_value_usd"] = net_value
+            shared["equity_usd"] = shared["cash_usd"] + net_value
+            shared["pnl_usd"] = shared["equity_usd"] - 100.0
+
+            rows = [[i * 3600, 1, 1, 1, 100 + i, 0] for i in range(220)]
+            state = _new_strategy_state(rows)
+            strategy_rows, details = build_strategy_attribution(book, shared, state)
+
+            self.assertAlmostEqual(sum(row["equity_usd"] for row in strategy_rows), shared["equity_usd"], places=6)
+            self.assertAlmostEqual(sum(row["net_pnl_usd"] for row in strategy_rows), shared["pnl_usd"], places=6)
+            self.assertAlmostEqual(sum(row["initial_equity_usd"] for row in strategy_rows), 100.0, places=6)
+            self.assertAlmostEqual(sum(row["fees_usd"] for row in strategy_rows), shared["fees_paid_usd"], places=6)
+            by_name = {row["strategy"]: row for row in strategy_rows}
+            self.assertGreater(by_name["ema_trend"]["realized_pnl_usd"], 0)
+            self.assertGreater(by_name["sma_trend"]["unrealized_pnl_usd"], 0)
+            self.assertEqual(by_name["sma_trend"]["asset_scope"], "ALL_SHARED_MARKETS")
+            self.assertEqual(by_name["sma_trend"]["drawdown_observation"], "SNAPSHOT_SAMPLED")
+            self.assertEqual(details["sma_trend"]["equity_usd"], by_name["sma_trend"]["equity_usd"])
+            self.assertIn("peak_strategy_equity_usd", state["sma_trend"])
+
+    def test_strategy_attribution_fails_closed_when_wallet_totals_do_not_reconcile(self):
+        with tempfile.TemporaryDirectory() as directory:
+            book = SharedPaperPortfolio(Path(directory) / "ledger.json", 100)
+            shared = book.snapshot({})
+            rows = [[i * 3600, 1, 1, 1, 100 + i, 0] for i in range(220)]
+            with self.assertRaisesRegex(ValueError, "does not reconcile"):
+                build_strategy_attribution(book, {**shared, "equity_usd": 99.0}, _new_strategy_state(rows))
 
     def test_btc_runner_marks_other_shared_assets_from_fresh_snapshot(self):
         with tempfile.TemporaryDirectory() as directory:

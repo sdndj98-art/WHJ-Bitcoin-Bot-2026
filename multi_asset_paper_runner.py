@@ -15,7 +15,7 @@ from multi_market_opportunity_scan import (
     normalize_kraken_ohlc, fetch_json, fetch_raw_json,
 )
 from shared_paper_portfolio import SharedPaperPortfolio, SUPPORTED_STRATEGIES
-from shared_paper_runner import strategy_signal
+from shared_paper_runner import build_strategy_attribution, strategy_signal
 from whj_agents import authorize_paper_entry
 from metal_price_sources import fetch_spot, fetch_daily_bars
 
@@ -239,6 +239,17 @@ def _market_position_id(symbol, strategy):
     return "multi-" + safe + "-" + strategy
 
 
+def refresh_strategy_attribution(snapshot, book, shared):
+    """Refresh strategy PnL rows after the complete multi-asset wallet is marked."""
+    strategy_state = book.state.get("strategy_state", {})
+    rows, details = build_strategy_attribution(book, shared, strategy_state)
+    snapshot["strategies"] = rows
+    snapshot["strategy_details"] = details
+    if isinstance(strategy_state, dict) and strategy_state:
+        book.save_strategy_state(strategy_state)
+    return snapshot
+
+
 def _risk_state(book, marks, risk, timestamp):
     equity = _liquidation_equity(book, marks)
     day = datetime.fromtimestamp(timestamp, timezone.utc).date().isoformat()
@@ -450,17 +461,23 @@ def run_engine():
     snapshot = json.loads(SNAPSHOT.read_text(encoding="utf-8")) if SNAPSHOT.exists() else {}
     shared = book.snapshot(marks)
     gross_value = float(shared["market_value_usd"])
-    net_value = sum(
-        float(position["units"]) * float(marks[position["asset"]])
-        * (1.0 - SLIPPAGE_RATE) * (1.0 - FEE_RATE)
-        for position in shared["open_positions"]
-    )
+    net_value = 0.0
+    for position in shared["open_positions"]:
+        gross_position_value = float(position["market_value_usd"])
+        net_position_value = (
+            float(position["units"]) * float(marks[position["asset"]])
+            * (1.0 - SLIPPAGE_RATE) * (1.0 - FEE_RATE)
+        )
+        position["gross_market_value_usd"] = gross_position_value
+        position["market_value_usd"] = round(net_position_value, 10)
+        net_value += net_position_value
     shared["gross_market_value_usd"] = round(gross_value, 8)
     shared["estimated_exit_costs_usd"] = round(gross_value - net_value, 8)
     shared["market_value_usd"] = round(net_value, 8)
     shared["equity_usd"] = round(float(shared["cash_usd"]) + net_value, 8)
     shared["pnl_usd"] = round(float(shared["equity_usd"]) - INITIAL_CASH, 8)
     shared["live_trading_enabled"] = False
+    snapshot = refresh_strategy_attribution(snapshot, book, shared)
     snapshot.update({
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "status": "PAPER_RUNNING" if (processed_candles or events)
