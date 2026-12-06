@@ -1289,3 +1289,13 @@ The downloaded 72,000-hourly-bar Bitstamp artifact covers 2018-08-26T02:00Z thro
 - The gold workflow is still a GC=F COMEX futures-reference study, not spot XAUUSD. The XAUUSD feed contract and parser exist, but the repository has no broker-exported historical bid/ask sample plus DST-specific session calendar, contract size, commission, slippage, and long/short swap schedule. No XAUUSD Spot backtest/ranking is claimed.
 - The connected GitHub tool surface can read workflows, jobs, and artifacts but exposes no workflow-dispatch action; no local checkout/runtime was available. Therefore no new historical workflow or local unit test was launched in this review. Downloaded artifact ZIP digests and the slow daily snapshot hash were independently recomputed.
 - This F58 entry is a documentation-only audit update. No strategy source, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, or strategy promotion occurred.
+
+
+## 2026-12-06 exact-head CI verification — F59
+
+- PR #122 current head at review: `cdf3762a2b746c1d47450317b28c69de8e3f76e9` (F58); base remains `main`. PR remains open and draft, not merged, and GitHub reports it is not mergeable.
+- Exact-head push workflow: [Termux Repository Audit #2334](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47575272756), event `push`, head SHA exactly `cdf3762a2b746c1d47450317b28c69de8e3f76e9`, conclusion `success`.
+- Job `Python syntax and unit tests`: tracked Python compilation passed; unit tests **599 passed in 8.106 seconds** under Python 3.13.18; `git diff --check` passed. All listed job steps completed successfully. The run uploaded no artifacts.
+- No PR-triggered workflow run was returned for this SHA, and combined commit status returned no status entries; the successful push workflow above is the concrete validation evidence. No claim is made that every workflow or scheduled job ran.
+- This is a documentation-only verification note. It does not establish fresh slow-momentum performance, CVD live continuity, or execution realism. The latest verified slow-momentum historical report remains run #32 (2026-11-22) as documented above; no newer isolated report artifact was verified in this review.
+- No strategy source, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, or strategy promotion occurred.
