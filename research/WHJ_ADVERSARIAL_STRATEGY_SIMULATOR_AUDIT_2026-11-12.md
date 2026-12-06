@@ -1339,3 +1339,10 @@ The downloaded 72,000-hourly-bar Bitstamp artifact covers 2018-08-26T02:00Z thro
 - This F60 entry is documentation-only. No strategy code, tests, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed.
 - No workflow dispatch was available through the connected GitHub tool surface, and no local checkout/runtime was available; no new backtest or local test execution is claimed.
 - No live orders, Telegram messages, merge, deployment, or strategy promotion occurred.
+
+
+## F61 — PR base-reference clarification
+
+The F60 comparison's `baseSha` is the **current main branch tip** from `main...PR-head` comparison (`8dbcc807399295f741a9702792d6c2abe861c346`). The PR object itself reports `base.sha=d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`, which is the merge-base currently recorded in the PR metadata. These are different fields and must not be conflated. The comparison confirms main tip `8dbcc807...`, merge base `d1890f30...`, status `diverged`, **381 ahead / 1,290 behind** after the F60 documentation commit `5d8c2d4...`.
+
+The F60 documentation commit triggered [Termux Repository Audit #47711905917](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47711905917). At the time of this F61 note the run was in progress; no result is claimed here. The isolated BTC/slow-momentum/gold research workflows are not triggered by this audit-document-only change.
