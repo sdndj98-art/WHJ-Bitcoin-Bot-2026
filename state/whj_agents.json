@@ -25,7 +25,6 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIDD/USD",
-          "FIL/USD",
           "FLR/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -35,10 +34,11 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
+          "MEGA/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -47,7 +47,6 @@
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
-          "SHIB/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -58,6 +57,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
           "XAUUSD",
@@ -91,7 +91,6 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIDD/USD",
-          "FIL/USD",
           "FLR/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -101,10 +100,11 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
+          "MEGA/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -113,7 +113,6 @@
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
-          "SHIB/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -124,6 +123,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
           "XDG/USD",
@@ -156,7 +156,6 @@
           "FARTCOIN/USD",
           "FET/USD",
           "FIDD/USD",
-          "FIL/USD",
           "FLR/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -166,10 +165,11 @@
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
-          "MON/USD",
+          "MEGA/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -178,7 +178,6 @@
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
-          "SHIB/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -189,6 +188,7 @@
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
           "XDG/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-05T21:01:25.931137+00:00",
+  "generated_at_utc": "2026-12-06T02:18:53.938509+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-05T21:01:25.569439+00:00",
+  "source_updated_at": "2026-12-06T02:18:53.606980+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -291,7 +291,6 @@
       "FARTCOIN/USD",
       "FET/USD",
       "FIDD/USD",
-      "FIL/USD",
       "FLR/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -301,10 +300,11 @@
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
-      "MON/USD",
+      "MEGA/USD",
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
+      "OP/USD",
       "PAXG/USD",
       "PEARL/USD",
       "PENGU/USD",
@@ -313,7 +313,6 @@
       "QNT/USD",
       "RENDER/USD",
       "RLUSD/USD",
-      "SHIB/USD",
       "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
@@ -324,6 +323,7 @@
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
+      "WBTC/USD",
       "WLD/USD",
       "XAGUSD",
       "XDG/USD",
@@ -577,17 +577,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIL/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "FLR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -687,7 +676,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "MON/USD": {
+      "MEGA/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -721,6 +710,17 @@
         "watch_only": true
       },
       "ONDO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "OP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -809,17 +809,6 @@
         "watch_only": true
       },
       "RLUSD/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "SHIB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -930,6 +919,17 @@
         "watch_only": true
       },
       "VVV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "WBTC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
