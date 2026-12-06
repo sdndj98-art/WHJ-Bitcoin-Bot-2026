@@ -1299,3 +1299,43 @@ The downloaded 72,000-hourly-bar Bitstamp artifact covers 2018-08-26T02:00Z thro
 - No PR-triggered workflow run was returned for this SHA, and combined commit status returned no status entries; the successful push workflow above is the concrete validation evidence. No claim is made that every workflow or scheduled job ran.
 - This is a documentation-only verification note. It does not establish fresh slow-momentum performance, CVD live continuity, or execution realism. The latest verified slow-momentum historical report remains run #32 (2026-11-22) as documented above; no newer isolated report artifact was verified in this review.
 - No strategy source, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, or strategy promotion occurred.
+
+
+## 2026-12-07 Baghdad exact-head recheck — F60
+
+### Repository / PR / divergence (fresh GitHub API reads)
+
+- PR #122 is still **open, draft, unmerged**, and targets `main`. Current PR head SHA is `8b633c54307be49b9159d4963fe9489e8b486670`; current base SHA is `8dbcc807399295f741a9702792d6c2abe861c346`.
+- Fresh `main...PR-head` comparison: **380 commits ahead / 1,290 behind**, merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`, status `diverged`. This supersedes earlier F58/F59 ahead/behind figures. Do not merge, rebase, or force-update this branch as part of this research task.
+- The immediately preceding main commits are automated snapshot/report updates; the newest observed main commit is `8dbcc807399295f741a9702792d6c2abe861c346` (shared paper portfolio snapshot). These operational commits do not validate the research branch.
+
+### Exact-head CI evidence
+
+- [Termux Repository Audit #2335](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47683194122) ran on the exact PR head SHA above, push event, and completed successfully.
+- Job: `Python syntax and unit tests`; Python 3.13.18.
+- Tracked Python compilation: passed.
+- Unit tests: **599 passed in 9.082 seconds**.
+- `git diff --check`: passed.
+- All job steps completed successfully. The run has no uploaded artifacts.
+- This verifies repository syntax/tests at this exact head only. It does **not** mean the isolated 17-candidate historical workflow, slow-momentum historical workflow, or gold historical workflow ran at this SHA.
+
+### Research workflow and report status
+
+- The current `.github/workflows/multi-strategy-isolated-research.yml` contains both `workflow_dispatch` and a path-filtered push trigger. Its source now defines a 70/30 historical report, 1x/2x/3x costs, a three-fold expanding-window selector, fixed-candidate fold summaries, regime attribution, bootstrap diagnostics, and trial manifests.
+- The workflow itself explicitly warns that the trailing 15% is **not** a pristine untouched holdout because earlier 70/30 experiments exposed that interval. Its regime attribution is descriptive conditional bar-return attribution, not an executable regime portfolio.
+- No run for this isolated workflow is present in the recent research-branch run list at the current head. The only run returned for exact head `8b633c5...` is Termux audit #2335. Therefore the current fixed-candidate Walk-Forward ranking code has **not** been verified by a fresh artifact in this review.
+- The slow-momentum workflow also has `workflow_dispatch` and path-filtered push triggers. The latest verified historical report remains the older run #32 / artifact 14776180050 documented in F58. No new slow-momentum artifact is claimed.
+- The current audit file's F59 entry was stale: it called `cdf3762a...` the current head. This F60 entry corrects that claim using the live PR head and exact-head workflow run. The earlier F59 history is retained as a time-stamped prior observation, not silently rewritten.
+
+### Results and limits carried forward
+
+- The 17-candidate Coinbase historical ranking remains the older run #30, 36,000 hourly observations and 10,800 OOS observations. All 17 reported negative net OOS return at 1x and worsened under 2x/3x; RSI14 was least negative (-1.36%) but had only 11 closed trades, periodic PF 0.350, and Sharpe -1.888. It is a descriptive ranking, not a winner.
+- The Bitstamp EMA/ADX study remains a separate experiment, not a member of the 17-candidate universe. Its thresholds were multiple-tested; ADX 15 was not the predeclared primary. No forward-paper sample is established.
+- Slow momentum run #32 remains negative for all three lookbacks and below the 30-trade screen.
+- GC=F remains futures-reference research only. The XAUUSD parser/contract tests exist, but there is still no broker-exported spot bid/ask history with the corresponding DST session calendar, contract size, commissions, observed slippage, and long/short swap schedule. No XAUUSD spot performance claim is supported.
+
+### Scope and actions
+
+- This F60 entry is documentation-only. No strategy code, tests, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed.
+- No workflow dispatch was available through the connected GitHub tool surface, and no local checkout/runtime was available; no new backtest or local test execution is claimed.
+- No live orders, Telegram messages, merge, deployment, or strategy promotion occurred.
