@@ -1374,3 +1374,51 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 
 - F62 is a documentation-only correction to the prior pending CI note. No strategy source, tests, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed.
 - No live orders, Telegram messages, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
+
+
+## 2026-12-08 artifact and exact-head verification — F63
+
+### Repository and PR state
+
+- Fresh branch ref: `9ad1a204eb496700c6ff385c97253b0e6fddfedb`.
+- PR #122: open, draft, unmerged, not mergeable; PR head is the same SHA. PR base SHA reported by the PR object is `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`.
+- Fresh `main...research` compare: main tip `35d2e19eb1d8d6da7985feb00cf31bbfab4dc547`; merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`; status diverged, 383 ahead / 1,297 behind.
+- No branch merge, rebase, or force update was performed.
+
+### Exact-head repository validation
+
+- [Termux Repository Audit #47892707775](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47892707775) ran on exact branch head `9ad1a204eb496700c6ff385c97253b0e6fddfedb`, event `push`, conclusion `success`.
+- Job `Python syntax and unit tests`: tracked Python compilation passed; **599 unit tests passed in 9.103 seconds** under Python 3.13.18; `git diff --check` passed. All listed job steps succeeded.
+- This is exact-head CI evidence for repository syntax/tests. It is not evidence that the isolated BTC, slow-momentum, or gold historical research workflows ran on this SHA.
+
+### Direct inspection of the latest retrievable research artifacts
+
+**BTC 17-candidate historical artifact**
+- [Scheduled run #47742183573](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47742183573), artifact [whj-multi-strategy-research-26, ID 16025614240](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47742183573/artifacts/16025614240), succeeded on code/head commit `2afc290349744e97cb3418c8061cc6ccd30e8e18`, not the current PR head.
+- The ZIP was downloaded and inspected. It contains `btc_strategy_universe_report.json`, `btc_strategy_universe_report.md`, and `btc_strategy_trial_manifest.json`; it does **not** contain the dataset snapshot or walk-forward manifest listed by the current workflow source. This is consistent with the older run commit, and means this artifact cannot validate the later workflow additions.
+- JSON confirms 36,000 Coinbase BTC-USD hourly candles, 10,800 chronological OOS candles, 17 manifest entries, dataset hash `b775cd3ec61cbd6783a5d38c1c8f740dc80700afbfb40a1115b0c2c0ea20b80c`, and `NO_CANDIDATE_PROMOTED`.
+- At 1x, every candidate's absolute OOS net return is negative. RSI14 is least negative at -1.471%, but only 11 closed trades, periodic PF 0.3117 and Sharpe -2.0400. At 2x/3x its net returns are -2.281%/-3.085%; the other 16 candidates also remain negative and materially deteriorate under stress. This is the descriptive ranking of the older run, not a fresh evaluation of current-head code.
+- The artifact's PBO field reports not computed due to partition constraints. Do not substitute the later source-code capability for an artifact result.
+
+**Gold futures reference artifact**
+- [Scheduled run #47744835969](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47744835969), artifact [whj-xauusd-gold-26, ID 16027761673](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47744835969/artifacts/16027761673), succeeded on the same older commit `2afc290349744e97cb3418c8061cc6ccd30e8e18).
+- The downloaded ZIP contains only JSON and Markdown reports, not the daily dataset snapshot. It describes Yahoo Finance `GC=F`, 2,515 daily bars (2016-12-06 to 2026-12-04), not broker XAUUSD spot.
+- In fold 3 the ATR-filtered candidate is +0.1323% at 1x but -0.2428% at 2x and -0.6161% at 3x; it also trails matched 25% buy-and-hold (+3.3175% at 1x). Trade counts across folds are sparse (6/7/9 for the ATR-filtered candidate). No candidate is promoted. Spread, broker markup, swap, and session-specific execution are absent.
+- Current gold workflow source now specifies snapshot output, but this older artifact does not prove that updated output path has run.
+
+**Slow momentum**
+- Latest retrievable artifact remains [run #45076926886 / artifact 14776180050](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/45076926886/artifacts/14776180050), generated 2026-11-22. It was downloaded and its report read. 1,499 daily bars from 36,000 Coinbase hourly bars; 450 OOS daily bars; canonical daily snapshot hash in the report is `0b8cf686acfb267bbb0cb400ae200608cd669aab8bd5d1aa556496d1bf4d30f6`.
+- 56/84/112-day OOS returns: -2.0545%/-7.2307%/-11.0823%; 2x: -3.1452%/-7.7005%/-11.9214%; 3x: -4.2220%/-8.1672%/-12.7512%; closed trades: 15/7/13. The best-relative 56-day variant remains negative, PF 0.7126, with only 15 trades and a bootstrap interval spanning zero. No candidate is promoted.
+- Current slow-momentum workflow source has manual dispatch and path-filtered push triggers, but no `schedule` trigger. No current-head isolated run was returned.
+
+### Current workflow-code versus artifact gap
+
+- Current `multi-strategy-isolated-research.yml` contains a three-fold expanding-window selector and a fixed-candidate ranking across all 17, regime diagnostics, bootstrap/PBO and additional manifests. No run for this workflow was returned for exact current head `9ad1a204...`; the only exact-head run was the Termux audit.
+- The successful BTC and GC=F artifacts above ran at `2afc290...`, before the current workflow/report contract. Do not claim their contents validate the later walk-forward or snapshot additions.
+- The PR's changed-file set includes `.github/workflows/btc-10usd-paper.yml` (hourly scheduled paper-ledger restore/save) and `.github/workflows/deploy-dashboard-pages.yml` (Pages deployment). These are outside the requested research-only scope. Keep PR #122 unmerged; separate/review these workflow changes before any future merge consideration. Neither was executed or changed in this review.
+
+### Scope and actions
+
+- This F63 entry is documentation-only. No strategy source, tests, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed.
+- No local research runtime or workflow-dispatch action was available in this session; no new backtest or local test execution is claimed.
+- No live orders, Telegram messages, merge, deployment, or strategy promotion occurred.
