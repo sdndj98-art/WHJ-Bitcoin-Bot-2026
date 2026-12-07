@@ -1346,3 +1346,31 @@ The downloaded 72,000-hourly-bar Bitstamp artifact covers 2018-08-26T02:00Z thro
 The F60 comparison's `baseSha` is the **current main branch tip** from `main...PR-head` comparison (`8dbcc807399295f741a9702792d6c2abe861c346`). The PR object itself reports `base.sha=d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`, which is the merge-base currently recorded in the PR metadata. These are different fields and must not be conflated. The comparison confirms main tip `8dbcc807...`, merge base `d1890f30...`, status `diverged`, **381 ahead / 1,290 behind** after the F60 documentation commit `5d8c2d4...`.
 
 The F60 documentation commit triggered [Termux Repository Audit #47711905917](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47711905917). At the time of this F61 note the run was in progress; no result is claimed here. The isolated BTC/slow-momentum/gold research workflows are not triggered by this audit-document-only change.
+
+
+## 2026-12-07 evening exact-head verification — F62
+
+### Repository and PR state
+
+- Fresh PR #122 metadata: open, draft, unmerged, not mergeable; head branch `research/global-evidence-strategy-lab-20261112`, exact head `4d02857f78db693f5f573066fdcc2ee01165b9da`, base `main`.
+- Fresh `main...PR-head` comparison: **382 commits ahead / 1,297 behind**, status `diverged`, merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`. This comparison's ahead/behind counts are not interchangeable with the PR object's `base.sha` field.
+- The previous F61 note called run #47711905917 in progress. A subsequent exact-head lookup identifies the successful push-triggered run below; this supersedes that pending status.
+
+### Exact-head CI
+
+- [Termux Repository Audit #2337](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47711931524) ran on exact head `4d02857f78db693f5f573066fdcc2ee01165b9da`, event `push`, conclusion `success`.
+- Job `Python syntax and unit tests`: tracked Python compilation passed; **599 tests passed in 8.824 seconds** under Python 3.13.18; `git diff --check` passed. All job steps completed successfully.
+- No PR-triggered run or combined commit status entries were returned for this SHA. No workflow artifacts were attached to this audit run.
+- This verifies the repository test suite and tracked Python syntax at this exact head only. It does not establish that the isolated slow-momentum, 17-strategy, or gold historical research workflows ran at this SHA.
+
+### Research evidence and unresolved limits
+
+- The current slow-momentum workflow source remains read-only, public-Coinbase-data research with `workflow_dispatch` and a path-filtered push trigger; it has no scheduled trigger. The latest historical report recorded in the branch remains run #32 / artifact 14776180050 (2026-11-22). No newer isolated slow-momentum artifact was verified in this review.
+- Run #32 reports all 56/84/112-day candidates negative at 1x/2x/3x, with 15/7/13 closed trades respectively; the 56-day candidate is less negative than matched buy-and-hold but remains negative, with concentrated winners and a bootstrap interval spanning zero. No candidate qualifies.
+- The OHLC simulator source and tests were inspected. Its next-open execution, adverse opening-gap fills, stop-first ambiguous collision rule, and conservative OHLC envelope remain explicit. It is not a spread/depth/market-impact, partial-fill, latency, or tick-path simulator. No confirmed source defect was established in this review.
+- No new historical performance claim or strategy qualification is made.
+
+### Scope
+
+- F62 is a documentation-only correction to the prior pending CI note. No strategy source, tests, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed.
+- No live orders, Telegram messages, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
