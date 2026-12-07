@@ -37,7 +37,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -45,20 +44,21 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "SHX/USD",
+          "RENDER/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
+          "TON/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
+          "XAUT/USDT",
           "XAUUSD",
           "XDG/USD",
           "XLM/USD",
@@ -103,7 +103,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -111,20 +110,21 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "SHX/USD",
+          "RENDER/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
+          "TON/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
+          "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -168,7 +168,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -176,20 +175,21 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "SHX/USD",
+          "RENDER/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
+          "TON/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
           "VVV/USD",
+          "WBTC/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
+          "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
           "XMR/USD",
@@ -238,34 +238,34 @@
       "status": "PAPER_READY"
     },
     {
-      "detail": "Found trade events in the portfolio snapshot.",
+      "detail": "Logger is online; no new trade events were generated in this cycle.",
       "metrics": {
         "logger_ready": true,
-        "new_trade_events": 1
+        "new_trade_events": 0
       },
       "name": "LOGGER",
-      "status": "RECORDS_AVAILABLE"
+      "status": "READY_NO_EVENTS"
     },
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 495,
-        "equity_usd": 92.6192,
+        "equity_usd": 93.0499,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.3808,
-        "return_pct": -7.3808,
+        "pnl_usd": -6.9501,
+        "return_pct": -6.9501,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-07T00:48:35.279760+00:00",
+  "generated_at_utc": "2026-12-07T09:12:58.516440+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-07T00:48:34.806429+00:00",
+  "source_updated_at": "2026-12-07T09:12:58.094983+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -303,7 +303,6 @@
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
-      "OP/USD",
       "PAXG/USD",
       "PEARL/USD",
       "PENGU/USD",
@@ -311,20 +310,21 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
-      "SHX/USD",
+      "RENDER/USD",
       "SOFID/USDT",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
-      "TRUMP/USD",
+      "TON/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
       "VVV/USD",
+      "WBTC/USD",
       "WLD/USD",
       "XAGUSD",
-      "XAUT/USD",
+      "XAUT/USDT",
       "XDG/USD",
       "XLM/USD",
       "XMR/USD",
@@ -720,17 +720,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "OP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "PAXG/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -808,7 +797,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "SHX/USD": {
+      "RENDER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -874,7 +863,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "TRUMP/USD": {
+      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -929,6 +918,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "WBTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "WLD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -951,7 +951,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "XAUT/USD": {
+      "XAUT/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
