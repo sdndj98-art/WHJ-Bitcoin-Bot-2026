@@ -1439,3 +1439,29 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 - The isolated slow-momentum workflow source remains manual-dispatch plus path-filtered push; no scheduled trigger was found. The latest retrievable slow-momentum artifact remains run #32 / artifact 14776180050; no newer run or artifact was verified.
 - The F63 section above contains an earlier branch snapshot (9ad1a204). The live branch has since advanced to 76dcdb397e9b571b502f9867ca3cd44e35acfb7c; use this F64 entry for the current-head CI statement.
 - No source, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
+
+
+## 2026-12-09 exact-head refresh — F66
+
+### Repository and PR state
+- Live PR #122 is open, draft, unmerged, and not mergeable. Head branch: `research/global-evidence-strategy-lab-20261112`; exact head SHA: `c766ae61dcbd5cf9560edf1ae13a5881909316aa` (commit message: `docs(research): correct exact-head CI link (F65)`). Base is `main` at `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`.
+- GitHub compare reports `diverged`: 386 commits ahead and 1,304 behind; merge base is `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`. Main comparison base currently resolves to `6ab9358f173af1bac7d04f1b36400a3e2cb4c13c`.
+- The PR changes 82 files. Its changed-file set includes `.github/workflows/btc-10usd-paper.yml` (scheduled paper-ledger restore/save path) and `.github/workflows/deploy-dashboard-pages.yml` (Pages deployment). Neither was executed or modified. These remain explicit out-of-scope review blockers; keep the PR unmerged.
+
+### Exact-head validation
+- Push-triggered Termux Repository Audit [run #2341](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/48127632372) is associated with the exact head SHA above and concluded `success`.
+- Its sole job, `Python syntax and unit tests`, reports successful completion for checkout, Python setup/version, compilation of tracked Python files, unit tests, and patch-whitespace check. The connector's job summary does not expose the unit-test count or duration; no count is inferred.
+- No pull-request-event workflow run was returned for this exact SHA. No new historical research artifact is established by this audit run.
+
+### Research workflow and artifact status
+- The current `.github/workflows/slow-momentum-isolated-research.yml` has `workflow_dispatch` and path-filtered `push` triggers; it has no scheduled trigger. Its workflow code computes 8/12/16-week daily momentum variants, per-trial dataset-hashed manifests, bootstrap uncertainty, and a CSCV/PBO diagnostic limited to those three declared variants. The latest artifact content directly retrievable in the report remains the historical run #32 snapshot; no exact-head refresh is claimed.
+- The current `.github/workflows/multi-strategy-isolated-research.yml` defines the isolated 17-candidate historical workflow. The current `rolling_walk_forward.py` implements expanding training windows, frozen next-block selection, fixed-candidate fold results, 1x/2x/3x cost scenarios, and descriptive regime attribution. Source presence is not evidence that this protocol has run on the current head. No exact-head 17-candidate Walk-Forward artifact was verified in this review.
+- `strategy_family_evaluator.py` explicitly measures completed-close signals at next-open fills and subsequent open-to-open returns. Its fixed percentage fee/slippage model still omits spread, depth, impact, latency, partial fills, and intrabar path. The regime groups are attribution diagnostics, not independently executable portfolios.
+- Historical 17-candidate Coinbase/Bitstamp rankings remain negative across all candidates in the previously verified reports. The least-negative RSI14 proxy is still not eligible (low trade count and negative risk-adjusted/absolute result). Do not promote based on relative ranking alone.
+- Slow Momentum's last report values remain historical OOS evidence only; the three lookbacks have low closed-trade counts and negative absolute net returns. The 8/12/16-week PBO scope, when computed, covers only those three declared variants and is not a global repository trial count or an untouched holdout.
+- Gold workflow remains explicitly GC=F continuous COMEX futures reference data. It is not XAUUSD spot. Broker-specific XAUUSD Bid/Ask, sessions/DST, contract size, commission, swap, and slippage data are still required before a spot evaluation can be considered valid.
+
+### Actions and safety
+- This F66 entry is documentation-only. No strategy source, evaluator, tests, workflow, paper ledger, balance, configured risk limit, schedule, credential, deployment setting, or order path was changed.
+- No local research execution or new backtest is claimed; the connected GitHub interface provided read and audit evidence but no workflow-dispatch operation was used.
+- No live order, Telegram message, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
