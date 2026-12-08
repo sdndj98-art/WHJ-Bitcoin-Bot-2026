@@ -1422,3 +1422,20 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 - This F63 entry is documentation-only. No strategy source, tests, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed.
 - No local research runtime or workflow-dispatch action was available in this session; no new backtest or local test execution is claimed.
 - No live orders, Telegram messages, merge, deployment, or strategy promotion occurred.
+
+
+## 2026-12-08 exact-head CI correction — F64
+
+- The live research branch ref was fetched at `76dcdb397e9b571b502f9867ca3cd44e35acfb7c`; its commit message is `docs(research): verify Dec 8 exact-head CI and inspect research artifacts (F63)`.
+- The exact-head push workflow lookup returned [Termux Repository Audit #2339](https://github.com/sdndj98-art/actions/runs/47932747964) — canonical repository link: https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47932747964 — with conclusion `success`.
+- The run's job record confirms all listed steps completed successfully: checkout, Python setup/version, tracked Python compilation, unit-test step, and patch-whitespace check.
+- The connector's job summary does not expose the unit-test count or test duration; this audit therefore records the test step as passed without inventing a count. No artifact was verified for this Termux audit run.
+- The exact-head status endpoint still reports `pending` with zero commit-status entries. This does not override the explicit successful Actions workflow run; it means no separate commit-status contexts were returned.
+- No PR-triggered workflow run was returned for this SHA. This is a push-triggered validation only.
+
+### Safety and review blockers
+
+- PR #122's changed-file list includes a newly added `.github/workflows/btc-10usd-paper.yml` whose source schedules hourly execution on `main`, restores/saves a paper ledger, writes a dashboard snapshot, and deploys Pages. This workflow was not run or changed in this review. It is outside the isolated research-only changes and must receive a separate explicit safety review before any merge consideration. Keep PR #122 unmerged.
+- The isolated slow-momentum workflow source remains manual-dispatch plus path-filtered push; no scheduled trigger was found. The latest retrievable slow-momentum artifact remains run #32 / artifact 14776180050; no newer run or artifact was verified.
+- The F63 section above contains an earlier branch snapshot (9ad1a204). The live branch has since advanced to 76dcdb397e9b571b502f9867ca3cd44e35acfb7c; use this F64 entry for the current-head CI statement.
+- No source, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
