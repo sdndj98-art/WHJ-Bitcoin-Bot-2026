@@ -1427,7 +1427,7 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 ## 2026-12-08 exact-head CI correction — F64
 
 - The live research branch ref was fetched at `76dcdb397e9b571b502f9867ca3cd44e35acfb7c`; its commit message is `docs(research): verify Dec 8 exact-head CI and inspect research artifacts (F63)`.
-- The exact-head push workflow lookup returned [Termux Repository Audit #2339](https://github.com/sdndj98-art/actions/runs/47932747964) — canonical repository link: https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47932747964 — with conclusion `success`.
+- The exact-head push workflow lookup returned [Termux Repository Audit #2339](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47932747964) — canonical repository link: https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/47932747964 — with conclusion `success`.
 - The run's job record confirms all listed steps completed successfully: checkout, Python setup/version, tracked Python compilation, unit-test step, and patch-whitespace check.
 - The connector's job summary does not expose the unit-test count or test duration; this audit therefore records the test step as passed without inventing a count. No artifact was verified for this Termux audit run.
 - The exact-head status endpoint still reports `pending` with zero commit-status entries. This does not override the explicit successful Actions workflow run; it means no separate commit-status contexts were returned.
