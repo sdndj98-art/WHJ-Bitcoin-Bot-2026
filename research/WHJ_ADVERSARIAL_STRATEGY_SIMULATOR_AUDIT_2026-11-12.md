@@ -1465,3 +1465,26 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 - This F66 entry is documentation-only. No strategy source, evaluator, tests, workflow, paper ledger, balance, configured risk limit, schedule, credential, deployment setting, or order path was changed.
 - No local research execution or new backtest is claimed; the connected GitHub interface provided read and audit evidence but no workflow-dispatch operation was used.
 - No live order, Telegram message, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
+
+
+## 2026-12-09 evening verification — F67
+
+### Refreshed comparison and PR safety
+- The audit file was fetched from the research branch before this update. Its recorded exact research head was `c766ae61dcbd5cf9560edf1ae13a5881909316aa` (F65).
+- A fresh GitHub compare of `main...research/global-evidence-strategy-lab-20261112` reports **387 commits ahead and 1,309 behind**, status `diverged`, with merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`. The current main comparison SHA is `a5999f59ce585f21b279361ae7c87c2df7099433`. These values supersede the older 386/1,304 comparison in F66.
+- PR #122 remains open and draft; the PR search returned no submitted reviews and no inline review threads. No merge or rebase was attempted.
+- The compare confirms 82 changed files, including `.github/workflows/btc-10usd-paper.yml` and `.github/workflows/deploy-dashboard-pages.yml`. These operational paper-ledger/Pages workflow changes remain outside the isolated research scope and are a hard review blocker. Keep PR #122 unmerged until separately reviewed and safely separated.
+
+### Exact-head CI and artifact check
+- Exact research head checked: `c766ae61dcbd5cf9560edf1ae13a5881909316aa`.
+- Push-triggered Termux Repository Audit [run #2341](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/48127632372) is associated with that exact SHA and has conclusion `success`.
+- Its sole job reports success for checkout, Python setup/version, tracked Python compilation, unit tests, and patch-whitespace validation. The available job summary does not expose a test count or duration; none is inferred. The run has no uploaded artifacts.
+- No pull-request-event or scheduled workflow run was returned for this SHA. In particular, no exact-head slow-momentum or 17-candidate historical artifact was verified.
+- The slow-momentum workflow source still has manual dispatch and path-filtered push triggers, no `schedule` trigger. The latest retrievable slow-momentum artifact remains run #45076926886 / artifact #14776180050, created 2026-11-22; it remains available and unexpired at the time of this check. Its historical metrics are not a fresh Dec 9 evaluation.
+- The current workflow definitions for slow momentum and the multi-strategy expanding-window evaluator are source evidence only; their presence does not prove those protocols ran on the current head.
+
+### Simulator review and actions
+- Current `rolling_walk_forward.py` is an expanding-window selector: candidates are ranked only on prior training history, and the chosen signal is frozen for the next contiguous test block. Its regime attribution is explicitly descriptive, not a separately executable regime portfolio. This does not cure fixed-cost execution assumptions.
+- Current `ohlc_execution_lab.py` retains next-open signal execution, adverse gap handling, stop-first ambiguous collision treatment, and a conservative OHLC envelope. Its documented default stop fill at stop price cannot resolve intrabar gaps; the optional bar-low fill is only a pessimistic sensitivity. Neither path models real bid/ask, depth, impact, latency, partial fills, or tick paths.
+- No confirmed source defect justified a runtime change in this review. This F67 entry is documentation-only; no tests or simulator code were changed. The exact-head CI above validates F65, not this F67 documentation commit.
+- No workflow dispatch operation was available/used, and no new backtest or local test execution is claimed. No paper ledger, balance, configured risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
