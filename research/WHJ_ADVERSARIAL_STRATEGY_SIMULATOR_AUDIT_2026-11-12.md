@@ -1488,3 +1488,29 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 - Current `ohlc_execution_lab.py` retains next-open signal execution, adverse gap handling, stop-first ambiguous collision treatment, and a conservative OHLC envelope. Its documented default stop fill at stop price cannot resolve intrabar gaps; the optional bar-low fill is only a pessimistic sensitivity. Neither path models real bid/ask, depth, impact, latency, partial fills, or tick paths.
 - No confirmed source defect justified a runtime change in this review. This F67 entry is documentation-only; no tests or simulator code were changed. The exact-head CI above validates F65, not this F67 documentation commit.
 - No workflow dispatch operation was available/used, and no new backtest or local test execution is claimed. No paper ledger, balance, configured risk limit, schedule, credential, deployment setting, or order path was changed. No live order, Telegram message, merge, deployment, or strategy promotion occurred. No Android/Termux device execution is claimed.
+
+
+
+## 2026-12-10 exact-head refresh — F68
+
+### Repository, PR, and CI
+- Exact PR #122 head: `75846ae680df59725e72e8a437bce6bac4741802` (`docs(research): refresh Dec 9 evening verification and PR divergence`). PR remains open, draft, unmerged, and GitHub reports it is not mergeable; base branch is `main` at `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`. The PR reports 388 commits and 82 changed files.
+- Fresh compare of `main...research/global-evidence-strategy-lab-20261112`: `diverged`, 388 ahead / 1,310 behind; merge base remains `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`. Current main comparison SHA is `377b7b04528cda1b341cab4fd6ff4475fd224fde`.
+- Push-triggered Termux Repository Audit [run #2343](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/48371360616) is associated with the exact head SHA and concluded `success`. Its job and every listed step succeeded: checkout, Python setup/version, tracked Python compilation, unit tests, and whitespace check. The run summary exposes no test count or duration, so neither is inferred. It uploaded no artifact. No pull-request-event run was returned for this head.
+- The preceding exact-head audit #2342 for F66 also concluded success; it is superseded by #2343 for current-head validation.
+
+### Research workflow and artifact verification
+- The current isolated multi-strategy workflow source was inspected. It declares all 17 candidate signals, 70/30 chronological OOS evaluation, 1x/2x/3x cost stress, matched buy-and-hold, three expanding-window folds, fixed-candidate fold ranking, regime attribution, manifests, and a dataset snapshot. It explicitly warns that the trailing 15% is not a pristine holdout because prior reports already exposed it.
+- No run of `.github/workflows/multi-strategy-isolated-research.yml` was found among the latest 100 repository Actions runs for the research branch. The latest research-branch run in that listing is Termux audit #2343; the multi-strategy workflow was not executed on this head. Therefore no current-head 17-candidate ranking, walk-forward result, or dataset artifact is claimed.
+- Historical multi-strategy artifact #16025614240 (run #47742183573) is attached to branch `main`, commit `2afc290349744e97cb3418c8061cc6ccd30e8e18`, not this research PR head. It must not be presented as a fresh result for F68.
+- Slow-momentum workflow source was re-read. It is manual-dispatch plus path-filtered push, with no scheduled trigger. Artifact #14776180050 (run #45076926886) remains the latest retrievable report and is historical, dated 2026-11-22; its three-variant PBO scope is not a repository-wide trial census. No fresh slow-momentum report is claimed.
+- The 17-candidate evaluator still uses completed-close signals, next-open exposure changes, and open-to-open returns. Its fixed fee/slippage proxy does not model venue spread, depth, impact, latency, partial fills, or tick-level path. The rolling selector's regime output is descriptive attribution, not separately executable regime portfolios; causal signal-builder behavior still requires prefix-invariance tests.
+
+### Gold separation
+- The current gold workflow was inspected. It downloads Yahoo Finance `GC=F` daily continuous COMEX futures reference data and applies three chronological OOS folds with 1x/2x/3x fixed cost proxies. It explicitly states this is not broker XAUUSD spot and omits broker Bid/Ask, swap/financing, markup, and session/holiday differences.
+- No broker-validated XAUUSD spot artifact was verified in this run. GC=F results remain a separate futures-reference experiment and cannot qualify a spot strategy.
+
+### Safety and actions
+- This F68 entry is documentation-only. No evaluator, signal, workflow, test, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order route was changed.
+- The available GitHub connector exposes read operations and no workflow-dispatch action in this session; no manual research workflow was started. No local or Termux execution is claimed.
+- Keep PR #122 unmerged: its 82-file diff still includes scheduled paper-ledger workflow and Pages deployment workflow changes outside this isolated research task. No merge, rebase, deployment, live order, Telegram message, or strategy promotion occurred.
