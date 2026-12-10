@@ -1514,3 +1514,30 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 - This F68 entry is documentation-only. No evaluator, signal, workflow, test, paper ledger, balance, risk limit, schedule, credential, deployment setting, or order route was changed.
 - The available GitHub connector exposes read operations and no workflow-dispatch action in this session; no manual research workflow was started. No local or Termux execution is claimed.
 - Keep PR #122 unmerged: its 82-file diff still includes scheduled paper-ledger workflow and Pages deployment workflow changes outside this isolated research task. No merge, rebase, deployment, live order, Telegram message, or strategy promotion occurred.
+
+## 2026-12-10 evening exact-head verification — F69
+
+### Repository and PR state
+- PR #122 head at review start: `7094151707a8ff385721562b94947b3b23566891`, commit message `docs(research): record Dec 10 exact-head evidence audit (F68)`. PR #122 is open, draft, unmerged, and GitHub reports `mergeable=false`; it contains 82 changed files.
+- Fresh compare of `main...${branch}`: `diverged`, 389 commits ahead and 1,313 behind; merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`. The main tip returned by the compare is `cb1c9ac8b36884c1542c63ff1f39c765b317e05b`.
+- The PR diff still includes `.github/workflows/btc-10usd-paper.yml` and `.github/workflows/deploy-dashboard-pages.yml`, alongside the existing main-branch shared paper engine and Pages deployment. This duplicate paper-ledger/schedule/deployment architecture remains a hard merge blocker; no workflow was dispatched and no operational workflow was changed.
+
+### Exact-head CI
+- Push-triggered Termux Repository Audit [run #2344](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/48423515390) is associated with exact head `7094151707a8ff385721562b94947b3b23566891` and concluded `success`.
+- The sole job, `Python syntax and unit tests`, completed successfully. Its downloaded log confirms Python 3.13.18, tracked Python compilation success, **599 tests passed in 8.608 seconds**, and `git diff --check` success.
+- Run #2344 has no uploaded artifacts. No pull-request-event run was returned for this SHA. This validates the exact F68 head, not this F69 documentation update.
+
+### Slow-momentum artifact freshness
+- The isolated slow-momentum workflow source was rechecked. It has `workflow_dispatch` and path-filtered `push` triggers, but no `schedule` trigger. The report code records a dataset hash, candidate trial manifests, block-bootstrap intervals, and CSCV/PBO scoped only to the three declared 8/12/16-week variants.
+- GitHub still lists run #32 / artifact #14776180050 as available, size 59,052 bytes, created 2026-11-22 22:19:40 UTC, expiring 2026-12-22 22:19:39 UTC, digest `sha256:4f0d2da12f0117c0a09fb5ec27dcfedc0d94e4ad473e8a4417ebac0368d2e2a8`. Its head SHA is `f27c762ce52cb0c2bb714dfdd7d88d2f33890608`, not the current PR head.
+- No fresh slow-momentum run or artifact on the current head was found. Historical performance values must not be presented as a Dec 10 rerun.
+
+### Simulator and evidence limits
+- The inspected `ohlc_execution_lab.py` remains a conservative OHLC research simulator: next-open execution, adverse gap treatment, stop-first ambiguous intrabar collision, and an OHLC liquidation envelope. The default stop-price fill cannot resolve unobserved intrabar gaps; the optional bar-low fill is a pessimistic sensitivity, not a verified fill.
+- Real bid/ask, order-book depth, volume-dependent market impact, partial fills, latency, and tick-level intrabar reconstruction remain absent. No source defect was established in this review, so no simulator runtime change was made.
+- Historical slow-momentum results and previously retrieved BTC candidate reports remain historical evidence only. The slow-momentum artifact's PBO, if present, covers only its three declared variants; it is not a global experiment census or an untouched holdout.
+
+### Actions and safety
+- This F69 entry is documentation-only. It records current-head evidence and does not change signals, evaluators, tests, workflow triggers, paper accounts, ledgers, balances, risk limits, schedules, credentials, deployments, or order paths.
+- The connected GitHub actions used in this review provide no workflow-dispatch operation; no isolated backtest was started. No local/Termux execution is claimed.
+- No live orders, Telegram messages, merges, deployments, paper-ledger mutations, resets, or strategy promotions occurred.
