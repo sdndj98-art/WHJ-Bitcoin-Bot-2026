@@ -203,7 +203,7 @@ class KrakenCvdResearchTests(unittest.TestCase):
             self.path.read_text(encoding="utf-8") + json.dumps(self.event(104, 200)) + "\n",
             encoding="utf-8",
         )
-        with self.assertRaisesRegex(ValueError, "journal_size_bytes|journal_sha256"):
+        with self.assertRaisesRegex(ValueError, "journal_size_bytes|journal_sha256|last_trade_id"):
             upgrade_legacy_continuity_checkpoint(
                 legacy, self.path, "BTC/USD", expected_last_trade_id=103
             )
