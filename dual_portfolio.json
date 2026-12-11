@@ -6,7 +6,7 @@
   "compounding_enabled": true,
   "sizing_mode": "SHARED_100USD_EQUITY_FRACTION",
   "initial_capital_usd": 100.0,
-  "updated_at": "2026-12-10T07:46:45.256513+00:00",
+  "updated_at": "2026-12-11T00:51:34.635351+00:00",
   "shared_portfolio": {
     "mode": "PAPER_ONLY",
     "live_trading_enabled": false,
@@ -42,12 +42,12 @@
     "fees_usd": 2.6352994592,
     "feed_status": "COINBASE_BTC_USD_HOURLY_HEALTHY",
     "status": "PAPER_RUNNING",
-    "last_price_usd": 48813.07,
+    "last_price_usd": 46884.03,
     "open_position": false,
     "cash_usd": 92.494013221,
     "data_quality": {
       "quality": "HEALTHY",
-      "latest_closed_candle_age_minutes": 46.15,
+      "latest_closed_candle_age_minutes": 50.93,
       "total_hourly_candles": 7200,
       "observed_hourly_candles": 7200,
       "imputed_hourly_candles": 0,
@@ -73,22 +73,22 @@
     "return_pct": 0.0,
     "closed_trades": 0,
     "fees_usd": 0.0,
-    "feed_status": "FEED_BLOCKED",
-    "status": "FEED_BLOCKED",
-    "strategy_signal": "WATCH_ONLY",
+    "feed_status": "PAPER_DAILY_READY",
+    "status": "PAPER_DAILY_READY",
+    "strategy_signal": "DAILY_PAPER_ENABLED",
     "entry_consensus": {
       "approved_by_consensus": false,
-      "reason": "NO_VALIDATED_DAILY_FEED"
+      "reason": "NO_ENTRY_EVENT_THIS_RUN"
     },
-    "last_error": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}",
+    "last_error": null,
     "new_trades": [],
     "account_scope": "SHARED_100USD_PAPER",
     "independent_ledger_enabled": false,
-    "paper_execution_enabled": false,
-    "last_price_usd": null,
-    "quote_timestamp": null,
-    "quote_age_seconds": null,
-    "history_interval": null,
+    "paper_execution_enabled": true,
+    "last_price_usd": 3663.379883,
+    "quote_timestamp": "2026-12-11T00:51:23Z",
+    "quote_age_seconds": -25.7,
+    "history_interval": "1d",
     "source": "Gold-API spot + goldprice.dev daily bars",
     "bid_usd_oz": null,
     "ask_usd_oz": null,
@@ -393,79 +393,79 @@
     "daily_history_provider": "goldprice.dev",
     "markets": {
       "XAUUSD": {
-        "status": "FEED_BLOCKED",
-        "paper_execution_enabled": false,
+        "status": "PAPER_DAILY_READY",
+        "paper_execution_enabled": true,
         "symbol": "XAUUSD",
-        "provider": null,
-        "last_price_usd": null,
-        "price_unit": null,
-        "quote_age_seconds": null,
-        "quote_timestamp": null,
-        "history_interval": null,
-        "closed_daily_bars": 0,
-        "latest_closed_candle": null,
-        "closed_trades": 0,
-        "reason": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}"
+        "provider": "Gold-API public spot (approximately 30-second refresh)",
+        "last_price_usd": 3663.379883,
+        "price_unit": "troy_ounce",
+        "quote_age_seconds": -25.7,
+        "quote_timestamp": "2026-12-11T00:51:23Z",
+        "history_interval": "1d",
+        "closed_daily_bars": 22,
+        "latest_closed_candle": 1796860800,
+        "reason": null,
+        "closed_trades": 0
       },
       "XAGUSD": {
-        "status": "FEED_BLOCKED",
-        "paper_execution_enabled": false,
+        "status": "PAPER_DAILY_READY",
+        "paper_execution_enabled": true,
         "symbol": "XAGUSD",
-        "provider": null,
-        "last_price_usd": null,
-        "price_unit": null,
-        "quote_age_seconds": null,
-        "quote_timestamp": null,
-        "history_interval": null,
-        "closed_daily_bars": 0,
-        "latest_closed_candle": null,
-        "closed_trades": 0,
-        "reason": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}"
+        "provider": "Gold-API public spot (approximately 30-second refresh)",
+        "last_price_usd": 42.885502,
+        "price_unit": "troy_ounce",
+        "quote_age_seconds": -25.7,
+        "quote_timestamp": "2026-12-11T00:51:23Z",
+        "history_interval": "1d",
+        "closed_daily_bars": 22,
+        "latest_closed_candle": 1796860800,
+        "reason": null,
+        "closed_trades": 0
       },
       "XCUUSD": {
-        "status": "FEED_BLOCKED",
+        "status": "SPOT_ONLY_HISTORY_BLOCKED",
         "paper_execution_enabled": false,
         "symbol": "XCUUSD",
-        "provider": null,
-        "last_price_usd": null,
-        "price_unit": null,
-        "quote_age_seconds": null,
-        "quote_timestamp": null,
+        "provider": "Gold-API public spot (approximately 30-second refresh)",
+        "last_price_usd": 5.56322,
+        "price_unit": "pound",
+        "quote_age_seconds": 5.9,
+        "quote_timestamp": "2026-12-11T00:51:26Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
         "closed_trades": 0,
-        "reason": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}"
+        "reason": "goldprice.dev free tier plan-gates HG daily OHLC"
       },
       "XPTUSD": {
-        "status": "FEED_BLOCKED",
+        "status": "SPOT_ONLY_RESEARCH",
         "paper_execution_enabled": false,
         "symbol": "XPTUSD",
-        "provider": null,
-        "last_price_usd": null,
-        "price_unit": null,
-        "quote_age_seconds": null,
-        "quote_timestamp": null,
+        "provider": "Gold-API public spot (approximately 30-second refresh)",
+        "last_price_usd": 1300.900024,
+        "price_unit": "troy_ounce",
+        "quote_age_seconds": 5.9,
+        "quote_timestamp": "2026-12-11T00:51:26Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
         "closed_trades": 0,
-        "reason": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}"
+        "reason": "No validated free daily OHLC feed for this metal"
       },
       "XPDUSD": {
-        "status": "FEED_BLOCKED",
+        "status": "SPOT_ONLY_RESEARCH",
         "paper_execution_enabled": false,
         "symbol": "XPDUSD",
-        "provider": null,
-        "last_price_usd": null,
-        "price_unit": null,
-        "quote_age_seconds": null,
-        "quote_timestamp": null,
+        "provider": "Gold-API public spot (approximately 30-second refresh)",
+        "last_price_usd": 888.25,
+        "price_unit": "troy_ounce",
+        "quote_age_seconds": 6.9,
+        "quote_timestamp": "2026-12-11T00:51:25Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
         "closed_trades": 0,
-        "reason": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}"
+        "reason": "No validated free daily OHLC feed for this metal"
       }
     }
   },
@@ -474,8 +474,8 @@
     "markets_scanned": [
       "AAVE/USD",
       "ADA/USD",
-      "AERO/USD",
       "ALGO/USD",
+      "APE/USD",
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
@@ -484,46 +484,48 @@
       "CAP/USD",
       "CC/USD",
       "CRV/USD",
-      "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
       "ENA/USD",
       "ETH/USD",
-      "FARTCOIN/USD",
       "FET/USD",
-      "FIDD/USD",
       "FIGHT/USD",
       "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICP/USD",
       "INJ/USD",
+      "KAS/USD",
       "LINK/USD",
       "LTC/USD",
       "MON/USD",
       "NEAR/USD",
       "NIGHT/USD",
-      "ONDO/USD",
       "PAXG/USD",
+      "PEARL/USD",
+      "PENGU/USD",
       "PEPE/USD",
-      "POL/USD",
+      "PIEVERSE/USD",
       "PUMP/USD",
+      "QCAD/USD",
       "QNT/USD",
       "RENDER/USD",
       "RLUSD/USDT",
-      "SOFID/USD",
+      "SOFID/USDT",
       "SOL/USD",
-      "SPX/USD",
       "STRK/USD",
       "SUI/USD",
+      "SYN/USD",
       "TAO/USD",
-      "TRUMP/USD",
+      "TEL/USD",
+      "TON/USD",
       "TRUST/USD",
       "TRX/USD",
       "UNI/USD",
-      "USELESS/USD",
       "VVV/USD",
+      "XAGUSD",
       "XAUT/USDT",
+      "XAUUSD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
@@ -533,92 +535,90 @@
       "ZRO/USD"
     ],
     "markets_with_errors": {
-      "STRN/USD": "Fewer than 51 completed hourly candles",
-      "XAGUSD": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}",
-      "XAUUSD": "goldprice.dev HTTP 404: {\"error\": \"Symbol not found\"}"
+      "STRN/USD": "Fewer than 51 completed hourly candles"
     },
     "seeded_markets": [],
-    "processed_closed_candles": 11712,
+    "processed_closed_candles": 20676,
     "events_this_run": [],
     "strategy_diagnostics": {
       "sma_trend": {
-        "candles_evaluated": 1464,
-        "entry_signals": 772,
-        "exit_signals": 692,
+        "candles_evaluated": 2588,
+        "entry_signals": 1015,
+        "exit_signals": 1573,
         "opened": 0,
-        "blocked": 772,
+        "blocked": 1015,
         "block_reasons": {
-          "RISK_PAUSED": 772
+          "RISK_PAUSED": 1015
         }
       },
       "ema_trend": {
-        "candles_evaluated": 1464,
-        "entry_signals": 650,
-        "exit_signals": 814,
+        "candles_evaluated": 2584,
+        "entry_signals": 852,
+        "exit_signals": 1732,
         "opened": 0,
-        "blocked": 650,
+        "blocked": 852,
         "block_reasons": {
-          "RISK_PAUSED": 650
+          "RISK_PAUSED": 852
         }
       },
       "rsi_momentum": {
-        "candles_evaluated": 1464,
-        "entry_signals": 657,
-        "exit_signals": 807,
+        "candles_evaluated": 2584,
+        "entry_signals": 822,
+        "exit_signals": 1762,
         "opened": 0,
-        "blocked": 657,
+        "blocked": 822,
         "block_reasons": {
-          "RISK_PAUSED": 657
+          "RISK_PAUSED": 822
         }
       },
       "sma200_regime": {
-        "candles_evaluated": 1464,
-        "entry_signals": 160,
-        "exit_signals": 1304,
+        "candles_evaluated": 2584,
+        "entry_signals": 311,
+        "exit_signals": 2273,
         "opened": 0,
-        "blocked": 160,
+        "blocked": 311,
         "block_reasons": {
-          "RISK_PAUSED": 160
+          "RISK_PAUSED": 311
         }
       },
       "ema50_200_regime": {
-        "candles_evaluated": 1464,
-        "entry_signals": 181,
-        "exit_signals": 1283,
+        "candles_evaluated": 2584,
+        "entry_signals": 497,
+        "exit_signals": 2087,
         "opened": 0,
-        "blocked": 181,
+        "blocked": 497,
         "block_reasons": {
-          "RISK_PAUSED": 181
+          "RISK_PAUSED": 497
         }
       },
       "bollinger_mean_reversion": {
-        "candles_evaluated": 1464,
-        "entry_signals": 62,
+        "candles_evaluated": 2584,
+        "entry_signals": 186,
         "exit_signals": 0,
         "opened": 0,
-        "blocked": 62,
+        "blocked": 186,
         "block_reasons": {
-          "RISK_PAUSED": 62
+          "RISK_PAUSED": 186
         }
       },
       "rsi14_mean_reversion": {
-        "candles_evaluated": 1464,
-        "entry_signals": 111,
+        "candles_evaluated": 2584,
+        "entry_signals": 529,
         "exit_signals": 0,
         "opened": 0,
-        "blocked": 111,
+        "blocked": 529,
         "block_reasons": {
-          "RISK_PAUSED": 111
+          "RISK_PAUSED": 529
         }
       },
       "compound_momentum": {
-        "candles_evaluated": 1464,
-        "entry_signals": 494,
-        "exit_signals": 846,
+        "candles_evaluated": 2584,
+        "entry_signals": 504,
+        "exit_signals": 1878,
         "opened": 0,
-        "blocked": 494,
+        "blocked": 504,
         "block_reasons": {
-          "RISK_PAUSED": 494
+          "RISK_PAUSED": 504
         }
       }
     },
