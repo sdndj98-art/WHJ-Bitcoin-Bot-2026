@@ -1541,3 +1541,57 @@ The F60 documentation commit triggered [Termux Repository Audit #47711905917](ht
 - This F69 entry is documentation-only. It records current-head evidence and does not change signals, evaluators, tests, workflow triggers, paper accounts, ledgers, balances, risk limits, schedules, credentials, deployments, or order paths.
 - The connected GitHub actions used in this review provide no workflow-dispatch operation; no isolated backtest was started. No local/Termux execution is claimed.
 - No live orders, Telegram messages, merges, deployments, paper-ledger mutations, resets, or strategy promotions occurred.
+
+
+## 2026-12-12 exact-head refresh — F70 / historical 17-candidate artifact verified
+
+### Repository and current-head CI
+- Research branch ref resolves to `ff7cc767cc39db7574171097f0f4fbf85951ff19`; latest commit message: `test: accept cursor mismatch as legacy journal integrity failure` (2026-12-11T18:47:22Z).
+- PR #122 remains open, draft, unmerged; base is `main`; GitHub reports `mergeable=false`; 82 changed files.
+- Fresh compare: `main...research/global-evidence-strategy-lab-20261112` is `diverged`, 391 commits ahead / 1,319 behind; merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`.
+- Exact-head push audit [run #2346](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/48851153249) succeeded on `ff7cc767cc39db7574171097f0f4fbf85951ff19`. Downloaded job log confirms Python 3.13.18, compilation success, **599 tests passed in 7.510 seconds**, and `git diff --check` success. The run uploaded no artifacts. No new multi-strategy or slow-momentum run is associated with this current head.
+
+### Historical multi-strategy artifact — corrected evidence status
+A successful research-branch multi-strategy run does exist; it must not be described as absent. The newest such run exposed by the branch's recent-run listing is:
+- Workflow [run #62](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/45280464657), completed successfully 2026-11-23T22:33:22Z.
+- Artifact [whj-multi-strategy-research-62](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/45280464657/artifacts/14869271782), 9,392,383 bytes, expires 2026-12-23T22:33:20Z, GitHub digest `sha256:721c71865c2e76f830db5867d4a4d62dc06ff1c7a70868ac0f1a7c9a5246760f`.
+- Artifact downloaded and inspected directly. ZIP contains JSON report, candidate and walk-forward manifests, Markdown report, and compressed hourly dataset. Recomputed SHA-256 of the decompressed canonical dataset matched the report: `f3f4f857e54a402c98b03cf971f1a1aa00223c6912e0ea793bd6d31c30c554f9`.
+- Artifact code commit: `a60685becdc5b7693fa461ee17b8bafea3e04f06` — this is an earlier research-branch commit, not current head `ff7cc767`.
+- Data: Coinbase public BTC-USD hourly spot, 36,000 bars; 2022-10-15T22:00Z to 2026-11-23T21:00Z; 10,800 chronological OOS bars (70/30 split); 13 imputed hourly bars explicitly disclosed. No second-venue replication in this artifact.
+
+### All 17 candidates — fixed-candidate expanding walk-forward ranking
+The artifact evaluates three contiguous 3,600-bar test folds after a 19,800-bar initial training window. Each fold selects using only earlier training data, then freezes the selected candidate for the next test block. The selected candidate was `sma200_regime` in all three folds; its fold net returns were -8.3633%, -6.5015%, and -10.8447%, and fold excess returns versus matched buy-and-hold were -10.2724, -4.5936, and -3.9033 percentage points. The aggregate fixed-candidate ranking below evaluates each of the 17 candidates across those same folds; it is a historical diagnostic, not a pristine holdout.
+
+| Rank | Candidate | 1x net % | 2x net % | 3x net % | Max DD % | Closed trades | PF | Sortino | WF status |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | RSI14 mean reversion | -1.3996 | -2.4301 | -3.4502 | 1.7534 | 14 | 0.4293 | -2.0188 | insufficient trades |
+| 2 | Bollinger mean reversion | -9.4942 | -15.7850 | -21.6406 | 9.5319 | 96 | 0.3127 | -5.1198 | insufficient regime coverage |
+| 3 | Volatility squeeze breakout | -11.5446 | -23.5286 | -33.8926 | 11.6377 | 194 | 0.4440 | -6.3872 | no pass |
+| 4 | Z-score20 mean reversion | -12.4586 | -22.5376 | -31.4593 | 12.4826 | 163 | 0.4653 | -5.9001 | insufficient regime coverage |
+| 5 | Donchian 55/20 breakout | -13.6953 | -26.0013 | -36.5563 | 13.6953 | 205 | 0.4220 | -7.1534 | insufficient regime coverage |
+| 6 | Volume-confirmed breakout | -13.7162 | -27.8288 | -39.6371 | 15.3641 | 238 | 0.4936 | -6.3129 | no pass |
+| 7 | RSI2 mean reversion | -19.2098 | -33.3805 | -45.0696 | 19.3199 | 257 | 0.3548 | -8.3127 | insufficient regime coverage |
+| 8 | ATR channel breakout | -21.7734 | -39.1618 | -52.6895 | 22.6021 | 335 | 0.4150 | -8.6416 | no pass |
+| 9 | SMA200 regime | -23.5841 | -35.0918 | -44.8699 | 25.3867 | 217 | 0.8726 | -3.9836 | insufficient regime coverage |
+| 10 | Donchian 20/10 breakout | -23.6034 | -41.9948 | -55.9632 | 24.3218 | 367 | 0.4224 | -9.1031 | no pass |
+| 11 | ROC120 momentum | -25.5372 | -37.9729 | -48.3353 | 27.1127 | 243 | 0.8408 | -4.5879 | insufficient regime coverage |
+| 12 | ROC60 momentum | -27.9559 | -41.6091 | -52.6786 | 29.3271 | 280 | 0.8158 | -5.3130 | insufficient regime coverage |
+| 13 | EMA12/26 trend | -32.5028 | -50.7500 | -64.0685 | 32.6872 | 420 | 0.8030 | -6.2002 | no pass |
+| 14 | SMA20/50 trend | -31.5542 | -48.8824 | -61.8279 | 31.5542 | 389 | 0.7464 | -7.0549 | no pass |
+| 15 | OBV trend confirmation | -38.8432 | -59.8567 | -73.6542 | 39.2200 | 561 | 0.7480 | -7.8659 | no pass |
+| 16 | ROC20 momentum | -31.2885 | -49.0676 | -62.2507 | 31.3739 | 399 | 0.7630 | -6.8575 | insufficient regime coverage |
+| 17 | Stochastic reversal | -41.7360 | -66.0825 | -80.2595 | 41.7360 | 721 | 0.2658 | -14.8384 | no pass |
+
+- Fixed-candidate walk-forward ranking: **0/17 passed**. All 17 have negative 1x, 2x and 3x net returns; all Sortino values are negative. RSI14 is only the least-negative descriptive result and has 14 closed trades, below the 30-trade gate.
+- CSCV/PBO was 0.085714 across 17 supplied candidate return streams, eight partitions, 35 splits and 10,792 used observations (7 newest observations trimmed). The selection metric is in-sample Sharpe. This is a conditional diagnostic on the already examined historical OOS segment; it is not a future-profit probability, does not account for undisclosed repository-wide trials, and does not create an untouched holdout.
+- The artifact flags `live_orders=false`, `paper_ledgers_read_or_written=false`, and `promotion_status=NO_CANDIDATE_PROMOTED`.
+
+### Slow momentum and gold
+- Slow-momentum source still has manual dispatch plus path-filtered push and no schedule. Latest retrievable run remains [#32](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/45076926886), with historical artifact only; it is not a current-head rerun.
+- The isolated XAUUSD parser/contract is present and covered by tests in the 599-test suite. It validates bid/ask, sessions, gaps, contract/cost assumptions, commission, swap and triple swap. No broker-verified XAUUSD bid/ask dataset or current-head spot backtest artifact was verified. GC=F remains a separate futures-reference path, not spot evidence.
+
+### Safety and next step
+- Current-head CI is green, but the 17-candidate performance artifact is from 2026-11-23 and code SHA `a60685be`, not the current 2026-12-11 head. No new performance run is claimed.
+- The PR still adds `.github/workflows/btc-10usd-paper.yml` and `.github/workflows/deploy-dashboard-pages.yml` among its 82 files. Together with the 391-ahead / 1,319-behind divergence, these remain explicit review/merge blockers.
+- This F70 entry is documentation-only. No source, strategy, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment, or order path was changed. No workflow dispatch was available through the connected GitHub actions in this run. No live orders, Telegram messages, merge, or deployment occurred.
+- Next research step: run the isolated 17-candidate workflow on the exact current branch head, archive its JSON + compressed dataset + manifests, and rerun prefix-invariance / fold-boundary checks against that same code/data snapshot. Keep all candidates unpromoted until a separate venue replication and a genuinely untouched final holdout are available.
