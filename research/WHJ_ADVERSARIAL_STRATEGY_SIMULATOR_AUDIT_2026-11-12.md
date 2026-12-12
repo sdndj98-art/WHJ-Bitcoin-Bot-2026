@@ -1595,3 +1595,17 @@ The artifact evaluates three contiguous 3,600-bar test folds after a 19,800-bar 
 - The PR still adds `.github/workflows/btc-10usd-paper.yml` and `.github/workflows/deploy-dashboard-pages.yml` among its 82 files. Together with the 391-ahead / 1,319-behind divergence, these remain explicit review/merge blockers.
 - This F70 entry is documentation-only. No source, strategy, test, workflow, paper ledger, balance, risk limit, schedule, credential, deployment, or order path was changed. No workflow dispatch was available through the connected GitHub actions in this run. No live orders, Telegram messages, merge, or deployment occurred.
 - Next research step: run the isolated 17-candidate workflow on the exact current branch head, archive its JSON + compressed dataset + manifests, and rerun prefix-invariance / fold-boundary checks against that same code/data snapshot. Keep all candidates unpromoted until a separate venue replication and a genuinely untouched final holdout are available.
+
+
+## 2026-12-12 evening verification — F71 correction to F70 head record
+
+The F70 section immediately above contains a stale branch-head statement. The live GitHub branch ref and PR #122 were re-fetched for this review; use the following current values instead:
+
+- Research branch and PR #122 head: `7c0ae567c304701e5942af7b8615d56ce052b9be` (F70, documentation-only; parent `ff7cc767cc39db7574171097f0f4fbf85951ff19`). The F70 section's statement that the branch still resolves to `ff7cc767` describes its parent, not the current head.
+- PR #122: open, draft, unmerged; GitHub reports `mergeable=false`; 82 changed files.
+- Fresh GitHub compare: `main...research/global-evidence-strategy-lab-20261112` is `diverged`, 392 commits ahead / 1,322 behind; merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`.
+- Exact-head push audit [run #2346](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/48892269649) ran on F70 commit `7c0ae567c304701e5942af7b8615d56ce052b9be` and succeeded. Its job log confirms Python 3.13.18, tracked Python compilation success, **599 tests passed in 6.864 seconds**, and `git diff --check` success. The run uploaded no artifacts.
+- The earlier multi-strategy artifact remains historical: run #62 / artifact #14869271782 reports source code commit `a60685be`, not F70. Its GitHub artifact metadata was rechecked; no current-head performance rerun is claimed here.
+- The isolated slow-momentum workflow source was rechecked: it is active, with manual dispatch and a path-filtered push trigger; it has no schedule. No slow-momentum run appeared in the latest 100 repository workflow runs inspected, so run #32 remains the last verified historical result. No new PBO or candidate performance result is claimed.
+
+This F71 correction is documentation-only. It does not change simulator code, strategies, tests, workflow triggers, paper accounts, ledgers, balances, risk limits, schedules, credentials, deployments, or order paths. No workflow dispatch was performed; no dispatch action was available in the connected GitHub tools. No live orders, Telegram messages, merges, deployments, paper-ledger mutations, resets, or strategy promotions occurred.
