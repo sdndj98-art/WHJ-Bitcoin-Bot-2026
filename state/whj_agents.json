@@ -24,8 +24,8 @@
           "EVAA/USD",
           "FARTCOIN/USD",
           "FET/USD",
+          "FIDD/USD",
           "FIGHT/USD",
-          "FLR/USD",
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -34,7 +34,6 @@
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
-          "LCX/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -55,6 +54,7 @@
           "STRN/USD",
           "SUI/USD",
           "TAO/USD",
+          "TNSR/USD",
           "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
@@ -90,8 +90,8 @@
           "EVAA/USD",
           "FARTCOIN/USD",
           "FET/USD",
+          "FIDD/USD",
           "FIGHT/USD",
-          "FLR/USD",
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -100,7 +100,6 @@
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
-          "LCX/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -121,6 +120,7 @@
           "STRN/USD",
           "SUI/USD",
           "TAO/USD",
+          "TNSR/USD",
           "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
@@ -155,8 +155,8 @@
           "EVAA/USD",
           "FARTCOIN/USD",
           "FET/USD",
+          "FIDD/USD",
           "FIGHT/USD",
-          "FLR/USD",
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -165,7 +165,6 @@
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
-          "LCX/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -186,6 +185,7 @@
           "STRN/USD",
           "SUI/USD",
           "TAO/USD",
+          "TNSR/USD",
           "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
@@ -238,34 +238,34 @@
       "status": "PAPER_READY"
     },
     {
-      "detail": "Logger is online; no new trade events were generated in this cycle.",
+      "detail": "Found trade events in the portfolio snapshot.",
       "metrics": {
         "logger_ready": true,
-        "new_trade_events": 0
+        "new_trade_events": 1
       },
       "name": "LOGGER",
-      "status": "READY_NO_EVENTS"
+      "status": "RECORDS_AVAILABLE"
     },
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 497,
-        "equity_usd": 92.494,
+        "equity_usd": 92.5178,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.506,
-        "return_pct": -7.506,
+        "pnl_usd": -7.4822,
+        "return_pct": -7.4822,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-12T23:39:31.966014+00:00",
+  "generated_at_utc": "2026-12-13T10:17:47.274307+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-12T23:39:31.450501+00:00",
+  "source_updated_at": "2026-12-13T10:17:46.845175+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -290,8 +290,8 @@
       "EVAA/USD",
       "FARTCOIN/USD",
       "FET/USD",
+      "FIDD/USD",
       "FIGHT/USD",
-      "FLR/USD",
       "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -300,7 +300,6 @@
       "INJ/USD",
       "JUP/USD",
       "KAS/USD",
-      "LCX/USD",
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
@@ -321,6 +320,7 @@
       "STRN/USD",
       "SUI/USD",
       "TAO/USD",
+      "TNSR/USD",
       "TRUST/USD",
       "TRX/USD",
       "UNI/USD",
@@ -445,6 +445,17 @@
         ],
         "strategy_signal": "HOLD"
       },
+      "BTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "CAP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -566,7 +577,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIGHT/USD": {
+      "FIDD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -577,7 +588,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FLR/USD": {
+      "FIGHT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -666,17 +677,6 @@
         "watch_only": true
       },
       "KAS/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "LCX/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -897,6 +897,17 @@
         "watch_only": true
       },
       "TAO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "TNSR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
