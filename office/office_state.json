@@ -1,28 +1,7 @@
 {
-  "cycle": 159,
-  "last_role_index": 4,
+  "cycle": 160,
+  "last_role_index": 5,
   "history": [
-    {
-      "cycle": 110,
-      "timestamp_utc": "2026-12-01T02:22:05+00:00",
-      "current_owner": "Dashboard QA",
-      "current_task": "verify report/dashboard fields and refresh",
-      "handoff_to": "Risk QA",
-      "handoff_task": "verify drawdown, stale-data and duplicate-entry guards",
-      "paper_engine_bridge": {
-        "status": "CONNECTED",
-        "generated_at_utc": "2026-12-01T02:06:17+00:00",
-        "paper_status": "PAPER_RUNNING",
-        "agent_count": 6,
-        "markets_scanned": 63,
-        "open_positions": 17,
-        "closed_trades": 326,
-        "equity_usd": 96.6133,
-        "live_trading_enabled": false,
-        "orders_submitted": false
-      },
-      "reminder": "Cycle 110: Dashboard QA must hand off to Risk QA before the next scheduled cycle."
-    },
     {
       "cycle": 111,
       "timestamp_utc": "2026-12-01T04:28:43+00:00",
@@ -1051,29 +1030,50 @@
         "orders_submitted": false
       },
       "reminder": "Cycle 159: Dashboard QA must hand off to Risk QA before the next scheduled cycle."
+    },
+    {
+      "cycle": 160,
+      "timestamp_utc": "2026-12-13T13:36:47+00:00",
+      "current_owner": "Risk QA",
+      "current_task": "verify drawdown, stale-data and duplicate-entry guards",
+      "handoff_to": "Release QA",
+      "handoff_task": "summarize blockers and hand off to Coordinator",
+      "paper_engine_bridge": {
+        "status": "CONNECTED",
+        "generated_at_utc": "2026-12-13T10:17:47+00:00",
+        "paper_status": "PAPER_RUNNING",
+        "agent_count": 6,
+        "markets_scanned": 63,
+        "open_positions": 1,
+        "closed_trades": 497,
+        "equity_usd": 92.5178,
+        "live_trading_enabled": false,
+        "orders_submitted": false
+      },
+      "reminder": "Cycle 160: Risk QA must hand off to Release QA before the next scheduled cycle."
     }
   ],
-  "updated_at_utc": "2026-12-13T00:15:31+00:00",
+  "updated_at_utc": "2026-12-13T13:36:47+00:00",
   "current_handoff": {
-    "cycle": 159,
-    "timestamp_utc": "2026-12-13T00:15:31+00:00",
-    "current_owner": "Dashboard QA",
-    "current_task": "verify report/dashboard fields and refresh",
-    "handoff_to": "Risk QA",
-    "handoff_task": "verify drawdown, stale-data and duplicate-entry guards",
+    "cycle": 160,
+    "timestamp_utc": "2026-12-13T13:36:47+00:00",
+    "current_owner": "Risk QA",
+    "current_task": "verify drawdown, stale-data and duplicate-entry guards",
+    "handoff_to": "Release QA",
+    "handoff_task": "summarize blockers and hand off to Coordinator",
     "paper_engine_bridge": {
       "status": "CONNECTED",
-      "generated_at_utc": "2026-12-12T23:39:32+00:00",
+      "generated_at_utc": "2026-12-13T10:17:47+00:00",
       "paper_status": "PAPER_RUNNING",
       "agent_count": 6,
-      "markets_scanned": 62,
-      "open_positions": 0,
+      "markets_scanned": 63,
+      "open_positions": 1,
       "closed_trades": 497,
-      "equity_usd": 92.494,
+      "equity_usd": 92.5178,
       "live_trading_enabled": false,
       "orders_submitted": false
     },
-    "reminder": "Cycle 159: Dashboard QA must hand off to Risk QA before the next scheduled cycle."
+    "reminder": "Cycle 160: Risk QA must hand off to Release QA before the next scheduled cycle."
   },
   "mode": "coordination_only_paper_trading",
   "live_orders_enabled": false
