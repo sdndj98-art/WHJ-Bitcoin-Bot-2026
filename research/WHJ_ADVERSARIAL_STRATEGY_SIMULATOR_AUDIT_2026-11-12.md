@@ -1609,3 +1609,19 @@ The F70 section immediately above contains a stale branch-head statement. The li
 - The isolated slow-momentum workflow source was rechecked: it is active, with manual dispatch and a path-filtered push trigger; it has no schedule. No slow-momentum run appeared in the latest 100 repository workflow runs inspected, so run #32 remains the last verified historical result. No new PBO or candidate performance result is claimed.
 
 This F71 correction is documentation-only. It does not change simulator code, strategies, tests, workflow triggers, paper accounts, ledgers, balances, risk limits, schedules, credentials, deployments, or order paths. No workflow dispatch was performed; no dispatch action was available in the connected GitHub tools. No live orders, Telegram messages, merges, deployments, paper-ledger mutations, resets, or strategy promotions occurred.
+
+
+## 2026-12-14 evening review — inspect the complete slow-momentum run #32 archive
+
+The GitHub artifact archive was downloaded and its four members were inspected (JSON report, Markdown report, trial manifest, and compressed daily dataset). This is a reinspection of the 2026-11-22 historical run, not a new market-data evaluation or current-head result.
+
+- Workflow run: [#32](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/45076926886); artifact [#14776180050](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/45076926886/artifacts/14776180050). GitHub reports 59,052 bytes, SHA-256 `4f0d2da12f0117c0a09fb5ec27dcfedc0d94e4ad473e8a4417ebac0368d2e2a8`, and expiry 2026-12-22. Artifact source commit is `f27c762ce52cb0c2bb714dfdd7d88d2f33890608`.
+- Dataset: 1,499 complete UTC daily observations, 2022-10-15 through 2026-11-21; 13 imputed hourly candles disclosed. Dataset SHA-256: `0b8cf686acfb267bbb0cb400ae200608cd669aab8bd5d1aa556496d1bf4d30f6`.
+- Normal-cost OOS: 56-day return -2.0545%, PF 0.7126, 15 trades, close-to-close DD 7.3557%, bootstrap 95% interval [-14.8577%, 15.2223%], top-1 winner share 87.2%; 84-day -7.2307%, PF 0.0948, 7 trades, DD 10.2742%, interval [-18.6284%, 5.6528%], top-1 share 77.2%; 112-day -11.0823%, PF 0.0423, 13 trades, DD 14.2412%, interval [-23.1379%, 1.3923%], top-1 share 41.7%.
+- Matched 25% buy-and-hold OOS return: -11.1813%. Candidate returns at 2x costs: -3.1452%, -7.7005%, -11.9214%; at 3x: -4.2220%, -8.1672%, -12.7512% (56/84/112 days respectively).
+- CSCV/PBO: 0.4 across only the three declared variants, six partitions and ten splits. The artifact itself warns this is a conditional selection-bias diagnostic on the already examined 30% OOS segment, not a future-profit probability and not a pristine holdout. Trial manifest says `selection_status=UNASSESSED`.
+- Conclusion unchanged: all three normal-cost candidates have negative absolute OOS returns, fewer than the 30-trade screening minimum, and negative 2x/3x returns. No candidate is qualified or promoted. The 56-day result's relative advantage over a declining benchmark does not make it profitable.
+
+The current workflow source still defines only `workflow_dispatch` and a path-filtered push trigger; no schedule is configured. The latest confirmed CI for the documented research line remains the successful Termux audit [#2348](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49007700146): the retrieved job log states Python 3.13.18, 599 tests passed in 9.166 seconds, and `git diff --check` passed. Its tested commit is `bc23abed2bf2055e67f474ca2db4e8f8aacbfaf1`; this does not validate this documentation commit.
+
+This entry is documentation-only. No simulator, strategy, workflow, paper ledger, balance, risk limit, schedule, credential, deployment, or order path was changed. No live orders, Telegram messages, merges, paper-state mutations, resets, or promotions occurred.
