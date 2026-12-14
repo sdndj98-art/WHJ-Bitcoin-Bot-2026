@@ -1625,3 +1625,40 @@ The GitHub artifact archive was downloaded and its four members were inspected (
 The current workflow source still defines only `workflow_dispatch` and a path-filtered push trigger; no schedule is configured. The latest confirmed CI for the documented research line remains the successful Termux audit [#2348](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49007700146): the retrieved job log states Python 3.13.18, 599 tests passed in 9.166 seconds, and `git diff --check` passed. Its tested commit is `bc23abed2bf2055e67f474ca2db4e8f8aacbfaf1`; this does not validate this documentation commit.
 
 This entry is documentation-only. No simulator, strategy, workflow, paper ledger, balance, risk limit, schedule, credential, deployment, or order path was changed. No live orders, Telegram messages, merges, paper-state mutations, resets, or promotions occurred.
+
+
+## 2026-12-15 research review — current branch state and newer Main artifacts (F72)
+
+This review separates research-branch validation from newer Main-branch performance artifacts; the latter are not attributed to PR #122.
+
+### Exact GitHub state
+- Research branch / PR #122 head: `42326faa03ae97461b98cf44375819c877d4a358` (documentation-only F72 parent is the previously audited `bc23abed2bf2055e67f474ca2db4e8f8aacbfaf1`).
+- PR #122 remains open, draft, unmerged; GitHub reports `mergeable=false`, 82 changed files.
+- Fresh compare against Main `a061ef7bbb3bc531e79ab76831f46569e4eaf87d`: diverged, 394 commits ahead / 1,333 behind; merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`.
+- Exact-head Termux Repository Audit [run #2349](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49363282662) completed successfully on F72. GitHub job steps show tracked Python compilation, unit tests, and whitespace check all succeeded. The connected run/job metadata did not expose the test summary count, so no count is asserted here.
+
+### Newer 17-candidate BTC artifact on Main — not PR evidence
+- Run [#33](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49259956417), artifact [#16737032701](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49259956417/artifacts/16737032701), branch `main`, code SHA `b34aa2262551ca2944ebf688a45fb8c718ba956f`.
+- Artifact ZIP was downloaded and inspected directly. It contains the 17-candidate JSON report, Markdown report, 17-entry trial manifest, and dataset snapshot. GitHub artifact digest: `sha256:07a9d96493f298ca538fcb2ac4bee103ba3b8a77b70b75051f687ca305f8defb`.
+- Coinbase BTC-USD: 36,000 hourly candles; 10,800 OOS candles; dataset SHA-256 `43a955c3403aa6a20e6710eb6fccf98d62922119c74437d277c03dc3ea6b6766`. Trial manifest records 17 candidates, the same code SHA, 70/30 chronological split, prior-close signals / next-open fills, 0.10% fee and 0.05% slippage per side, and explicitly says this is not rolling retraining.
+- All 17 candidates have negative 1x, 2x and 3x OOS returns. The least-negative is RSI14: -1.36% at 1x (11 closed trades; periodic-return PF 0.3497; max DD 1.41%; exposure 0.1%); -2.17% at 2x; -2.98% at 3x. Its conditional 24-hour block-bootstrap 95% interval is [-3.33%, -0.02%]. Matched 25%-allocation buy-and-hold is -18.05% at 1x. This relative excess is not positive absolute performance and the 11 trades fail the 30-trade screen.
+- Next candidates by the artifact's descriptive 1x ranking: Bollinger -7.95% (70 trades), Z-Score20 -9.95% (133), Volume Breakout -11.99% (226), Donchian55/20 -12.06% (176); all remain negative and fail absolute-return / PF promotion gates. The full 17-row table is in the linked artifact report.
+- CSCV/PBO is explicitly not computed due partition constraints. The artifact sets promotion status to research-only / no candidate promoted.
+- Important semantics: the report evaluates Boolean long/flat signal-state proxies, not complete textbook entry/exit systems for several named candidates. The audit's F14 warning remains in force. Fixed percentage fees/slippage do not model quoted spread, depth, market impact, latency, or partial fills.
+
+### Gold artifact on Main — futures reference only
+- Run [#33](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49262526285), artifact [#16739610704](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49262526285/artifacts/16739610704), code SHA `b34aa2262551ca2944ebf688a45fb8c718ba956f`. The ZIP was downloaded and the JSON report inspected directly; GitHub digest: `sha256:1f472cecf23145e20e118c79d0585db94d037b3d56c2c5d9587d548fcfb8cf2d`.
+- Asset is explicitly **COMEX gold futures reference**, not broker XAUUSD spot. 2,514 daily candles, 2016-12-14 through 2026-12-11; dataset SHA-256 `4169333e9ce5c93cc927eef3ea9751998fdf0d8ab8af169bda199d07fbebdc46`.
+- Three OOS folds are present. ATR-filtered EMA50/200 returns at 1x: +2.8648% (4 trades), +3.5264% (7 trades), -1.3863% (9 trades). At 2x: +2.6945%, +3.1603%, -1.7413%; at 3x: +2.5247%, +2.7959%, -2.0948%. It loses to matched buy-and-hold in fold 2 (+3.53% versus +17.55%) and fold 3 (-1.39% versus +1.89%); all folds have fewer than 30 trades. The plain EMA50/200 variant also turns negative in fold 3.
+- The OHLC report discloses next-bar-open execution, stop-first collision handling, fixed fee/slippage, and the limitation that OHLC does not reconstruct tick paths. These small samples do not qualify a gold strategy and cannot establish XAUUSD spot performance.
+
+### Slow momentum
+- The complete run #32 archive was inspected and recorded in the preceding 2026-12-14 entry: 1,499 UTC daily rows, 13 imputed hourly bars, all three 56/84/112-day OOS candidates negative, with 15/7/13 closed trades. No current-head slow-momentum rerun is established by this review. Workflow remains manual dispatch plus path-filtered push; no schedule.
+
+### Decision and next step
+- BTC status remains **0/17 qualified**. The newer Main artifact improves the matched relative result because its OOS benchmark declined, but no candidate has positive absolute net return or sufficient trade count.
+- Gold status remains **no qualified candidate**; the latest artifact is COMEX futures reference data and sparse OOS folds, not XAUUSD spot.
+- PR #122 remains unsafe to merge as composed: its diff includes scheduled paper-ledger workflow `.github/workflows/btc-10usd-paper.yml` and dashboard deployment workflow `.github/workflows/deploy-dashboard-pages.yml`. The branch is also substantially behind Main. Do not merge or deploy.
+- Next research step: rerun the 17-candidate protocol on the exact current research head with frozen signal definitions, explicit entry/exit state machines, prefix-invariance tests, a new untouched chronological holdout, and a matched Bitstamp replication on the same timestamps. Keep Main-only artifacts clearly segregated from PR results.
+
+This F72 entry is documentation-only. No source strategy, evaluator, simulator, workflow, schedule, paper balance/ledger, risk limit, credential, deployment, or order path was changed. No live orders, Telegram messages, paper-state mutations, resets, merges, or promotions occurred.
