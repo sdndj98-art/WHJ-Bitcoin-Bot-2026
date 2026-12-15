@@ -1662,3 +1662,46 @@ This review separates research-branch validation from newer Main-branch performa
 - Next research step: rerun the 17-candidate protocol on the exact current research head with frozen signal definitions, explicit entry/exit state machines, prefix-invariance tests, a new untouched chronological holdout, and a matched Bitstamp replication on the same timestamps. Keep Main-only artifacts clearly segregated from PR results.
 
 This F72 entry is documentation-only. No source strategy, evaluator, simulator, workflow, schedule, paper balance/ledger, risk limit, credential, deployment, or order path was changed. No live orders, Telegram messages, paper-state mutations, resets, merges, or promotions occurred.
+
+
+## 2026-12-16 follow-up — verify Dec 15 Main artifacts against current research PR
+
+This entry records a fresh artifact review performed on 2026-12-16 Baghdad time. It deliberately separates Main workflow evidence from PR #122 evidence.
+
+### Repository and PR state
+
+- PR [#122](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/pull/122) is open, draft, unmerged, and reported non-mergeable.
+- PR head at review: `a89e9c93b16ed873e474f9726550f00bb20d9784`; parent `ebdd44bc3eea0944f2c0debd0fd5dd9bad8294cf`.
+- PR updated 2026-12-15 18:18:19 UTC; 83 changed files; 396 commits in PR metadata.
+- Termux Repository Audit run [#49613198282](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49613198282) completed successfully on that PR head. Its job log confirms 599 tests passed in 8.034 seconds, Python compilation passed, and `git diff --check` passed. This is repository CI evidence, not a rerun of the historical strategy evaluator.
+
+### Latest retrieved Bitcoin artifact — Main only
+
+- Workflow [Daily BTC Multi-Strategy Research run #49583289038](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49583289038), artifact [#16900442609](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49583289038/artifacts/16900442609), created 2026-12-15 16:01 UTC on Main commit `f9f5988908c8d55b909b470c9f674170a2411118`.
+- Artifact ZIP was downloaded and inspected directly. It contains `btc_strategy_universe_report.json`, `btc_strategy_universe_report.md`, and `btc_strategy_trial_manifest.json`.
+- 36,000 Coinbase BTC-USD hourly candles; 10,800 OOS candles; 17 candidates; dataset SHA-256 `c724ace17e8cd405dd9535db7f5a250a7676623f75cc03d14580e2186dda71fe`; 25% allocation cap; 70/30 chronological split; next-open execution; stated fee 0.10% and slippage 0.05% per side.
+- All 17 candidates have negative OOS net returns at 1x. The descriptive 1x ranking is: RSI14 -1.36% (11 trades), Bollinger -7.95% (70), Z-Score20 -9.95% (133), Volume Breakout -11.99% (226), Donchian 55/20 -12.06% (176), Volatility Squeeze -12.73% (196), RSI2 -16.27% (215), SMA200 -17.08% (181), ROC60 -17.52% (215), ROC120 -18.20% (198), ATR Channel -18.74% (305), Donchian 20/10 -19.70% (336), ROC20 -20.23% (319), SMA20/50 -25.65% (362), EMA12/26 -26.33% (369), OBV -34.54% (547), Stochastic -40.88% (698).
+- RSI14 remains the least-negative candidate at 2x (-2.17%) and 3x (-2.98%); all 17 remain negative at each cost level. RSI14 periodic-return PF is 0.3497 and maximum close-to-close DD is 1.41%. Its 95% circular moving-block bootstrap interval is [-3.20%, -0.03%] (1,000 samples, 24-hour blocks). The interval is conditional on this OOS series and does not establish future profitability.
+- CSCV/PBO is not computed because of partition constraints. The report expressly says this is one 70/30 chronological experiment, not rolling walk-forward retraining. The report's trial manifest records only the 17 variants in that workflow and marks selection status UNASSESSED.
+- Important semantic limitation remains: these are Boolean long/flat signal-state proxies, not complete textbook implementations of all named strategies. The cost model is fixed percentage fee/slippage, not quoted spread, depth, impact, latency, or partial fills. The Main artifact is not a PR-head evaluation.
+
+### Latest retrieved gold artifact — Main only, COMEX reference
+
+- Workflow [Daily Gold Research run #49586338959](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49586338959), artifact [#16902164394](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49586338959/artifacts/16902164394), created 2026-12-15 16:13 UTC on Main commit `f9f5988908c8d55b909b470c9f674170a2411118`.
+- ZIP and Markdown/JSON report inspected directly. Source is Yahoo Finance GC=F COMEX gold futures reference, 2,514 daily bars from 2016-12-15 to 2026-12-14; dataset SHA-256 `92274fdb2b471f4c9e4759bb098781481ce4a4f63dee48e21a702929b25a5be2`.
+- ATR-filtered EMA50/200 returns by three OOS folds: +2.8648% (4 trades), +3.3208% (7), -1.3863% (9) at 1x; +2.6945%, +3.0204%, -1.7413% at 2x; +2.5247%, +2.7211%, -2.0948% at 3x.
+- It underperforms matched 25% buy-and-hold in folds 1 and 2: fold 2 is +3.3208% versus +17.1630%; fold 3 is -1.3863% versus +2.0418%. Every fold has fewer than 30 trades. These futures-reference results do not validate broker XAUUSD spot execution.
+- The report describes next-bar-open fills, stop-first same-bar collision, fixed fee/slippage and an OHLC high/low envelope; it does not reconstruct tick paths or actual broker spreads/commission/financing.
+
+### Slow-momentum status
+
+The research-branch workflow `.github/workflows/slow-momentum-isolated-research.yml` was inspected at this PR head. It remains manual-dispatch plus path-filtered push (no schedule), and its report generation includes a daily snapshot, three candidate trial manifests, OOS block-bootstrap diagnostics, and optional CSCV/PBO only when partition constraints permit. No newer isolated slow-momentum workflow artifact was verified in this review; prior run #32 remains the latest verified performance report. Do not infer a fresh result from the workflow definition or unrelated Main runs.
+
+### Decision
+
+- Bitcoin: **0/17 qualified**. RSI14 is only the least-negative descriptive candidate, with 11 trades and negative absolute return at 1x/2x/3x. No strategy is selected.
+- Gold: no qualified candidate; GC=F futures reference is not broker XAUUSD spot and sample sizes are sparse.
+- PR #122 remains unmerged. Its PR diff must be reviewed for unrelated scheduled paper-ledger and deployment workflows before any future merge consideration.
+- Next: run the full 17-candidate and Bitstamp protocols on the exact current research head, compare only shared timestamps with venue-specific costs, and preserve a new untouched final holdout. Separately acquire a non-secret historical XAUUSD Bid/Ask export plus documented broker contract/session/commission/swap assumptions before a spot backtest.
+
+This entry is documentation-only. No strategy source, evaluator, simulator, workflow, schedule, paper ledger/balance, risk limit, credential, deployment, or order path was changed. No live orders, Telegram messages, account resets, merges, or promotions occurred.
