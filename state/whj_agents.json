@@ -15,10 +15,11 @@
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
+          "CFX/USD",
           "CRV/USD",
+          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
-          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -39,16 +40,14 @@
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "POL/USD",
           "PUMP/USD",
           "QNT/USD",
-          "SOFID/USDT",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRUMP/USD",
           "TRUST/USD",
           "TRX/USD",
@@ -56,6 +55,7 @@
           "USELESS/USD",
           "VVV/USD",
           "WBTC/USD",
+          "WLD/USD",
           "XAGUSD",
           "XAUT/USDT",
           "XAUUSD",
@@ -80,10 +80,11 @@
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
+          "CFX/USD",
           "CRV/USD",
+          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
-          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -104,16 +105,14 @@
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "POL/USD",
           "PUMP/USD",
           "QNT/USD",
-          "SOFID/USDT",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRUMP/USD",
           "TRUST/USD",
           "TRX/USD",
@@ -121,6 +120,7 @@
           "USELESS/USD",
           "VVV/USD",
           "WBTC/USD",
+          "WLD/USD",
           "XAGUSD",
           "XAUT/USDT",
           "XDG/USD",
@@ -144,10 +144,11 @@
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
+          "CFX/USD",
           "CRV/USD",
+          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
-          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -168,16 +169,14 @@
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "POL/USD",
           "PUMP/USD",
           "QNT/USD",
-          "SOFID/USDT",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRUMP/USD",
           "TRUST/USD",
           "TRX/USD",
@@ -185,6 +184,7 @@
           "USELESS/USD",
           "VVV/USD",
           "WBTC/USD",
+          "WLD/USD",
           "XAGUSD",
           "XAUT/USDT",
           "XDG/USD",
@@ -257,12 +257,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-16T17:36:56.383887+00:00",
+  "generated_at_utc": "2026-12-16T23:34:54.740717+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-16T17:36:55.945892+00:00",
+  "source_updated_at": "2026-12-16T23:34:54.181922+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -278,10 +278,11 @@
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
+      "CFX/USD",
       "CRV/USD",
+      "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
-      "DRV/USD",
       "ENA/USD",
       "ETH/USD",
       "FARTCOIN/USD",
@@ -302,16 +303,14 @@
       "PAXG/USD",
       "PEARL/USD",
       "PEPE/USD",
-      "PIEVERSE/USD",
       "POL/USD",
       "PUMP/USD",
       "QNT/USD",
-      "SOFID/USDT",
+      "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
-      "TON/USD",
       "TRUMP/USD",
       "TRUST/USD",
       "TRX/USD",
@@ -319,6 +318,7 @@
       "USELESS/USD",
       "VVV/USD",
       "WBTC/USD",
+      "WLD/USD",
       "XAGUSD",
       "XAUT/USDT",
       "XDG/USD",
@@ -463,7 +463,29 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "CFX/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "CRV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "DASH/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -486,17 +508,6 @@
         "watch_only": true
       },
       "DOT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "DRV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -727,17 +738,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PIEVERSE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "POL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -771,7 +771,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "SOFID/USDT": {
+      "SOFID/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -816,17 +816,6 @@
         "watch_only": true
       },
       "TAO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -904,6 +893,17 @@
         "watch_only": true
       },
       "WBTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "WLD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
