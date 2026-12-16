@@ -16,7 +16,6 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "DRV/USD",
@@ -24,6 +23,7 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FIGHT/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -40,9 +40,9 @@
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
+          "POL/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RENDER/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
@@ -81,7 +81,6 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "DRV/USD",
@@ -89,6 +88,7 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FIGHT/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -105,9 +105,9 @@
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
+          "POL/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RENDER/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
@@ -145,7 +145,6 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "DRV/USD",
@@ -153,6 +152,7 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FIGHT/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -169,9 +169,9 @@
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
+          "POL/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RENDER/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
@@ -257,12 +257,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-16T06:42:56.544448+00:00",
+  "generated_at_utc": "2026-12-16T17:36:56.383887+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-16T06:42:55.991930+00:00",
+  "source_updated_at": "2026-12-16T17:36:55.945892+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -279,7 +279,6 @@
       "CAP/USD",
       "CC/USD",
       "CRV/USD",
-      "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
       "DRV/USD",
@@ -287,6 +286,7 @@
       "ETH/USD",
       "FARTCOIN/USD",
       "FIGHT/USD",
+      "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICP/USD",
@@ -303,9 +303,9 @@
       "PEARL/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
+      "POL/USD",
       "PUMP/USD",
       "QNT/USD",
-      "RENDER/USD",
       "SOFID/USDT",
       "SOL/USD",
       "STRK/USD",
@@ -474,17 +474,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "DASH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "DGAI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -552,6 +541,17 @@
         "watch_only": true
       },
       "FIGHT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "GRASS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -738,6 +738,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "POL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PUMP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -750,17 +761,6 @@
         "watch_only": true
       },
       "QNT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "RENDER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
