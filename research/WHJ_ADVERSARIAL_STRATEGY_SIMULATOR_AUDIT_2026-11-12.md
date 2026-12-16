@@ -1705,3 +1705,33 @@ The research-branch workflow `.github/workflows/slow-momentum-isolated-research.
 - Next: run the full 17-candidate and Bitstamp protocols on the exact current research head, compare only shared timestamps with venue-specific costs, and preserve a new untouched final holdout. Separately acquire a non-secret historical XAUUSD Bid/Ask export plus documented broker contract/session/commission/swap assumptions before a spot backtest.
 
 This entry is documentation-only. No strategy source, evaluator, simulator, workflow, schedule, paper ledger/balance, risk limit, credential, deployment, or order path was changed. No live orders, Telegram messages, account resets, merges, or promotions occurred.
+
+
+## 2026-12-16 evening verification — current research head
+
+### Repository and PR
+- Research branch head at review: `c5e92d957aa8ba59417a9c553670cd38e571e348` (commit message: `docs(research): record Dec 15 verified BTC and gold artifacts`, 2026-12-15 22:26:39 UTC).
+- PR [#122](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/pull/122) remains open, draft, unmerged, and GitHub reports `mergeable=false`. Its current head matches the research branch head. The PR contains 83 changed files.
+- Latest Main commit inspected: `25b0abc0fa1d75aa68e23f66ee6547e6532a5bfd` — chore: update shared 00 paper portfolio snapshot (2026-12-16T17:36:57Z). Branch comparison: 397 commits ahead and 1342 behind; merge base `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`.
+- The PR diff includes `.github/workflows/btc-10usd-paper.yml`, which schedules an hourly workflow, restores/saves a persistent paper ledger, writes dashboard snapshots, and deploys Pages. This is operational stateful behavior inside the research PR and remains a merge blocker. It was inspected, not executed or modified.
+
+### Exact-head CI
+- Termux Repository Audit [run #49663120562](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49663120562) tested the exact branch head `c5e92d957aa8ba59417a9c553670cd38e571e348` and completed with conclusion `success`.
+- The sole job, `Python syntax and unit tests`, completed successfully. Its decoded log confirms **599 tests passed** in **8.602 seconds**, followed by successful `git diff --check`. The workflow runner used Python 3.13.18. No artifacts were uploaded.
+- This is repository CI, not a new historical strategy evaluation.
+
+### Slow-momentum workflow and artifact
+- The current workflow file remains active, triggered by manual dispatch and path-filtered pushes to this research branch; it has no scheduled trigger. It uses public Coinbase BTC-USD hourly candles aggregated to complete UTC daily bars, dataset hashing, three candidate manifests, bootstrap uncertainty and conditional CSCV/PBO diagnostics. The YAML explicitly labels the three OOS blocks as chronological subperiods, not rolling walk-forward retraining; the PBO scope is only the three declared variants on the 30% OOS segment and does not restore an untouched final holdout.
+- No newer isolated slow-momentum run/artifact was verified for the current head. Historical run #32 and artifact #14776180050 remain the last directly verified slow-momentum result in this audit; its prior results must not be presented as a December 16 rerun.
+
+### Simulator review
+- Current `ohlc_execution_lab.py` and `tests/test_ohlc_execution_lab.py` were fetched. The implementation documents next-bar-open execution, adverse opening-gap fills, stop-first ambiguous collisions, separate close-to-close and OHLC-envelope drawdown, and the bar-low option as a pessimistic sensitivity bound rather than a predicted fill.
+- Existing deterministic tests cover next-open timing, gap fills with costs, same-bar stop/target ordering, wick drawdown, realized stop-loss drawdown, allocation cap and validation failures.
+- The model still has no measured bid/ask, depth, market impact, partial-fill, latency, or tick-path reconstruction. No confirmed source defect justified changing execution logic in this review.
+
+### Decision and pending work
+- No source/runtime change was justified. This review is documentation-only; no strategy, simulator, workflow, paper state, risk limit, schedule, credentials, deployment, or order path was changed.
+- Next: build a separate offline execution-cost research module using timestamped bid/ask and depth observations, with deterministic tests for spread crossing, participation caps, partial fills, and latency assumptions. Keep it disconnected from paper accounts and execution pathways. Then run the frozen 17-candidate protocol on the exact current research head with a genuinely untouched final holdout and venue-matched data.
+- PR #122 stays unmerged; no strategy is promoted.
+
+Safety: no live orders, exchange secrets, Telegram messages, paper-ledger or balance changes, resets, risk-limit/schedule changes, workflow dispatches, deployments, or merges occurred. No Android/Termux execution is claimed.
