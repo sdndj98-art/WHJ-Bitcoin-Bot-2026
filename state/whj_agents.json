@@ -9,13 +9,13 @@
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BASED/USD",
           "BCH/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
-          "CFX/USD",
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
@@ -61,7 +61,7 @@
           "XAUUSD",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USD",
+          "XMR/USDT",
           "XRP/USD",
           "ZBCN/USD",
           "ZEC/USD",
@@ -74,13 +74,13 @@
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BASED/USD",
           "BCH/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
-          "CFX/USD",
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
@@ -125,7 +125,7 @@
           "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USD",
+          "XMR/USDT",
           "XRP/USD",
           "ZBCN/USD",
           "ZEC/USD",
@@ -138,13 +138,13 @@
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
+          "ASTER/USD",
           "AVAX/USD",
           "BASED/USD",
           "BCH/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
-          "CFX/USD",
           "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
@@ -189,7 +189,7 @@
           "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USD",
+          "XMR/USDT",
           "XRP/USD",
           "ZBCN/USD",
           "ZEC/USD",
@@ -257,12 +257,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-16T23:34:54.740717+00:00",
+  "generated_at_utc": "2026-12-17T03:32:27.522394+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-16T23:34:54.181922+00:00",
+  "source_updated_at": "2026-12-17T03:32:26.984924+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -272,13 +272,13 @@
       "ADA/USD",
       "ALGO/USD",
       "ARB/USD",
+      "ASTER/USD",
       "AVAX/USD",
       "BASED/USD",
       "BCH/USD",
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
-      "CFX/USD",
       "CRV/USD",
       "DASH/USD",
       "DGAI/USD",
@@ -323,7 +323,7 @@
       "XAUT/USDT",
       "XDG/USD",
       "XLM/USD",
-      "XMR/USD",
+      "XMR/USDT",
       "XRP/USD",
       "ZBCN/USD",
       "ZEC/USD",
@@ -377,6 +377,17 @@
         "watch_only": true
       },
       "ARB/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ASTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -453,17 +464,6 @@
         "watch_only": true
       },
       "CC/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "CFX/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -970,7 +970,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "XMR/USD": {
+      "XMR/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
