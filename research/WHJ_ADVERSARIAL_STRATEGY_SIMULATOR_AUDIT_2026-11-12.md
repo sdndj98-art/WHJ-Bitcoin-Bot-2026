@@ -1735,3 +1735,50 @@ This entry is documentation-only. No strategy source, evaluator, simulator, work
 - PR #122 stays unmerged; no strategy is promoted.
 
 Safety: no live orders, exchange secrets, Telegram messages, paper-ledger or balance changes, resets, risk-limit/schedule changes, workflow dispatches, deployments, or merges occurred. No Android/Termux execution is claimed.
+
+## 2026-12-18 Baghdad verification — F73
+
+### Repository / PR / CI separation
+- PR [#122](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/pull/122) is still **open, draft, unmerged, mergeable=false**. Exact PR head: 5bd348e0cd397c49a8d8743a9fed79071b4b6147; base main at d1890f30b383bcae1ae07dbb5b09a1f46067c9fb; 398 commits, 83 changed files (+13,088/-8). Current comparison against Main tip fdd768ca9401cd96c6919a16f0a6ccb2e4b13f8c: **398 ahead / 1,357 behind**, status diverged. Do not merge/rebase wholesale.
+- Exact-head Termux Repository Audit [run 49867180953](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49867180953) on the PR head completed successfully: 599 tests, tracked Python compilation, and git diff --check passed. This validates the repository test suite at that commit, not a fresh BTC/Gold evaluation.
+- Recent Main operational commits include fdd768ca (office-cycle handoff), 3338e25b (shared paper snapshot), and 11c35273 (read-only Hyperliquid report). They are not research-branch commits and were not copied into the PR.
+
+### Newest BTC 17-candidate artifact — Main only
+- Workflow [WHJ Daily BTC Multi-Strategy Research #36](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49958310269), source code commit 78b189093c5589f0f0768864a17df5d6698c232a, artifact [whj-multi-strategy-research-36 / 17073121814](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49958310269/artifacts/17073121814). Job succeeded and uploaded a 7,702,525-byte ZIP; GitHub artifact digest sha256:3af6e32d8762078f5f35f38ca23e26e5328083384c712f429b36294581e73c6c.
+- The ZIP was downloaded and its JSON/Markdown/manifest inspected. Coinbase BTC-USD hourly spot: 36,000 bars, 10,800 OOS bars, chronological 70/30 split; dataset SHA-256 01f27362c1b7152e24ae2bb321580c82fdf386e59bbfc3314de7136e078713e7; fee 0.10% and slippage 0.05% per side, 25% allocation cap. Manifest has 17 candidate trials, tied to run 49958310269 and the same dataset hash.
+- The report is a single chronological 70/30 experiment, **not rolling walk-forward**. CSCV/PBO is null (partition constraints); no untouched holdout is claimed. It uses the V1 Boolean long/flat signal-state proxies, not fully canonical entry/exit systems. Costs omit observed spread, depth, market impact, latency and partial fills.
+- All 17 candidates are negative at 1x, 2x and 3x. 1x ranking (net return / max open-to-open DD / periodic PF / hourly annualized Sharpe / closed trades):
+  1. RSI14: -1.363% / 1.411% / 0.350 / -1.888 / 11
+  2. Bollinger: -7.945% / 7.965% / 0.281 / -4.352 / 70
+  3. Z-Score20: -9.948% / 9.948% / 0.446 / -4.450 / 133
+  4. Volume Breakout: -11.989% / 11.989% / 0.542 / -3.848 / 226
+  5. Donchian 55/20: -12.058% / 12.058% / 0.418 / -4.785 / 176
+  6. Volatility Squeeze: -12.729% / 12.798% / 0.367 / -6.267 / 196
+  7. RSI2: -16.267% / 16.303% / 0.363 / -6.291 / 215
+  8. SMA200: -17.084% / 19.320% / 0.890 / -2.341 / 181
+  9. ROC60: -17.521% / 19.745% / 0.866 / -2.645 / 215
+  10. ROC120: -18.195% / 20.023% / 0.867 / -2.685 / 198
+  11. ATR Channel: -18.742% / 18.742% / 0.459 / -5.513 / 305
+  12. Donchian 20/10: -19.705% / 19.705% / 0.476 / -5.635 / 336
+  13. ROC20: -20.231% / 21.456% / 0.821 / -3.327 / 319
+  14. SMA20/50: -25.647% / 27.456% / 0.787 / -4.139 / 362
+  15. EMA12/26: -26.328% / 28.517% / 0.831 / -3.721 / 369
+  16. OBV: -34.545% / 36.106% / 0.761 / -5.400 / 547
+  17. Stochastic: -40.701% / 40.788% / 0.295 / -11.252 / 698
+- Matched 25%-allocation buy-and-hold is -18.730% at 1x (and -18.761% / -18.791% at 2x / 3x). Relative excess does not turn negative absolute strategy returns into profit. Top-five 1x block-bootstrap 95% intervals are all below zero; RSI14 [-3.27%, -0.05%], Bollinger [-11.48%, -4.73%], Z-Score20 [-14.15%, -5.91%], Volume Breakout [-16.93%, -6.37%], Donchian55/20 [-15.99%, -7.78%] (1,000 circular 24-hour-block samples, conditional on this OOS stream, not multiple-testing adjusted).
+- Decision: **0/17 qualified**. RSI14 is least-negative only; its 11 trades are below the 30-trade screening gate and PF/Sharpe are below 1/0.
+
+### Newest gold artifact — Main workflow, COMEX futures proxy only
+- Workflow [WHJ Daily Gold Research #36](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49962306089), artifact [whj-xauusd-gold-36 / 17074737865](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/49962306089/artifacts/17074737865); job and all five gold test groups/evaluation/upload steps succeeded. Artifact ZIP digest sha256:962601f6ae6c4d3fe70b255158cefb20c5a2f85924d0ba5a1a10b5cf20d3fc39.
+- Downloaded JSON confirms 2,515 Yahoo Finance GC=F daily candles, 2016-12-16 through 2026-12-16; dataset SHA-256 9d5b952346d18b2430b57d6fd066e702af03736e3a46e0e1b05527c31cb80650. Three OOS folds contain 377, 377 and 378 daily bars respectively. This is COMEX continuous-futures reference data, **not XAUUSD spot / broker Bid-Ask**.
+- ATR-filtered EMA50/200 at 1x: fold returns +2.8648% (4 trades), +3.3208% (7), -1.3863% (9); matched 25% buy-and-hold +2.7194%, +16.8051%, +1.8041%. At 2x: +2.6945%, +3.0204%, -1.7413%; at 3x: +2.5247%, +2.7211%, -2.0948%. Every fold has fewer than 30 trades; fold 2 materially lags buy-and-hold and fold 3 is negative. No gold candidate qualifies. Actual broker spread, financing/swap, commission, markup, sessions and market impact remain unmodelled.
+
+### Slow momentum and research-office execution
+- Re-fetched the slow-momentum workflow: manual dispatch plus path-filtered push; **no schedule**. It writes a dataset snapshot and trial manifest, but its three chronological OOS subperiods are not rolling retraining. Latest directly evidenced isolated artifact remains run #32 / artifact #14776180050 (older historical sample); no new slow-momentum artifact was verified for the current PR head.
+- AI Research Office Nightly Plan [#323](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50146777645), artifact [17160475118](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50146777645/artifacts/17160475118), was downloaded and inspected. It records 24 tasks, 10 inventories collected, 14 blocked, executed_research_tasks=0, plan_only_tasks=24, provider NOT_CONFIGURED, zero provider calls. A successful office-plan workflow is not quantitative research execution.
+- The open Issue [#173](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/issues/173) explicitly requires a deterministic offline research worker and, before any future candidate success claim, at least 100 closed isolated forward trades, positive cumulative net PnL after costs, PF >1.2, DD <10%, and no unresolved data/risk failures. Shared paper-wallet entries blocked by RISK_PAUSED must not be used to manufacture this sample.
+
+### Decision / next concrete step
+- Keep PR #122 open and unmerged; its diff still includes the scheduled persistent paper-ledger workflow and Pages deployment workflow. No operational workflow was dispatched.
+- Next: make the deterministic offline quant worker a concrete, separately tested research task from Issue #173; first consume an immutable public OHLC snapshot, validate timestamp continuity/completed-bar cutoff, execute all 17 frozen signal proxies with 1x/2x/3x costs and fixed walk-forward folds, emit machine-readable trade/equity records, and prove prefix-invariance. Then upgrade proxy definitions to explicit frozen entry/exit state machines before describing them as canonical strategies. For gold, require a non-secret historical broker XAUUSD Bid/Ask export plus contract/session/commission/swap metadata; do not substitute GC=F.
+- This F73 update is documentation-only. No local project checkout was available, so no local tests are claimed. No source/runtime code, paper ledger/balance, risk limit, schedule, credential, deployment, or order path was changed. No live orders, Telegram messages, resets, merges or strategy promotions occurred.
