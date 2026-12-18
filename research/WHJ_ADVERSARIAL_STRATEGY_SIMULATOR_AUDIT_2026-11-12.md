@@ -1782,3 +1782,72 @@ Safety: no live orders, exchange secrets, Telegram messages, paper-ledger or bal
 - Keep PR #122 open and unmerged; its diff still includes the scheduled persistent paper-ledger workflow and Pages deployment workflow. No operational workflow was dispatched.
 - Next: make the deterministic offline quant worker a concrete, separately tested research task from Issue #173; first consume an immutable public OHLC snapshot, validate timestamp continuity/completed-bar cutoff, execute all 17 frozen signal proxies with 1x/2x/3x costs and fixed walk-forward folds, emit machine-readable trade/equity records, and prove prefix-invariance. Then upgrade proxy definitions to explicit frozen entry/exit state machines before describing them as canonical strategies. For gold, require a non-secret historical broker XAUUSD Bid/Ask export plus contract/session/commission/swap metadata; do not substitute GC=F.
 - This F73 update is documentation-only. No local project checkout was available, so no local tests are claimed. No source/runtime code, paper ledger/balance, risk limit, schedule, credential, deployment, or order path was changed. No live orders, Telegram messages, resets, merges or strategy promotions occurred.
+
+
+### 2026-12-19 daily verification — Coinbase BTC run #37 and gold workflow failure
+
+This entry records the latest main-branch scheduled research evidence available at this audit. It does not represent a new evaluation on this PR head.
+
+#### BTC 17-candidate run #37
+
+- Workflow: [WHJ Daily BTC Multi-Strategy Research, run 50201379153](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50201379153).
+- Artifact: [whj-multi-strategy-research-37, ID 17183864088](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50201379153/artifacts/17183864088). The ZIP was downloaded and its Markdown report, JSON report, and trial manifest were inspected directly.
+- Run/code commit: `cffdf31e5d84a6aa94ad0fe43c025b323a9e60a5`; branch head at this audit remains `8f131f0a8dfb36bc53375151d231aef25e6aa491`.
+- Coinbase public BTC-USD spot; 36,000 hourly candles, 10,800 OOS candles / 10,799 open-to-open periodic returns; 17 declared candidates; 70/30 chronological split.
+- Canonical dataset SHA-256: `b8c0da7c58845e90d04658291229918ae946f1f83f87b5d9a1ec578cf2db6337`.
+- The manifest records 17 candidate trials with parameters, source, data hash, code SHA, run ID and protocol. The protocol is explicitly a single 70/30 chronological test, not rolling retraining. CSCV/PBO was not computed because of partition constraints. No untouched final holdout is evidenced.
+- Costs: 0.10% fee plus 0.05% slippage per side at 1x, both multiplied for 2x/3x; 25% allocation cap. This is a fixed-cost sensitivity model, not spread/depth/market-impact/latency/partial-fill execution.
+- Artifact flags: `promotion_status=NO_CANDIDATE_PROMOTED`, `live_orders=false`, `paper_ledgers_read_or_written=false`.
+
+OOS descriptive ranking at 1x (net return; matched benchmark was -18.51% for all candidates):
+
+| Rank | Candidate | Net return | Close-to-close DD | Period PF | Closed trades |
+|---:|---|---:|---:|---:|---:|
+| 1 | RSI14 mean reversion | -1.36% | -1.41% | 0.350 | 11 |
+| 2 | Bollinger mean reversion | -7.95% | -7.97% | 0.281 | 70 |
+| 3 | Z-Score20 mean reversion | -9.95% | -9.95% | 0.446 | 133 |
+| 4 | Donchian 55/20 proxy | -12.06% | -12.06% | 0.418 | 176 |
+| 5 | Volume-confirmed breakout proxy | -12.28% | -12.28% | 0.535 | 227 |
+| 6 | Volatility squeeze proxy | -12.73% | -12.80% | 0.367 | 196 |
+| 7 | RSI2 mean reversion | -16.27% | -16.30% | 0.363 | 215 |
+| 8 | SMA200 regime | -17.08% | -19.32% | 0.890 | 181 |
+| 9 | ROC60 momentum | -17.52% | -19.75% | 0.866 | 215 |
+| 10 | ROC120 momentum | -18.20% | -20.02% | 0.867 | 198 |
+| 11 | ATR channel proxy | -19.14% | -19.14% | 0.453 | 307 |
+| 12 | Donchian 20/10 proxy | -19.95% | -19.95% | 0.475 | 338 |
+| 13 | ROC20 momentum | -20.23% | -21.46% | 0.821 | 319 |
+| 14 | SMA20/50 trend | -25.97% | -27.77% | 0.786 | 362 |
+| 15 | EMA12/26 trend | -26.46% | -28.52% | 0.831 | 369 |
+| 16 | OBV trend proxy | -34.64% | -36.11% | 0.762 | 547 |
+| 17 | Stochastic reversal pulse | -40.65% | -40.78% | 0.295 | 696 |
+
+The top-five 24-hour circular moving-block bootstrap intervals (1,000 samples) were all below zero: RSI14 [-3.15%, -0.11%], Bollinger [-11.62%, -4.79%], Z-Score20 [-14.28%, -6.32%], Donchian55 proxy [-15.87%, -8.02%], volume-confirmed proxy [-16.57%, -7.23%]. These are conditional intervals on the selected OOS segment and are not multiple-testing adjusted.
+
+RSI14 remained the least-negative candidate, not a profitable candidate: 11 closed trades, periodic PF 0.3497, period Sharpe -1.888 and Sortino -2.069. Its net return was -1.36%, -2.17% and -2.98% at 1x/2x/3x. The report marks PBO uncomputed. The full report's descriptive ranking is not a promotion decision; all 17 candidates lost at all three cost levels.
+
+The JSON report also confirms that these are the exact implemented boolean long/flat signal-state proxies. The F14 semantic warning remains: several names (notably Donchian 20/10, Donchian 55/20, stochastic, squeeze and volume confirmation) do not yet encode canonical independent entry and exit state machines. Therefore the table ranks the tested proxies, not definitive textbook systems.
+
+#### Gold run #50203692515 — failed evaluation, no new artifact
+
+- Workflow: [WHJ Daily Gold Research, run 50203692515](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50203692515), on main commit `85425dcc509b49989632b24135effa26a3b782c9`.
+- Checkout, Python setup, and all four test groups completed successfully.
+- The step **“Evaluate GC=F daily historical folds” failed**; report upload was skipped and the run produced no artifact.
+- The available Actions job metadata does not expose the step's stderr/log, so the exact runtime exception is unknown. Do not infer whether the cause was Yahoo availability, data validation, or fold sizing. Re-run only after obtaining the step log or diagnosing the source in a safe isolated environment.
+- This workflow uses Yahoo GC=F futures-reference data, not broker XAUUSD spot. No XAUUSD Bid/Ask broker export or complete broker session/commission/swap specification is present. No spot result is claimed.
+
+#### Research-branch CI and PR state
+
+- Research branch head verified by GitHub: `8f131f0a8dfb36bc53375151d231aef25e6aa491` (F73).
+- [Termux Repository Audit run 50176782123](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50176782123) completed successfully on that exact head; compile, unit-test and whitespace steps succeeded. The connector exposed step conclusions but not the unit-test count in this run, so no exact count is asserted here.
+- PR #122 remains open, Draft, unmerged and not mergeable; 399 commits, 83 changed files; base SHA `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`.
+- The PR still contains the scheduled persistent paper-ledger and Pages deployment workflows described above. Keep it unmerged and do not dispatch operational/deployment workflows.
+
+#### Next actions
+
+1. Resolve the exact failure log for gold run #50203692515; do not change data assumptions merely to force a green run.
+2. Reconcile the current BTC run #37 against Bitstamp on an identical UTC interval and identical immutable candle protocol; the older Bitstamp replication is not a same-date comparison.
+3. Freeze explicit entry and exit state machines for all 17 candidates, with transition tests, before calling them canonical strategies.
+4. Add a predeclared rolling train/select/test protocol and a truly untouched final holdout; retain fixed 1x/2x/3x stress and benchmark matching.
+5. Continue to label all existing BTC and GC=F results historical research, not forward paper performance. Require broker-exported XAUUSD Bid/Ask data and DST/session/cost metadata before a spot evaluator is run.
+
+This entry is documentation-only. No strategy, paper account, balance, risk limit, schedule, credential, deployment or order path was changed. No live orders, ledger writes, Telegram messages, resets, merges or promotions occurred.
