@@ -10,7 +10,7 @@
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BCH/USD",
+          "BLESS/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -35,7 +35,6 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
-          "NOT/USD",
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
@@ -56,6 +55,7 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VELO/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -76,7 +76,7 @@
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BCH/USD",
+          "BLESS/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -101,7 +101,6 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
-          "NOT/USD",
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
@@ -122,6 +121,7 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VELO/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -141,7 +141,7 @@
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BCH/USD",
+          "BLESS/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -166,7 +166,6 @@
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
-          "NOT/USD",
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
@@ -187,6 +186,7 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VELO/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-18T00:00:38.371704+00:00",
+  "generated_at_utc": "2026-12-18T04:22:17.649741+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-18T00:00:38.016926+00:00",
+  "source_updated_at": "2026-12-18T04:22:17.114204+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -276,7 +276,7 @@
       "ALGO/USD",
       "ARB/USD",
       "AVAX/USD",
-      "BCH/USD",
+      "BLESS/USD",
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
@@ -301,7 +301,6 @@
       "MON/USD",
       "NEAR/USD",
       "NIGHT/USD",
-      "NOT/USD",
       "ONDO/USD",
       "PAXG/USD",
       "PEARL/USD",
@@ -322,6 +321,7 @@
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
+      "VELO/USD",
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
@@ -402,7 +402,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "BCH/USD": {
+      "BLESS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -687,17 +687,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "NOT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "ONDO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -908,6 +897,17 @@
         "watch_only": true
       },
       "USELESS/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "VELO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",

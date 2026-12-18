@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T00:00:38+00:00",
+  "generated_at_utc": "2026-12-18T04:22:17+00:00",
   "status": "CONNECTED",
   "bridge_mode": "READ_ONLY_PAPER_AUDIT",
   "paper_only": true,
   "live_trading_enabled": false,
   "orders_submitted": false,
-  "source_workflow_run_id": "50188157521",
+  "source_workflow_run_id": "50224002081",
   "six_agent_office": {
     "status": "PAPER_RUNNING",
     "portfolio_decision": "UNKNOWN",
@@ -19,7 +19,7 @@
       "LOGGER",
       "EQUITY"
     ],
-    "generated_at_utc": "2026-12-18T00:00:38.371704+00:00"
+    "generated_at_utc": "2026-12-18T04:22:17.649741+00:00"
   },
   "shared_wallet": {
     "initial_capital_usd": 100.0,
@@ -34,35 +34,35 @@
     "status": "PAPER_ONLY",
     "markets_scanned": 62,
     "markets_with_errors": 0,
-    "processed_closed_candles": 9138,
+    "processed_closed_candles": 7858,
     "events_this_run": 0,
-    "strategy_entry_signals": 2578,
+    "strategy_entry_signals": 2334,
     "positions_opened_this_run": 0,
-    "entries_blocked_by_guards": 2578,
+    "entries_blocked_by_guards": 2334,
     "block_reasons": {
       "sma_trend": {
-        "RISK_PAUSED": 586
+        "RISK_PAUSED": 439
       },
       "ema_trend": {
-        "RISK_PAUSED": 470
+        "RISK_PAUSED": 430
       },
       "rsi_momentum": {
-        "RISK_PAUSED": 465
+        "RISK_PAUSED": 430
       },
       "sma200_regime": {
-        "RISK_PAUSED": 232
+        "RISK_PAUSED": 211
       },
       "ema50_200_regime": {
-        "RISK_PAUSED": 280
+        "RISK_PAUSED": 328
       },
       "bollinger_mean_reversion": {
-        "RISK_PAUSED": 82
+        "RISK_PAUSED": 61
       },
       "rsi14_mean_reversion": {
-        "RISK_PAUSED": 160
+        "RISK_PAUSED": 141
       },
       "compound_momentum": {
-        "RISK_PAUSED": 303
+        "RISK_PAUSED": 294
       }
     }
   },
