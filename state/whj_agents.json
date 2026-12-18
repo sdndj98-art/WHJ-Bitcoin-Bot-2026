@@ -29,7 +29,6 @@
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
-          "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -43,13 +42,14 @@
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
-          "PYTH/USD",
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
+          "STX/USD",
           "SUI/USD",
           "TAO/USD",
           "TRUMP/USD",
@@ -95,7 +95,6 @@
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
-          "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -109,13 +108,14 @@
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
-          "PYTH/USD",
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
+          "STX/USD",
           "SUI/USD",
           "TAO/USD",
           "TRUMP/USD",
@@ -160,7 +160,6 @@
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
-          "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -174,13 +173,14 @@
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
-          "PYTH/USD",
           "QNT/USD",
           "RENDER/USD",
           "RLUSD/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
+          "STX/USD",
           "SUI/USD",
           "TAO/USD",
           "TRUMP/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-17T20:52:51.850146+00:00",
+  "generated_at_utc": "2026-12-18T00:00:38.371704+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-17T20:52:51.014761+00:00",
+  "source_updated_at": "2026-12-18T00:00:38.016926+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -295,7 +295,6 @@
       "ICP/USD",
       "INIT/USD",
       "INJ/USD",
-      "KAS/USD",
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
@@ -309,13 +308,14 @@
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
-      "PYTH/USD",
       "QNT/USD",
       "RENDER/USD",
       "RLUSD/USD",
+      "SKY/USD",
       "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
+      "STX/USD",
       "SUI/USD",
       "TAO/USD",
       "TRUMP/USD",
@@ -621,17 +621,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "KAS/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "LIGHTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -775,17 +764,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PYTH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "QNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -819,6 +797,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "SKY/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "SOFID/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -842,6 +831,17 @@
         "watch_only": true
       },
       "STRK/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "STX/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
