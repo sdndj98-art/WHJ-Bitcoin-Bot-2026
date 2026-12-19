@@ -22,6 +22,7 @@
           "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -34,7 +35,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
           "PEPE/USD",
@@ -88,6 +88,7 @@
           "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -100,7 +101,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
           "PEPE/USD",
@@ -153,6 +153,7 @@
           "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
@@ -165,7 +166,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
           "PEPE/USD",
@@ -250,22 +250,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 498,
-        "equity_usd": 92.1344,
+        "equity_usd": 92.164,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.8656,
-        "return_pct": -7.8656,
+        "pnl_usd": -7.836,
+        "return_pct": -7.836,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-19T18:58:38.027254+00:00",
+  "generated_at_utc": "2026-12-19T21:52:52.586387+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-19T18:58:37.595594+00:00",
+  "source_updated_at": "2026-12-19T21:52:52.258247+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -288,6 +288,7 @@
       "FET/USD",
       "FIDD/USD",
       "FIGHT/USD",
+      "FIL/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICP/USD",
@@ -300,7 +301,6 @@
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
-      "PAXG/USD",
       "PEARL/USD",
       "PENGU/USD",
       "PEPE/USD",
@@ -555,6 +555,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "FIL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "HBAR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -677,17 +688,6 @@
         "watch_only": true
       },
       "ONDO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "PAXG/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
