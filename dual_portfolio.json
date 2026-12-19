@@ -6,7 +6,7 @@
   "compounding_enabled": true,
   "sizing_mode": "SHARED_100USD_EQUITY_FRACTION",
   "initial_capital_usd": 100.0,
-  "updated_at": "2026-12-19T03:00:14.874038+00:00",
+  "updated_at": "2026-12-19T08:57:07.255431+00:00",
   "shared_portfolio": {
     "mode": "PAPER_ONLY",
     "live_trading_enabled": false,
@@ -42,12 +42,12 @@
     "fees_usd": 2.6535749317,
     "feed_status": "COINBASE_BTC_USD_HOURLY_HEALTHY",
     "status": "PAPER_RUNNING",
-    "last_price_usd": 46976.35,
+    "last_price_usd": 47214.43,
     "open_position": false,
     "cash_usd": 92.2524075819,
     "data_quality": {
       "quality": "HEALTHY",
-      "latest_closed_candle_age_minutes": 59.72,
+      "latest_closed_candle_age_minutes": 56.53,
       "total_hourly_candles": 7200,
       "observed_hourly_candles": 7200,
       "imputed_hourly_candles": 0,
@@ -86,8 +86,8 @@
     "independent_ledger_enabled": false,
     "paper_execution_enabled": true,
     "last_price_usd": 3657.75,
-    "quote_timestamp": "2026-12-19T03:00:10Z",
-    "quote_age_seconds": -25.9,
+    "quote_timestamp": "2026-12-19T08:56:40Z",
+    "quote_age_seconds": -6.7,
     "history_interval": "1d",
     "source": "Gold-API spot + goldprice.dev daily bars",
     "bid_usd_oz": null,
@@ -399,8 +399,8 @@
         "provider": "Gold-API public spot (approximately 30-second refresh)",
         "last_price_usd": 3657.75,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": -25.9,
-        "quote_timestamp": "2026-12-19T03:00:10Z",
+        "quote_age_seconds": -6.7,
+        "quote_timestamp": "2026-12-19T08:56:40Z",
         "history_interval": "1d",
         "closed_daily_bars": 21,
         "latest_closed_candle": 1797465600,
@@ -414,8 +414,8 @@
         "provider": "Gold-API public spot (approximately 30-second refresh)",
         "last_price_usd": 42.906502,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": -24.9,
-        "quote_timestamp": "2026-12-19T03:00:09Z",
+        "quote_age_seconds": -6.7,
+        "quote_timestamp": "2026-12-19T08:56:40Z",
         "history_interval": "1d",
         "closed_daily_bars": 21,
         "latest_closed_candle": 1797465600,
@@ -429,8 +429,8 @@
         "provider": "Gold-API public spot (approximately 30-second refresh)",
         "last_price_usd": 5.346191,
         "price_unit": "pound",
-        "quote_age_seconds": 30.3,
-        "quote_timestamp": "2026-12-19T02:59:42Z",
+        "quote_age_seconds": 22.1,
+        "quote_timestamp": "2026-12-19T08:56:43Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -444,8 +444,8 @@
         "provider": "Gold-API public spot (approximately 30-second refresh)",
         "last_price_usd": 1326.349976,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": 29.3,
-        "quote_timestamp": "2026-12-19T02:59:43Z",
+        "quote_age_seconds": 22.1,
+        "quote_timestamp": "2026-12-19T08:56:43Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -459,8 +459,8 @@
         "provider": "Gold-API public spot (approximately 30-second refresh)",
         "last_price_usd": 924.5,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": 0.3,
-        "quote_timestamp": "2026-12-19T03:00:12Z",
+        "quote_age_seconds": 23.1,
+        "quote_timestamp": "2026-12-19T08:56:42Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -478,21 +478,17 @@
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
-      "BLESS/USD",
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
       "CRV/USD",
       "DGAI/USD",
-      "DOT/USD",
-      "DRV/USD",
       "ENA/USD",
       "ETH/USD",
       "FARTCOIN/USD",
       "FET/USD",
       "FIDD/USD",
       "FIGHT/USD",
-      "FIL/USD",
       "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -515,11 +511,14 @@
       "QNT/USD",
       "RENDER/USD",
       "RIVER/USD",
+      "RLUSD/USDT",
+      "SHIB/USD",
       "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
+      "TRUST/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
@@ -533,91 +532,92 @@
       "XMR/USDT",
       "XPL/USD",
       "XRP/USD",
-      "ZEC/USD"
+      "ZEC/USD",
+      "ZRO/USD"
     ],
     "markets_with_errors": {},
     "seeded_markets": [],
-    "processed_closed_candles": 6322,
+    "processed_closed_candles": 7250,
     "events_this_run": [],
     "strategy_diagnostics": {
       "sma_trend": {
-        "candles_evaluated": 792,
-        "entry_signals": 439,
-        "exit_signals": 353,
+        "candles_evaluated": 908,
+        "entry_signals": 606,
+        "exit_signals": 302,
         "opened": 0,
-        "blocked": 439,
+        "blocked": 606,
         "block_reasons": {
-          "RISK_PAUSED": 439
+          "RISK_PAUSED": 606
         }
       },
       "ema_trend": {
-        "candles_evaluated": 790,
-        "entry_signals": 349,
-        "exit_signals": 441,
+        "candles_evaluated": 906,
+        "entry_signals": 540,
+        "exit_signals": 366,
         "opened": 0,
-        "blocked": 349,
+        "blocked": 540,
         "block_reasons": {
-          "RISK_PAUSED": 349
+          "RISK_PAUSED": 540
         }
       },
       "rsi_momentum": {
-        "candles_evaluated": 790,
-        "entry_signals": 316,
-        "exit_signals": 474,
+        "candles_evaluated": 906,
+        "entry_signals": 360,
+        "exit_signals": 546,
         "opened": 0,
-        "blocked": 316,
+        "blocked": 360,
         "block_reasons": {
-          "RISK_PAUSED": 316
+          "RISK_PAUSED": 360
         }
       },
       "sma200_regime": {
-        "candles_evaluated": 790,
-        "entry_signals": 210,
-        "exit_signals": 580,
+        "candles_evaluated": 906,
+        "entry_signals": 395,
+        "exit_signals": 511,
         "opened": 0,
-        "blocked": 210,
+        "blocked": 395,
         "block_reasons": {
-          "RISK_PAUSED": 210
+          "RISK_PAUSED": 395
         }
       },
       "ema50_200_regime": {
-        "candles_evaluated": 790,
-        "entry_signals": 246,
-        "exit_signals": 544,
+        "candles_evaluated": 906,
+        "entry_signals": 395,
+        "exit_signals": 511,
         "opened": 0,
-        "blocked": 246,
+        "blocked": 395,
         "block_reasons": {
-          "RISK_PAUSED": 246
+          "RISK_PAUSED": 395
         }
       },
       "bollinger_mean_reversion": {
-        "candles_evaluated": 790,
-        "entry_signals": 44,
+        "candles_evaluated": 906,
+        "entry_signals": 24,
         "exit_signals": 0,
         "opened": 0,
-        "blocked": 44,
+        "blocked": 24,
         "block_reasons": {
-          "RISK_PAUSED": 44
+          "RISK_PAUSED": 24
         }
       },
       "rsi14_mean_reversion": {
-        "candles_evaluated": 790,
-        "entry_signals": 93,
+        "candles_evaluated": 906,
+        "entry_signals": 79,
         "exit_signals": 0,
         "opened": 0,
-        "blocked": 93,
+        "blocked": 79,
         "block_reasons": {
-          "RISK_PAUSED": 93
+          "RISK_PAUSED": 79
         }
       },
       "compound_momentum": {
-        "candles_evaluated": 790,
-        "entry_signals": 210,
-        "exit_signals": 491,
+        "candles_evaluated": 906,
+        "entry_signals": 213,
+        "exit_signals": 502,
         "opened": 0,
-        "blocked": 210,
+        "blocked": 213,
         "block_reasons": {
-          "RISK_PAUSED": 210
+          "RISK_PAUSED": 213
         }
       }
     },
