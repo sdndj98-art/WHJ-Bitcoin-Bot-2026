@@ -31,8 +31,14 @@ def parse_yahoo_chart(payload):
     arrays = [quote.get(k) or [] for k in ("open", "high", "low", "close", "volume")]
     if not timestamps or any(len(values) != len(timestamps) for values in arrays):
         raise ValueError("Yahoo GC=F OHLC arrays are missing or misaligned")
+
+    # Yahoo may append the currently forming daily bar. Its OHLC values can
+    # legitimately be internally inconsistent while the session is in flight;
+    # exclude that final observation before validating closed-bar invariants.
+    closed_count = len(timestamps) - 1
     rows, seen = [], set()
-    for i, stamp in enumerate(timestamps):
+    for i in range(closed_count):
+        stamp = timestamps[i]
         values = [arrays[j][i] for j in range(4)]
         if any(v is None or isinstance(v, bool) or not isinstance(v, (int, float))
                or not math.isfinite(v) or v <= 0 for v in values):
@@ -57,12 +63,8 @@ def parse_yahoo_chart(payload):
             "imputed": False,
         })
     rows.sort(key=lambda x: x["timestamp"])
-    if len(rows) < 1000:
-        raise ValueError("Fewer than 1,000 valid closed GC=F daily candles")
-    # Yahoo's final daily candle may still be forming. Exclude it conservatively.
-    rows = rows[:-1]
     if len(rows) < 999:
-        raise ValueError("Insufficient gold daily history after dropping final candle")
+        raise ValueError("Fewer than 999 valid closed GC=F daily candles")
     return rows
 
 
