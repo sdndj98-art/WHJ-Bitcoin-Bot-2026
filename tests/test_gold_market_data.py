@@ -26,19 +26,27 @@ class GoldMarketDataTests(unittest.TestCase):
         self.assertFalse(rows[-1]["imputed"])
         self.assertGreater(rows[-1]["timestamp"], rows[0]["timestamp"])
 
-    def test_rejects_missing_or_misaligned_ohlc_arrays(self):
+    def test_discards_inconsistent_forming_bar_before_closed_bar_validation(self):
         data = payload()
-        data["chart"]["result"][0]["indicators"]["quote"][0]["close"].pop()
-        with self.assertRaises(ValueError):
-            parse_yahoo_chart(data)
+        quote = data["chart"]["result"][0]["indicators"]["quote"][0]
+        quote["low"][-1] = quote["open"][-1] + 10
+        rows = parse_yahoo_chart(data)
+        self.assertEqual(len(rows), 1099)
+        self.assertEqual(rows[-1]["close"], 1800.0 + 1098 * 0.1)
 
-    def test_rejects_impossible_ohlc_and_duplicate_timestamps(self):
+    def test_rejects_impossible_closed_bar_and_duplicate_timestamps(self):
         data = payload()
         data["chart"]["result"][0]["indicators"]["quote"][0]["high"][20] = 1
         with self.assertRaisesRegex(ValueError, "index 20.*open=.*high=.*low=.*close="):
             parse_yahoo_chart(data)
         data = payload()
         data["chart"]["result"][0]["timestamp"][10] = data["chart"]["result"][0]["timestamp"][9]
+        with self.assertRaises(ValueError):
+            parse_yahoo_chart(data)
+
+    def test_rejects_missing_or_misaligned_ohlc_arrays(self):
+        data = payload()
+        data["chart"]["result"][0]["indicators"]["quote"][0]["close"].pop()
         with self.assertRaises(ValueError):
             parse_yahoo_chart(data)
 
