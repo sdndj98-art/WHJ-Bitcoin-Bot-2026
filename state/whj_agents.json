@@ -47,19 +47,19 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "RIVER/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
           "XAUUSD",
           "XDG/USD",
           "XLM/USD",
@@ -113,19 +113,19 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "RIVER/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -178,19 +178,19 @@
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "RIVER/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-18T23:55:23.973836+00:00",
+  "generated_at_utc": "2026-12-19T03:00:15.204482+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-18T23:55:23.539674+00:00",
+  "source_updated_at": "2026-12-19T03:00:14.874038+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -313,19 +313,19 @@
       "PUMP/USD",
       "QNT/USD",
       "RENDER/USD",
+      "RIVER/USD",
       "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
-      "TRUMP/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
+      "VIRTUAL/USD",
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
-      "XAUT/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
@@ -819,6 +819,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "RIVER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "SOFID/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -874,17 +885,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "TRUMP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "TRX/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -918,6 +918,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "VIRTUAL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "VVV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -941,17 +952,6 @@
         "watch_only": true
       },
       "XAGUSD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "XAUT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
