@@ -22,10 +22,8 @@
           "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
-          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -38,11 +36,13 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "REQ/USD",
           "RIVER/USD",
           "RLUSD/USDT",
           "SHIB/USD",
@@ -88,10 +88,8 @@
           "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
-          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -104,11 +102,13 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "REQ/USD",
           "RIVER/USD",
           "RLUSD/USDT",
           "SHIB/USD",
@@ -153,10 +153,8 @@
           "FET/USD",
           "FIDD/USD",
           "FIGHT/USD",
-          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -169,11 +167,13 @@
           "ONDO/USD",
           "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
+          "REQ/USD",
           "RIVER/USD",
           "RLUSD/USDT",
           "SHIB/USD",
@@ -238,34 +238,34 @@
       "status": "PAPER_READY"
     },
     {
-      "detail": "Logger is online; no new trade events were generated in this cycle.",
+      "detail": "Found trade events in the portfolio snapshot.",
       "metrics": {
         "logger_ready": true,
-        "new_trade_events": 0
+        "new_trade_events": 1
       },
       "name": "LOGGER",
-      "status": "READY_NO_EVENTS"
+      "status": "RECORDS_AVAILABLE"
     },
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 498,
-        "equity_usd": 92.2524,
+        "equity_usd": 92.2243,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.7476,
-        "return_pct": -7.7476,
+        "pnl_usd": -7.7757,
+        "return_pct": -7.7757,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-19T08:57:07.609361+00:00",
+  "generated_at_utc": "2026-12-19T14:50:20.548664+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-19T08:57:07.255431+00:00",
+  "source_updated_at": "2026-12-19T14:50:19.980380+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -288,10 +288,8 @@
       "FET/USD",
       "FIDD/USD",
       "FIGHT/USD",
-      "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
-      "ICNT/USD",
       "ICP/USD",
       "INIT/USD",
       "INJ/USD",
@@ -304,11 +302,13 @@
       "ONDO/USD",
       "PAXG/USD",
       "PEARL/USD",
+      "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
       "RENDER/USD",
+      "REQ/USD",
       "RIVER/USD",
       "RLUSD/USDT",
       "SHIB/USD",
@@ -434,6 +434,17 @@
         ],
         "strategy_signal": "HOLD"
       },
+      "BTC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "CAP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -544,17 +555,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "GRASS/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "HBAR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -567,17 +567,6 @@
         "watch_only": true
       },
       "HYPE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -720,6 +709,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "PENGU/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PEPE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -765,6 +765,17 @@
         "watch_only": true
       },
       "RENDER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "REQ/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
