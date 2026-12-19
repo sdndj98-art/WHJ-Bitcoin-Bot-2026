@@ -1851,3 +1851,13 @@ The JSON report also confirms that these are the exact implemented boolean long/
 5. Continue to label all existing BTC and GC=F results historical research, not forward paper performance. Require broker-exported XAUUSD Bid/Ask data and DST/session/cost metadata before a spot evaluator is run.
 
 This entry is documentation-only. No strategy, paper account, balance, risk limit, schedule, credential, deployment or order path was changed. No live orders, ledger writes, Telegram messages, resets, merges or promotions occurred.
+
+
+### 2026-12-19 research-head CI reconciliation
+
+- GitHub PR #122 currently points to research branch head `1b4af6990254a713ee973c324725cb8481cc70f8` (commit message: `docs(research): record Dec 19 BTC artifact and gold run failure`). This supersedes the older F73 head reference in the preceding daily entry; the older main-branch BTC artifact evidence remains separate from this PR-head validation.
+- Exact-head [Termux Repository Audit run 50405799891](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50405799891) completed successfully on this commit. Its actual job log reports **599 tests passed** in 8.810 seconds; tracked Python compilation and `git diff --check` also passed. No artifacts were uploaded by this audit.
+- The latest PR metadata remains open, draft, unmerged and not mergeable; base is `main`, base SHA `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`, and 83 files are changed. No review submissions or inline review threads were returned.
+- The simulator source `ohlc_execution_lab.py` remains explicitly disconnected from exchange, paper-ledger, wallet, schedule and order pathways. It still uses fixed per-side fee/slippage, next-bar-open entries, adverse opening-gap handling and stop-first ambiguous intrabar ordering. Its OHLC high/low drawdown is an envelope, not tick-path reconstruction; spread, depth, impact, partial fills and latency remain unmodelled.
+- The slow-momentum workflow remains manually dispatchable and path-filtered, with no scheduled trigger. No new slow-momentum artifact for this PR head was identified in the exact-head push-run query. Historical report figures must not be relabelled as a current-head evaluation.
+- No runtime source or test change was justified by this review. This entry is documentation-only; no paper ledger, balance, risk limit, schedule, credential, deployment or order path was changed. No live orders, Telegram messages, resets, merges or strategy promotions occurred.
