@@ -24,9 +24,9 @@
           "FIDD/USD",
           "FIGHT/USD",
           "FIL/USD",
+          "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -43,7 +43,7 @@
           "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
-          "REQ/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
@@ -90,9 +90,9 @@
           "FIDD/USD",
           "FIGHT/USD",
           "FIL/USD",
+          "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -109,7 +109,7 @@
           "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
-          "REQ/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
@@ -155,9 +155,9 @@
           "FIDD/USD",
           "FIGHT/USD",
           "FIL/USD",
+          "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -174,7 +174,7 @@
           "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
-          "REQ/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
@@ -238,13 +238,13 @@
       "status": "PAPER_READY"
     },
     {
-      "detail": "Found trade events in the portfolio snapshot.",
+      "detail": "Logger is online; no new trade events were generated in this cycle.",
       "metrics": {
         "logger_ready": true,
-        "new_trade_events": 1
+        "new_trade_events": 0
       },
       "name": "LOGGER",
-      "status": "RECORDS_AVAILABLE"
+      "status": "READY_NO_EVENTS"
     },
     {
       "detail": "Equity is read from the single shared paper wallet when available.",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-20T19:45:48.391141+00:00",
+  "generated_at_utc": "2026-12-20T22:53:17.048491+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-20T19:45:47.803492+00:00",
+  "source_updated_at": "2026-12-20T22:53:16.539896+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -290,9 +290,9 @@
       "FIDD/USD",
       "FIGHT/USD",
       "FIL/USD",
+      "GEN/USD",
       "HBAR/USD",
       "HYPE/USD",
-      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "KAS/USD",
@@ -309,7 +309,7 @@
       "PROS/USD",
       "PUMP/USD",
       "QNT/USD",
-      "REQ/USD",
+      "RENDER/USD",
       "RIVER/USD",
       "SHIB/USD",
       "SOFID/USDT",
@@ -566,6 +566,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "GEN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "HBAR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -578,17 +589,6 @@
         "watch_only": true
       },
       "HYPE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -775,7 +775,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "REQ/USD": {
+      "RENDER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
