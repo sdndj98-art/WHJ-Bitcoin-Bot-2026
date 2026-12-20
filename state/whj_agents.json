@@ -19,12 +19,14 @@
           "EIGEN/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FET/USD",
-          "FIDD/USDT",
+          "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -38,15 +40,14 @@
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
+          "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RENDER/USD",
           "REQ/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
-          "STG/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
@@ -55,7 +56,6 @@
           "UNI/USD",
           "USDPT/USDT",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -85,12 +85,14 @@
           "EIGEN/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FET/USD",
-          "FIDD/USDT",
+          "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -104,15 +106,14 @@
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
+          "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RENDER/USD",
           "REQ/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
-          "STG/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
@@ -121,7 +122,6 @@
           "UNI/USD",
           "USDPT/USDT",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -150,12 +150,14 @@
           "EIGEN/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FET/USD",
-          "FIDD/USDT",
+          "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
+          "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -169,15 +171,14 @@
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
+          "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RENDER/USD",
           "REQ/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
-          "STG/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
@@ -186,7 +187,6 @@
           "UNI/USD",
           "USDPT/USDT",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -250,22 +250,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 498,
-        "equity_usd": 92.0638,
+        "equity_usd": 92.0054,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.9362,
-        "return_pct": -7.9362,
+        "pnl_usd": -7.9946,
+        "return_pct": -7.9946,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-20T10:59:49.612927+00:00",
+  "generated_at_utc": "2026-12-20T15:58:11.461067+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-20T10:59:49.185406+00:00",
+  "source_updated_at": "2026-12-20T15:58:11.036157+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -285,12 +285,14 @@
       "EIGEN/USD",
       "ENA/USD",
       "ETH/USD",
+      "FARTCOIN/USD",
       "FET/USD",
-      "FIDD/USDT",
+      "FIDD/USD",
       "FIGHT/USD",
+      "FIL/USD",
+      "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
-      "ICNT/USD",
       "ICP/USD",
       "INIT/USD",
       "INJ/USD",
@@ -304,15 +306,14 @@
       "PEARL/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
+      "PROS/USD",
       "PUMP/USD",
       "QNT/USD",
-      "RENDER/USD",
       "REQ/USD",
       "RIVER/USD",
       "SHIB/USD",
       "SOFID/USDT",
       "SOL/USD",
-      "STG/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
@@ -321,7 +322,6 @@
       "UNI/USD",
       "USDPT/USDT",
       "USELESS/USD",
-      "VIRTUAL/USD",
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
@@ -522,6 +522,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "FARTCOIN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "FET/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -533,7 +544,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIDD/USDT": {
+      "FIDD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -545,6 +556,28 @@
         "watch_only": true
       },
       "FIGHT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "FIL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "GRASS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -567,17 +600,6 @@
         "watch_only": true
       },
       "HYPE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -731,6 +753,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "PROS/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PUMP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -743,17 +776,6 @@
         "watch_only": true
       },
       "QNT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "RENDER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -809,17 +831,6 @@
         "watch_only": true
       },
       "SOL/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "STG/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -908,17 +919,6 @@
         "watch_only": true
       },
       "USELESS/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "VIRTUAL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
