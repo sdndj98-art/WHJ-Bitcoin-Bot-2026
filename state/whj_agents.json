@@ -7,18 +7,18 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
-          "CC/USD",
           "CRV/USD",
           "DGAI/USD",
           "DOT/USD",
+          "EIGEN/USD",
           "ENA/USD",
           "ETH/USD",
-          "FARTCOIN/USD",
           "FET/USD",
           "FIDD/USDT",
           "FIGHT/USD",
@@ -32,7 +32,6 @@
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
-          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -44,6 +43,7 @@
           "RENDER/USD",
           "REQ/USD",
           "RIVER/USD",
+          "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STG/USD",
@@ -73,18 +73,18 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
-          "CC/USD",
           "CRV/USD",
           "DGAI/USD",
           "DOT/USD",
+          "EIGEN/USD",
           "ENA/USD",
           "ETH/USD",
-          "FARTCOIN/USD",
           "FET/USD",
           "FIDD/USDT",
           "FIGHT/USD",
@@ -98,7 +98,6 @@
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
-          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -110,6 +109,7 @@
           "RENDER/USD",
           "REQ/USD",
           "RIVER/USD",
+          "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STG/USD",
@@ -138,18 +138,18 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
-          "CC/USD",
           "CRV/USD",
           "DGAI/USD",
           "DOT/USD",
+          "EIGEN/USD",
           "ENA/USD",
           "ETH/USD",
-          "FARTCOIN/USD",
           "FET/USD",
           "FIDD/USDT",
           "FIGHT/USD",
@@ -163,7 +163,6 @@
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
-          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -175,6 +174,7 @@
           "RENDER/USD",
           "REQ/USD",
           "RIVER/USD",
+          "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STG/USD",
@@ -250,22 +250,22 @@
       "detail": "Equity is read from the single shared paper wallet when available.",
       "metrics": {
         "closed_trades": 498,
-        "equity_usd": 92.0481,
+        "equity_usd": 92.0638,
         "initial_equity_usd": 100.0,
-        "pnl_usd": -7.9519,
-        "return_pct": -7.9519,
+        "pnl_usd": -7.9362,
+        "return_pct": -7.9362,
         "shared_wallet": true
       },
       "name": "EQUITY",
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-20T05:26:37.728913+00:00",
+  "generated_at_utc": "2026-12-20T10:59:49.612927+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-20T05:26:37.291623+00:00",
+  "source_updated_at": "2026-12-20T10:59:49.185406+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,18 +273,18 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
+      "AERO/USD",
       "ALGO/USD",
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
-      "CC/USD",
       "CRV/USD",
       "DGAI/USD",
       "DOT/USD",
+      "EIGEN/USD",
       "ENA/USD",
       "ETH/USD",
-      "FARTCOIN/USD",
       "FET/USD",
       "FIDD/USDT",
       "FIGHT/USD",
@@ -298,7 +298,6 @@
       "LINK/USD",
       "LTC/USD",
       "MON/USD",
-      "MORPHO/USD",
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
@@ -310,6 +309,7 @@
       "RENDER/USD",
       "REQ/USD",
       "RIVER/USD",
+      "SHIB/USD",
       "SOFID/USDT",
       "SOL/USD",
       "STG/USD",
@@ -359,6 +359,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AERO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -445,17 +456,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "CC/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "CRV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -489,6 +489,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "EIGEN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "ENA/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -501,17 +512,6 @@
         "watch_only": true
       },
       "ETH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FARTCOIN/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -665,17 +665,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "MORPHO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "NEAR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -787,6 +776,17 @@
         "watch_only": true
       },
       "RIVER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "SHIB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
