@@ -22,7 +22,6 @@
           "ETH/USD",
           "FET/USD",
           "FIDD/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
@@ -30,16 +29,17 @@
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
+          "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
-          "PONS/USD",
           "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -88,7 +88,6 @@
           "ETH/USD",
           "FET/USD",
           "FIDD/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
@@ -96,16 +95,17 @@
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
+          "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
-          "PONS/USD",
           "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -153,7 +153,6 @@
           "ETH/USD",
           "FET/USD",
           "FIDD/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
@@ -161,16 +160,17 @@
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
+          "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
-          "PONS/USD",
           "PROS/USD",
           "PUMP/USD",
           "QNT/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-20T22:53:17.048491+00:00",
+  "generated_at_utc": "2026-12-21T01:42:43.324916+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-20T22:53:16.539896+00:00",
+  "source_updated_at": "2026-12-21T01:42:42.841650+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -288,7 +288,6 @@
       "ETH/USD",
       "FET/USD",
       "FIDD/USD",
-      "FIGHT/USD",
       "FIL/USD",
       "GEN/USD",
       "HBAR/USD",
@@ -296,16 +295,17 @@
       "ICP/USD",
       "INJ/USD",
       "KAS/USD",
+      "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
       "MON/USD",
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
+      "PAXG/USD",
       "PEARL/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
-      "PONS/USD",
       "PROS/USD",
       "PUMP/USD",
       "QNT/USD",
@@ -544,17 +544,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIGHT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "FIL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -632,6 +621,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "LIGHTER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "LINK/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -698,6 +698,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "PAXG/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PEARL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -721,17 +732,6 @@
         "watch_only": true
       },
       "PIEVERSE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "PONS/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
