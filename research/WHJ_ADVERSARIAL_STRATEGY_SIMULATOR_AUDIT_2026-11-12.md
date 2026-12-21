@@ -1900,3 +1900,18 @@ This entry is documentation-only. No strategy, paper account, balance, risk limi
 3. Retrieve a fresh slow-momentum artifact from a pinned code/data revision before making any new claim.
 4. Obtain broker-exported XAUUSD Bid/Ask bars plus symbol contract size, session/DST calendar, commission, spread and long/short swap schedule before running spot evaluation.
 5. Keep PR #122 unmerged; review scheduled persistent-ledger and Pages deployment workflow changes separately.
+
+### 2026-12-21 final PR-head reconciliation (corrected)
+
+- GitHub PR #122 currently points to `6536d64574d3e9f26c8645d2b411848c216f1066`, commit message `docs(research): reconcile Dec 21 verified artifacts and exact-head CI`. This supersedes the `f8ea39c4...` head recorded in the earlier Dec 21 entry above. PR #122 is open, draft, unmerged and not mergeable; base is `main`, base SHA `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`, with 83 changed files.
+- Exact-head [Termux Repository Audit #50689782197](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50689782197) completed successfully on `6536d64574d3e9f26c8645d2b411848c216f1066`. The job metadata confirms tracked Python compilation, unit-test step, and `git diff --check` all succeeded. The connector did not expose the unit-test stdout/count for this run, so no exact test count is asserted here. This is repository validation, not strategy-performance evidence.
+- The latest repository Actions listing includes no run named `WHJ Isolated Slow Momentum Historical Research` in the inspected recent runs, and no fresh slow-momentum report/manifest artifact was identified. The workflow definition is active, but no new 8/12/16-week performance or PBO result is claimed. The earlier historical slow-momentum report remains historical only.
+- The latest scheduled [Extended Historical Strategy Research #267](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50842204444) on `main` completed successfully. Its job steps include restoration and saving of multi-timeframe paper account state as well as historical research. It is operational main-branch activity, not isolated research-branch validation; this review did not dispatch or modify it.
+- PR #122's changed-file list still includes `.github/workflows/btc-10usd-paper.yml` and `.github/workflows/deploy-dashboard-pages.yml`, in addition to isolated research workflows and simulator code. Keep the PR unmerged; separate operational ledger/deployment review remains required.
+- No strategy, simulator runtime, test, paper ledger, balance, risk limit, schedule, credential, deployment or order path was changed in this verification. No live orders, Telegram messages, resets, merges or promotions occurred.
+
+#### Next safe steps
+
+1. Obtain a fresh slow-momentum run and artifact on an explicitly pinned code/data revision; inspect its report and manifest before quoting any candidate metric.
+2. Build the isolated offline quant worker tracked by [Issue #173](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/issues/173), with immutable data, frozen entry/exit state machines, completed-bar validation, matched benchmark, 1x/2x/3x costs, machine-readable trades/equity, and prefix-invariance tests.
+3. Keep operational paper-ledger and Pages workflows out of any research-only integration until separately reviewed.
