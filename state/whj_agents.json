@@ -7,12 +7,9 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "AIOZ/USD",
           "ALGO/USD",
-          "APENFT/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -28,12 +25,14 @@
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
+          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -43,6 +42,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RIVER/USD",
           "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
@@ -73,12 +73,9 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "AIOZ/USD",
           "ALGO/USD",
-          "APENFT/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -94,12 +91,14 @@
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
+          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -109,6 +108,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RIVER/USD",
           "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
@@ -138,12 +138,9 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "AIOZ/USD",
           "ALGO/USD",
-          "APENFT/USD",
           "ARB/USD",
-          "ASTER/USD",
           "AVAX/USD",
           "BCH/USD",
           "BNB/USD",
@@ -159,12 +156,14 @@
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
+          "MORPHO/USD",
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
@@ -174,6 +173,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RIVER/USD",
           "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-21T17:23:57.303782+00:00",
+  "generated_at_utc": "2026-12-21T23:44:17.855496+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-21T17:23:56.942607+00:00",
+  "source_updated_at": "2026-12-21T23:44:17.334491+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,12 +273,9 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
-      "AERO/USD",
       "AIOZ/USD",
       "ALGO/USD",
-      "APENFT/USD",
       "ARB/USD",
-      "ASTER/USD",
       "AVAX/USD",
       "BCH/USD",
       "BNB/USD",
@@ -294,12 +291,14 @@
       "GEN/USD",
       "HBAR/USD",
       "HYPE/USD",
+      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "KAS/USD",
       "LINK/USD",
       "LTC/USD",
       "MON/USD",
+      "MORPHO/USD",
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
@@ -309,6 +308,7 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
+      "RIVER/USD",
       "RLUSD/USDT",
       "SKY/USD",
       "SOFID/USDT",
@@ -369,17 +369,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "AERO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "AIOZ/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -402,29 +391,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "APENFT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "ARB/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ASTER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -610,6 +577,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "ICNT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "ICP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -666,6 +644,17 @@
         "watch_only": true
       },
       "MON/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "MORPHO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -765,6 +754,17 @@
         "watch_only": true
       },
       "QNT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "RIVER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
