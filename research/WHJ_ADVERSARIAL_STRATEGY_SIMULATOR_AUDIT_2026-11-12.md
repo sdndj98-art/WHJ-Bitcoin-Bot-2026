@@ -1915,3 +1915,21 @@ This entry is documentation-only. No strategy, paper account, balance, risk limi
 1. Obtain a fresh slow-momentum run and artifact on an explicitly pinned code/data revision; inspect its report and manifest before quoting any candidate metric.
 2. Build the isolated offline quant worker tracked by [Issue #173](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/issues/173), with immutable data, frozen entry/exit state machines, completed-bar validation, matched benchmark, 1x/2x/3x costs, machine-readable trades/equity, and prefix-invariance tests.
 3. Keep operational paper-ledger and Pages workflows out of any research-only integration until separately reviewed.
+
+
+### 2026-12-22 exact-head verification
+
+- GitHub PR #122 was re-read. It remains **open, draft, unmerged, and not mergeable**, targeting `main`; it still changes 83 files. The branch head is `efd722be1694ccb075bd0eec13e6546f37a4dda1` (commit message: `docs(research): correct Dec 21 PR head and CI reconciliation`). This corrects earlier stale head references in this long-running audit; no merge, rebase, deployment, or operational workflow dispatch was performed.
+- Exact-head [Termux Repository Audit #50873867219](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/50873867219) completed successfully on `efd722be1694ccb075bd0eec13e6546f37a4dda1`. The job log confirms Python 3.13.18, tracked Python compilation success, **600 tests passed in 9.054 seconds**, and `git diff --check` success. No artifact was uploaded. This is code/test validation only, not strategy-performance evidence.
+- No pull-request-event workflow run was returned for this exact head by the commit-run lookup. The exact-head push audit is the only newly confirmed CI result in this reconciliation.
+- The latest verified BTC performance evidence remains the historical Coinbase 17-proxy artifact from run #39 documented above; it is not a fresh run on this PR head. All 17 net OOS results remain negative under 1x/2x/3x in that artifact; RSI14 is merely least negative with 11 closed trades. No walk-forward retraining or untouched final holdout is established by that experiment, and PBO is not computed.
+- The latest verified gold performance evidence remains the Yahoo GC=F daily artifact from run #21 documented above. It is COMEX futures-reference research, not broker XAUUSD spot; the broker-specific parser contract has tests but no broker-exported historical Bid/Ask dataset is evidenced here.
+- The slow-momentum workflow was inspected at the current branch. It has manual dispatch and path-filtered push triggers, **no schedule**. No fresh run/artifact was identified in this review, so no new 8/12/16-week result or PBO number is claimed.
+- No code, strategy, paper ledger, balance, configured risk limit, schedule, credential, deployment, or order path was changed in this verification. No live orders, Telegram messages, resets, or promotions occurred.
+
+#### Next safe steps
+
+1. Build and run the isolated offline quant worker tracked by [Issue #173](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/issues/173), on immutable pinned BTC data and code, with complete candidate entry/exit state machines and machine-readable trades/equity.
+2. Compare Coinbase and Bitstamp over identical UTC intervals with identical matched benchmarks and explicit 1x/2x/3x cost assumptions; reserve an untouched final holdout.
+3. Obtain broker-exported XAUUSD Bid/Ask bars and verified symbol/session/contract/commission/swap metadata before any spot-gold performance claim.
+4. Keep PR #122 unmerged until the operational paper-ledger and Pages deployment workflow changes are isolated and separately reviewed.
