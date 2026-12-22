@@ -17,6 +17,7 @@
           "CRV/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FET/USD",
@@ -29,6 +30,7 @@
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
+          "KAT/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
@@ -42,14 +44,13 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
+          "RENDER/USD",
           "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
-          "TAC/USD",
           "TAO/USD",
           "TRUST/USD",
           "TRX/USD",
@@ -60,7 +61,6 @@
           "XAGUSD",
           "XAUT/USD",
           "XAUUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -83,6 +83,7 @@
           "CRV/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FET/USD",
@@ -95,6 +96,7 @@
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
+          "KAT/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
@@ -108,14 +110,13 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
+          "RENDER/USD",
           "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
-          "TAC/USD",
           "TAO/USD",
           "TRUST/USD",
           "TRX/USD",
@@ -125,7 +126,6 @@
           "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -148,6 +148,7 @@
           "CRV/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FET/USD",
@@ -160,6 +161,7 @@
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
+          "KAT/USD",
           "LINK/USD",
           "LTC/USD",
           "MON/USD",
@@ -173,14 +175,13 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
+          "RENDER/USD",
           "RLUSD/USDT",
           "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
-          "TAC/USD",
           "TAO/USD",
           "TRUST/USD",
           "TRX/USD",
@@ -190,7 +191,6 @@
           "WLD/USD",
           "XAGUSD",
           "XAUT/USD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-21T23:44:17.855496+00:00",
+  "generated_at_utc": "2026-12-22T04:17:24.520264+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-21T23:44:17.334491+00:00",
+  "source_updated_at": "2026-12-22T04:17:24.046226+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -283,6 +283,7 @@
       "CRV/USD",
       "DGAI/USD",
       "DOT/USD",
+      "DRV/USD",
       "ENA/USD",
       "ETH/USD",
       "FET/USD",
@@ -295,6 +296,7 @@
       "ICP/USD",
       "INJ/USD",
       "KAS/USD",
+      "KAT/USD",
       "LINK/USD",
       "LTC/USD",
       "MON/USD",
@@ -308,14 +310,13 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
-      "RIVER/USD",
+      "RENDER/USD",
       "RLUSD/USDT",
       "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
-      "TAC/USD",
       "TAO/USD",
       "TRUST/USD",
       "TRX/USD",
@@ -325,7 +326,6 @@
       "WLD/USD",
       "XAGUSD",
       "XAUT/USD",
-      "XCN/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
@@ -489,6 +489,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "DRV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "ENA/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -611,6 +622,17 @@
         "watch_only": true
       },
       "KAS/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "KAT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -764,7 +786,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "RIVER/USD": {
+      "RENDER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -831,17 +853,6 @@
         "watch_only": true
       },
       "SUI/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TAC/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -962,17 +973,6 @@
           "POSITION_SIZE_INVALID"
         ],
         "strategy_signal": "HOLD"
-      },
-      "XCN/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
       },
       "XDG/USD": {
         "approved_by_consensus": false,
