@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from unittest.mock import patch
 
 from multi_asset_paper_runner import (
-    _crypto_market, _ensure_market_strategy_state, _is_eligible_crypto_pair, _market_position_id, _risk_state, _seed_market_state,
+    _crypto_market, _ensure_market_strategy_state, _is_eligible_crypto_pair, _market_position_id, _risk_state, _seed_market_state, refresh_strategy_attribution,
     MAX_GROSS_EXPOSURE, MAX_OPEN_POSITIONS, TRADE_ALLOCATION,
 )
 from shared_paper_portfolio import SUPPORTED_STRATEGIES
@@ -20,6 +20,41 @@ class FakeBook:
 
 
 class MultiAssetPaperRunnerTests(unittest.TestCase):
+    def test_multi_asset_refresh_reconciles_strategy_rows_to_final_wallet(self):
+        import tempfile
+        from pathlib import Path
+        from shared_paper_portfolio import SharedPaperPortfolio
+
+        with tempfile.TemporaryDirectory() as directory:
+            book = SharedPaperPortfolio(Path(directory) / "ledger.json", 100)
+            book.open_position("sma_trend", "ETH/USD", 100.0, 10.0, "multi-eth")
+            shared = book.snapshot({"ETH/USD": 110.0})
+            gross = shared["market_value_usd"]
+            net = shared["open_positions"][0]["units"] * 110.0 * 0.9985
+            shared["open_positions"][0]["gross_market_value_usd"] = gross
+            shared["open_positions"][0]["market_value_usd"] = net
+            shared["gross_market_value_usd"] = gross
+            shared["estimated_exit_costs_usd"] = gross - net
+            shared["market_value_usd"] = net
+            shared["equity_usd"] = shared["cash_usd"] + net
+            shared["pnl_usd"] = shared["equity_usd"] - 100.0
+            snapshot = {"strategies": [], "strategy_details": {}}
+
+            refreshed = refresh_strategy_attribution(snapshot, book, shared)
+
+            self.assertAlmostEqual(
+                sum(row["equity_usd"] for row in refreshed["strategies"]),
+                shared["equity_usd"], places=6,
+            )
+            self.assertAlmostEqual(
+                sum(row["net_pnl_usd"] for row in refreshed["strategies"]),
+                shared["pnl_usd"], places=6,
+            )
+            self.assertEqual(
+                next(row for row in refreshed["strategies"] if row["strategy"] == "sma_trend")["open_positions"],
+                1,
+            )
+
     def test_seeds_warmup_and_leaves_latest_completed_candle_pending(self):
         rows = [[i * 3600, 100, 101, 99, 100 + i, 0, 1] for i in range(250)]
         state = _seed_market_state(rows)
