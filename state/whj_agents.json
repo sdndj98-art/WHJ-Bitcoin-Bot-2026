@@ -22,6 +22,7 @@
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
           "FIL/USD",
@@ -42,7 +43,6 @@
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
-          "POL/USD",
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
@@ -88,6 +88,7 @@
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
           "FIL/USD",
@@ -108,7 +109,6 @@
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
-          "POL/USD",
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
@@ -153,6 +153,7 @@
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
+          "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
           "FIL/USD",
@@ -173,7 +174,6 @@
           "PAXG/USD",
           "PEARL/USD",
           "PEPE/USD",
-          "POL/USD",
           "PUMP/USD",
           "QNT/USD",
           "RENDER/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-22T23:27:31.073387+00:00",
+  "generated_at_utc": "2026-12-23T03:28:56.683621+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-22T23:27:30.648710+00:00",
+  "source_updated_at": "2026-12-23T03:28:56.354670+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -288,6 +288,7 @@
       "DOT/USD",
       "ENA/USD",
       "ETH/USD",
+      "FARTCOIN/USD",
       "FET/USD",
       "FIGHT/USD",
       "FIL/USD",
@@ -308,7 +309,6 @@
       "PAXG/USD",
       "PEARL/USD",
       "PEPE/USD",
-      "POL/USD",
       "PUMP/USD",
       "QNT/USD",
       "RENDER/USD",
@@ -544,6 +544,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "FARTCOIN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "FET/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -754,17 +765,6 @@
         "watch_only": true
       },
       "PEPE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "POL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
