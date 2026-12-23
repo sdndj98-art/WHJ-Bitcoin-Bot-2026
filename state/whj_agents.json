@@ -7,7 +7,6 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -24,13 +23,14 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FET/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
           "INJ/USD",
+          "JTO/USD",
+          "JUP/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -73,7 +73,6 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -90,13 +89,14 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FET/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
           "INJ/USD",
+          "JTO/USD",
+          "JUP/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -138,7 +138,6 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
-          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "ASTER/USD",
@@ -155,13 +154,14 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FET/USD",
-          "FIGHT/USD",
           "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
           "ICP/USD",
           "INJ/USD",
+          "JTO/USD",
+          "JUP/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-23T17:35:13.177074+00:00",
+  "generated_at_utc": "2026-12-23T22:11:53.595381+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-23T17:35:12.832723+00:00",
+  "source_updated_at": "2026-12-23T22:11:53.034638+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,7 +273,6 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
-      "AERO/USD",
       "ALGO/USD",
       "ARB/USD",
       "ASTER/USD",
@@ -290,13 +289,14 @@
       "ETH/USD",
       "FARTCOIN/USD",
       "FET/USD",
-      "FIGHT/USD",
       "FIL/USD",
       "GEN/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICP/USD",
       "INJ/USD",
+      "JTO/USD",
+      "JUP/USD",
       "KAS/USD",
       "LIGHTER/USD",
       "LINK/USD",
@@ -359,17 +359,6 @@
         "watch_only": true
       },
       "ADA/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "AERO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -566,17 +555,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FIGHT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "FIL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -633,6 +611,28 @@
         "watch_only": true
       },
       "INJ/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "JTO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "JUP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
