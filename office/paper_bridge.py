@@ -22,6 +22,21 @@ def load_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def portfolio_decision_from_agents(agents):
+    """Read current nested consensus, retaining compatibility with legacy snapshots."""
+    if not isinstance(agents, dict):
+        return "UNKNOWN"
+    unified = agents.get("unified_decision")
+    if isinstance(unified, dict):
+        decision = unified.get("portfolio_decision")
+        if isinstance(decision, str) and decision.strip():
+            return decision
+    legacy = agents.get("portfolio_decision")
+    if isinstance(legacy, str) and legacy.strip():
+        return legacy
+    return "UNKNOWN"
+
+
 def main():
     agents = load_json(AGENTS_PATH)
     snapshot = load_json(SNAPSHOT_PATH)
@@ -68,7 +83,7 @@ def main():
         "source_workflow_run_id": os.environ.get("GITHUB_RUN_ID"),
         "six_agent_office": {
             "status": agents.get("portfolio_status", "UNKNOWN"),
-            "portfolio_decision": agents.get("portfolio_decision", "UNKNOWN"),
+            "portfolio_decision": portfolio_decision_from_agents(agents),
             "agent_count": len(agent_list),
             "agent_names": agent_names,
             "generated_at_utc": agents.get("generated_at_utc"),
