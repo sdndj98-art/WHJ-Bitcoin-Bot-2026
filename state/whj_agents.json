@@ -22,7 +22,6 @@
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
-          "FET/USD",
           "FIGHT/USD",
           "FLR/USD",
           "GEN/USD",
@@ -30,7 +29,6 @@
           "HYPE/USD",
           "ICP/USD",
           "INJ/USD",
-          "JTO/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -45,8 +43,10 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
+          "RENDER/USD",
+          "RLUSD/USDT",
           "SKY/USD",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
@@ -88,7 +88,6 @@
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
-          "FET/USD",
           "FIGHT/USD",
           "FLR/USD",
           "GEN/USD",
@@ -96,7 +95,6 @@
           "HYPE/USD",
           "ICP/USD",
           "INJ/USD",
-          "JTO/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -111,8 +109,10 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
+          "RENDER/USD",
+          "RLUSD/USDT",
           "SKY/USD",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
@@ -153,7 +153,6 @@
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
-          "FET/USD",
           "FIGHT/USD",
           "FLR/USD",
           "GEN/USD",
@@ -161,7 +160,6 @@
           "HYPE/USD",
           "ICP/USD",
           "INJ/USD",
-          "JTO/USD",
           "KAS/USD",
           "LIGHTER/USD",
           "LINK/USD",
@@ -176,8 +174,10 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
+          "RENDER/USD",
+          "RLUSD/USDT",
           "SKY/USD",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-24T02:34:26.281715+00:00",
+  "generated_at_utc": "2026-12-24T09:21:32.144665+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-24T02:34:25.848915+00:00",
+  "source_updated_at": "2026-12-24T09:21:31.769635+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -288,7 +288,6 @@
       "ENA/USD",
       "ETH/USD",
       "FARTCOIN/USD",
-      "FET/USD",
       "FIGHT/USD",
       "FLR/USD",
       "GEN/USD",
@@ -296,7 +295,6 @@
       "HYPE/USD",
       "ICP/USD",
       "INJ/USD",
-      "JTO/USD",
       "KAS/USD",
       "LIGHTER/USD",
       "LINK/USD",
@@ -311,8 +309,10 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
-      "RIVER/USD",
+      "RENDER/USD",
+      "RLUSD/USDT",
       "SKY/USD",
+      "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
@@ -544,17 +544,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "FET/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "FIGHT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -622,17 +611,6 @@
         "watch_only": true
       },
       "INJ/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "JTO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -797,7 +775,18 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "RIVER/USD": {
+      "RENDER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "RLUSD/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -809,6 +798,17 @@
         "watch_only": true
       },
       "SKY/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "SOFID/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
