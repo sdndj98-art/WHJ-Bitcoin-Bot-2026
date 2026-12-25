@@ -7,11 +7,13 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
+          "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
           "ARB/USD",
           "AVAX/USD",
           "BAT/USD",
+          "BCH/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -29,7 +31,7 @@
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
-          "KAT/USD",
+          "LDO/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -55,12 +57,10 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
           "XAUUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -73,11 +73,13 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
           "ARB/USD",
           "AVAX/USD",
           "BAT/USD",
+          "BCH/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -95,7 +97,7 @@
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
-          "KAT/USD",
+          "LDO/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -121,11 +123,9 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -138,11 +138,13 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
           "ARB/USD",
           "AVAX/USD",
           "BAT/USD",
+          "BCH/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -160,7 +162,7 @@
           "INJ/USD",
           "JUP/USD",
           "KAS/USD",
-          "KAT/USD",
+          "LDO/USD",
           "LIGHTER/USD",
           "LINK/USD",
           "LTC/USD",
@@ -186,11 +188,9 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-25T08:19:42.395788+00:00",
+  "generated_at_utc": "2026-12-25T15:53:16.874920+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-25T08:19:41.812080+00:00",
+  "source_updated_at": "2026-12-25T15:53:16.480071+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,11 +273,13 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
+      "AKT/USD",
       "ALGO/USD",
       "ANTS/USD",
       "ARB/USD",
       "AVAX/USD",
       "BAT/USD",
+      "BCH/USD",
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
@@ -295,7 +297,7 @@
       "INJ/USD",
       "JUP/USD",
       "KAS/USD",
-      "KAT/USD",
+      "LDO/USD",
       "LIGHTER/USD",
       "LINK/USD",
       "LTC/USD",
@@ -321,11 +323,9 @@
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
-      "VIRTUAL/USD",
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
-      "XCN/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
@@ -359,6 +359,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AKT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -414,6 +425,17 @@
         "watch_only": true
       },
       "BAT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "BCH/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -621,7 +643,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "KAT/USD": {
+      "LDO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -907,17 +929,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "VIRTUAL/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "VVV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -962,17 +973,6 @@
           "POSITION_SIZE_INVALID"
         ],
         "strategy_signal": "HOLD"
-      },
-      "XCN/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
       },
       "XDG/USD": {
         "approved_by_consensus": false,
