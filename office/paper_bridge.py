@@ -68,7 +68,13 @@ def main():
         "source_workflow_run_id": os.environ.get("GITHUB_RUN_ID"),
         "six_agent_office": {
             "status": agents.get("portfolio_status", "UNKNOWN"),
-            "portfolio_decision": agents.get("portfolio_decision", "UNKNOWN"),
+            # The coordinator publishes its portfolio decision under the
+            # unified_decision object. Keep the legacy top-level fallback for
+            # older telemetry snapshots.
+            "portfolio_decision": (
+                agents.get("unified_decision", {}).get("portfolio_decision")
+                or agents.get("portfolio_decision", "UNKNOWN")
+            ),
             "agent_count": len(agent_list),
             "agent_names": agent_names,
             "generated_at_utc": agents.get("generated_at_utc"),
