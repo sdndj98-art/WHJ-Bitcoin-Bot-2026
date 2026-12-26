@@ -10,7 +10,6 @@
           "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
-          "APENFT/USD",
           "ARB/USD",
           "AVAX/USD",
           "BAT/USD",
@@ -27,6 +26,7 @@
           "FARTCOIN/USD",
           "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -42,13 +42,14 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "SHIB/USD",
-          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -63,10 +64,9 @@
           "XAUUSD",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USDT",
+          "XMR/USD",
           "XRP/USD",
-          "ZEC/USD",
-          "ZRO/USD"
+          "ZEC/USD"
         ],
         "markets": [
           "BTC/USD",
@@ -76,7 +76,6 @@
           "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
-          "APENFT/USD",
           "ARB/USD",
           "AVAX/USD",
           "BAT/USD",
@@ -93,6 +92,7 @@
           "FARTCOIN/USD",
           "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -108,13 +108,14 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "SHIB/USD",
-          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -128,10 +129,9 @@
           "XAGUSD",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USDT",
+          "XMR/USD",
           "XRP/USD",
-          "ZEC/USD",
-          "ZRO/USD"
+          "ZEC/USD"
         ],
         "markets_scanned": [
           "BTC/USD",
@@ -141,7 +141,6 @@
           "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
-          "APENFT/USD",
           "ARB/USD",
           "AVAX/USD",
           "BAT/USD",
@@ -158,6 +157,7 @@
           "FARTCOIN/USD",
           "FIDD/USD",
           "FIGHT/USD",
+          "FIL/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -173,13 +173,14 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "SHIB/USD",
-          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
@@ -193,10 +194,9 @@
           "XAGUSD",
           "XDG/USD",
           "XLM/USD",
-          "XMR/USDT",
+          "XMR/USD",
           "XRP/USD",
-          "ZEC/USD",
-          "ZRO/USD"
+          "ZEC/USD"
         ],
         "shared_wallet": true
       },
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-26T00:58:19.961101+00:00",
+  "generated_at_utc": "2026-12-26T06:57:29.855332+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-26T00:58:19.538032+00:00",
+  "source_updated_at": "2026-12-26T06:57:29.450788+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -276,7 +276,6 @@
       "AKT/USD",
       "ALGO/USD",
       "ANTS/USD",
-      "APENFT/USD",
       "ARB/USD",
       "AVAX/USD",
       "BAT/USD",
@@ -293,6 +292,7 @@
       "FARTCOIN/USD",
       "FIDD/USD",
       "FIGHT/USD",
+      "FIL/USD",
       "GWEI/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -308,13 +308,14 @@
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
+      "PAXG/USD",
       "PEARL/USD",
+      "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
       "SHIB/USD",
-      "SKY/USD",
       "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
@@ -328,10 +329,9 @@
       "XAGUSD",
       "XDG/USD",
       "XLM/USD",
-      "XMR/USDT",
+      "XMR/USD",
       "XRP/USD",
-      "ZEC/USD",
-      "ZRO/USD"
+      "ZEC/USD"
     ],
     "paper_only": true,
     "ready_count": 6
@@ -392,17 +392,6 @@
         "watch_only": true
       },
       "ANTS/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "APENFT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -599,6 +588,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "FIL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "GWEI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -764,7 +764,29 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "PAXG/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PEARL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "PENGU/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -820,17 +842,6 @@
         "watch_only": true
       },
       "SHIB/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "SKY/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -996,7 +1007,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "XMR/USDT": {
+      "XMR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -1019,17 +1030,6 @@
         "watch_only": true
       },
       "ZEC/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ZRO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
