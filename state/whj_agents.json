@@ -7,6 +7,7 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
+          "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
           "APENFT/USD",
@@ -26,7 +27,6 @@
           "FARTCOIN/USD",
           "FIDD/USD",
           "FIGHT/USD",
-          "GEN/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -43,11 +43,11 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PEARL/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SHIB/USD",
           "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
@@ -73,6 +73,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
           "APENFT/USD",
@@ -92,7 +93,6 @@
           "FARTCOIN/USD",
           "FIDD/USD",
           "FIGHT/USD",
-          "GEN/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -109,11 +109,11 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PEARL/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SHIB/USD",
           "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
@@ -138,6 +138,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AKT/USD",
           "ALGO/USD",
           "ANTS/USD",
           "APENFT/USD",
@@ -157,7 +158,6 @@
           "FARTCOIN/USD",
           "FIDD/USD",
           "FIGHT/USD",
-          "GEN/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -174,11 +174,11 @@
           "NIGHT/USD",
           "ONDO/USD",
           "PEARL/USD",
-          "PENGU/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "SHIB/USD",
           "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-25T21:00:20.396854+00:00",
+  "generated_at_utc": "2026-12-26T00:58:19.961101+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-25T21:00:19.976134+00:00",
+  "source_updated_at": "2026-12-26T00:58:19.538032+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,6 +273,7 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
+      "AKT/USD",
       "ALGO/USD",
       "ANTS/USD",
       "APENFT/USD",
@@ -292,7 +293,6 @@
       "FARTCOIN/USD",
       "FIDD/USD",
       "FIGHT/USD",
-      "GEN/USD",
       "GWEI/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -309,11 +309,11 @@
       "NIGHT/USD",
       "ONDO/USD",
       "PEARL/USD",
-      "PENGU/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
+      "SHIB/USD",
       "SKY/USD",
       "SOFID/USD",
       "SOL/USD",
@@ -359,6 +359,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AKT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -588,17 +599,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "GEN/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "GWEI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -775,17 +775,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PENGU/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "PEPE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -820,6 +809,17 @@
         "watch_only": true
       },
       "QNT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "SHIB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
