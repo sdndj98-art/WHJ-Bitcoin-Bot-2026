@@ -53,3 +53,26 @@ Read-only research verification plus this documentation-only report. No paper le
 
 ## Decision
 No BTC or gold candidate is promoted. Exact-head CI is green, but no fresh performance run on the current research head is evidenced. No paper/live execution, ledger mutation, credential access, risk/schedule change, deployment, merge, reset, or Telegram message occurred.
+
+
+## Evening verification addendum — 2026-12-27
+
+This addendum supersedes the repository/head and CI statements above where they refer to the earlier 2026-12-26 snapshot.
+
+- PR #122 metadata was re-fetched from GitHub: open, draft, unmerged, `mergeable=false`, base `main`, base SHA `d1890f30b383bcae1ae07dbb5b09a1f46067c9fb`; current PR head is `f7eec9ca918bf7693604fbdab7b6496b50af2361`; 414 commits and 89 changed files. Reviews and inline review threads are empty.
+- Current head commit `f7eec9c` changes only `research/WHJ_DAILY_RESEARCH_2026-12-27.md`; its commit was fetched and its changed-file list verified.
+- Exact-head push audit [run #52017926912](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/actions/runs/52017926912) completed successfully on `f7eec9c`. The job log confirms Python 3.13.18, tracked Python compilation passed, **600 tests passed in 9.154 seconds**, and `git diff --check` passed. The run uploaded no artifacts. No pull_request-event run was returned for this exact head. This is code/test validation, not strategy-performance evidence.
+- The current PR still includes the operational paths `.github/workflows/btc-10usd-paper.yml`, `.github/workflows/deploy-dashboard-pages.yml`, `btc_paper_runner.py`, and `dual_portfolio.json`. Keep the PR unmerged; these need separate review and integration isolation.
+- Re-read the current slow-momentum workflow, evaluator and tests. The workflow remains manual-dispatch plus path-filtered push only; no schedule. It uses 56/84/112-day lookbacks, a dataset hash, per-candidate manifest, block bootstrap, concentration diagnostics, and CSCV/PBO limited to those three aligned OOS streams. Three OOS subperiods are not rolling walk-forward retraining and the narrow PBO is not a global multiple-testing correction.
+- No slow-momentum workflow run or report artifact was returned for the current PR head. The only workflow run associated with this exact head in the push-event lookup was the Termux audit above. The connector exposes no workflow-dispatch action, so a fresh isolated momentum run could not be started. Historical run #32 figures remain report-documented, not freshly archive-recomputed.
+- Simulator source and regression tests were re-read. The OHLC lab retains next-open execution, adverse opening-gap treatment, stop-first same-bar collision, and a conservative OHLC high-to-low liquidation envelope. Fixed fees/slippage remain assumptions; actual bid/ask, depth, market impact, queue/participation, partial fills, latency and tick-level path reconstruction remain absent. No specific simulator runtime defect was established; no runtime change is justified without suitable timestamped quote/depth data.
+- Issue [#173](https://github.com/sdndj98-art/WHJ-Bitcoin-Bot-2026/issues/173) remains open (37 comments; updated 2026-12-27). Its latest acceptance criteria require at least one actual isolated research task execution with source/data fingerprints, frozen parameters, completed-bar boundaries, normal/2x costs, OOS trades and equity, no-lookahead/idempotent-resume/stale-data tests, and proof that existing shared ledgers are not mutated. The office inventory/planning worker's 0-executed-task state is not quantitative research execution.
+- No new historical performance result was produced in this run. The previously documented BTC 17-proxy and slow-momentum results remain historical; no candidate is promoted.
+
+### Next safe actions
+1. Implement one deterministic offline experiment under Issue #173 with immutable Coinbase data, a frozen entry/exit state machine, timestamp validation, matched benchmark, 1x/2x/3x costs, and machine-readable OOS trades/equity.
+2. Add prefix-invariance and stale/duplicate-candle/idempotent-resume tests before running the evaluator.
+3. Keep quote-aware simulator enhancements blocked until actual timestamped bid/ask/depth observations and venue cost metadata are available.
+4. Keep PR #122 draft and unmerged until the operational ledger/deployment changes and the 414-commit/1,473-behind divergence are separately reconciled.
+
+No live or paper orders were placed. No paper ledger, balance, configured risk limit, schedule, credential, deployment or existing project data was changed; no Telegram message was sent.
