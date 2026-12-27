@@ -7,6 +7,7 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
+          "AI/USD",
           "ALGO/USD",
           "ANTS/USD",
           "ARB/USD",
@@ -16,11 +17,11 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
+          "EURCV/USDC",
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
@@ -28,7 +29,6 @@
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -47,6 +47,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
@@ -61,7 +62,6 @@
           "WLD/USD",
           "XAGUSD",
           "XAUUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -73,6 +73,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AI/USD",
           "ALGO/USD",
           "ANTS/USD",
           "ARB/USD",
@@ -82,11 +83,11 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
+          "EURCV/USDC",
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
@@ -94,7 +95,6 @@
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -113,6 +113,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
@@ -126,7 +127,6 @@
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -138,6 +138,7 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AI/USD",
           "ALGO/USD",
           "ANTS/USD",
           "ARB/USD",
@@ -147,11 +148,11 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
+          "EURCV/USDC",
           "FARTCOIN/USD",
           "FET/USD",
           "FIGHT/USD",
@@ -159,7 +160,6 @@
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INIT/USD",
           "INJ/USD",
@@ -178,6 +178,7 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
+          "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
           "SOFID/USDT",
@@ -191,7 +192,6 @@
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XCN/USD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-26T22:26:12.239447+00:00",
+  "generated_at_utc": "2026-12-27T01:45:32.514242+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-26T22:26:11.740445+00:00",
+  "source_updated_at": "2026-12-27T01:45:32.079139+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,6 +273,7 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
+      "AI/USD",
       "ALGO/USD",
       "ANTS/USD",
       "ARB/USD",
@@ -282,11 +283,11 @@
       "CAP/USD",
       "CC/USD",
       "CRV/USD",
-      "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
       "ENA/USD",
       "ETH/USD",
+      "EURCV/USDC",
       "FARTCOIN/USD",
       "FET/USD",
       "FIGHT/USD",
@@ -294,7 +295,6 @@
       "GWEI/USD",
       "HBAR/USD",
       "HYPE/USD",
-      "ICNT/USD",
       "ICP/USD",
       "INIT/USD",
       "INJ/USD",
@@ -313,6 +313,7 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
+      "RENDER/USD",
       "RIVER/USD",
       "SHIB/USD",
       "SOFID/USDT",
@@ -326,7 +327,6 @@
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
-      "XCN/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
@@ -359,6 +359,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -478,17 +489,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "DASH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "DGAI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -523,6 +523,17 @@
         "watch_only": true
       },
       "ETH/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "EURCV/USDC": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -600,17 +611,6 @@
         "watch_only": true
       },
       "HYPE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -819,6 +819,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "RENDER/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "RIVER/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -973,17 +984,6 @@
           "POSITION_SIZE_INVALID"
         ],
         "strategy_signal": "HOLD"
-      },
-      "XCN/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
       },
       "XDG/USD": {
         "approved_by_consensus": false,
