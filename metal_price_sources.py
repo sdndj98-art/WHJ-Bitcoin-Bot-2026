@@ -74,7 +74,7 @@ def fetch_spot(symbol, now_seconds=None):
     age = now_seconds - stamp
     if price <= 0:
         raise ValueError("Gold-API spot price must be positive")
-    if age < -60:
+    if age < 0:
         raise ValueError("Gold-API spot timestamp is future-dated")
     # Gold-API documents 30-second updates; five minutes is a conservative
     # operational freshness ceiling, not an assumption about the quote itself.
