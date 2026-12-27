@@ -45,6 +45,16 @@ class MetalPriceSourceTests(unittest.TestCase):
                 sources.fetch_spot("XPTUSD", now)
 
 
+    def test_gold_api_rejects_any_future_dated_spot_quote(self):
+        now = datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc).timestamp()
+        payload = {
+            "symbol": "XAU", "currency": "USD", "unit": "oz", "price": 4021.5,
+            "updatedAt": datetime.fromtimestamp(now + 3.5, timezone.utc).isoformat(),
+        }
+        with patch.object(sources, "_get_json", return_value=payload):
+            with self.assertRaisesRegex(ValueError, "future-dated"):
+                sources.fetch_spot("XAUUSD", now)
+
     def test_daily_bars_use_free_tier_and_validate_closed_ohlc(self):
         now = datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc).timestamp()
         bars = []
