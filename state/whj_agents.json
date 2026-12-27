@@ -13,10 +13,12 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
+          "BIGTIME/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
+          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
@@ -24,8 +26,6 @@
           "EURCV/USDC",
           "FARTCOIN/USD",
           "FET/USD",
-          "FIGHT/USD",
-          "FIL/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -41,7 +41,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "ORCA/USD",
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
@@ -50,6 +49,7 @@
           "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
+          "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
@@ -79,10 +79,12 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
+          "BIGTIME/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
+          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
@@ -90,8 +92,6 @@
           "EURCV/USDC",
           "FARTCOIN/USD",
           "FET/USD",
-          "FIGHT/USD",
-          "FIL/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -107,7 +107,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "ORCA/USD",
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
@@ -116,6 +115,7 @@
           "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
+          "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
@@ -144,10 +144,12 @@
           "ARB/USD",
           "AVAX/USD",
           "BCH/USD",
+          "BIGTIME/USD",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
+          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
@@ -155,8 +157,6 @@
           "EURCV/USDC",
           "FARTCOIN/USD",
           "FET/USD",
-          "FIGHT/USD",
-          "FIL/USD",
           "GWEI/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -172,7 +172,6 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
-          "ORCA/USD",
           "PEARL/USD",
           "PEPE/USD",
           "PIEVERSE/USD",
@@ -181,6 +180,7 @@
           "RENDER/USD",
           "RIVER/USD",
           "SHIB/USD",
+          "SKY/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-27T01:45:32.514242+00:00",
+  "generated_at_utc": "2026-12-27T07:49:26.159406+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-27T01:45:32.079139+00:00",
+  "source_updated_at": "2026-12-27T07:49:25.567032+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -279,10 +279,12 @@
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
+      "BIGTIME/USD",
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
       "CRV/USD",
+      "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
       "ENA/USD",
@@ -290,8 +292,6 @@
       "EURCV/USDC",
       "FARTCOIN/USD",
       "FET/USD",
-      "FIGHT/USD",
-      "FIL/USD",
       "GWEI/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -307,7 +307,6 @@
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
-      "ORCA/USD",
       "PEARL/USD",
       "PEPE/USD",
       "PIEVERSE/USD",
@@ -316,6 +315,7 @@
       "RENDER/USD",
       "RIVER/USD",
       "SHIB/USD",
+      "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
       "STRK/USD",
@@ -435,6 +435,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "BIGTIME/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "BNB/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -479,6 +490,17 @@
         "watch_only": true
       },
       "CRV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "DASH/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -556,28 +578,6 @@
         "watch_only": true
       },
       "FET/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FIGHT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FIL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -753,17 +753,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "ORCA/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "PEARL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -842,6 +831,17 @@
         "watch_only": true
       },
       "SHIB/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "SKY/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
