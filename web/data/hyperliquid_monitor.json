@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T22:11:48.404526+00:00",
+  "generated_at_utc": "2026-12-27T01:28:57.928194+00:00",
   "source": "Hyperliquid public Info API",
   "mode": "READ_ONLY_PAPER_ONLY",
   "status": "healthy",
@@ -11,25 +11,25 @@
   "wallet_ranking": "NOT_AVAILABLE_FROM_THIS_PUBLIC_INFO_QUERY",
   "markets": {
     "BTC": {
-      "mark_price": 49263.0,
-      "oracle_price": 49283.8,
-      "funding": 1.25e-05,
-      "open_interest": 50726.3877400001,
-      "volume_24h": 1775338467.3588388
+      "mark_price": 49287.0,
+      "oracle_price": 49305.0,
+      "funding": 1.20779e-05,
+      "open_interest": 51266.0129600001,
+      "volume_24h": 1648752529.973873
     },
     "ETH": {
-      "mark_price": 1575.8,
-      "oracle_price": 1576.6,
-      "funding": 2.9867e-06,
-      "open_interest": 660634.1166000001,
-      "volume_24h": 283470923.15472037
+      "mark_price": 1579.96,
+      "oracle_price": 1580.86,
+      "funding": -6.2602e-06,
+      "open_interest": 657569.5182000003,
+      "volume_24h": 278501879.94048005
     },
     "ATOM": {
-      "mark_price": 0.9383,
-      "oracle_price": 0.94,
-      "funding": -5.86312e-05,
-      "open_interest": 2186089.0,
-      "volume_24h": 326900.1946380001
+      "mark_price": 0.9354,
+      "oracle_price": 0.9365,
+      "funding": -1.98911e-05,
+      "open_interest": 2190803.98,
+      "volume_24h": 269598.050669
     },
     "MATIC": {
       "mark_price": 0.37621,
@@ -39,116 +39,116 @@
       "volume_24h": 0.0
     },
     "DYDX": {
-      "mark_price": 0.05362,
-      "oracle_price": 0.05373,
+      "mark_price": 0.05351,
+      "oracle_price": 0.0536,
       "funding": 1.25e-05,
-      "open_interest": 16527913.4,
-      "volume_24h": 18953.839989
+      "open_interest": 16505726.2,
+      "volume_24h": 18725.079875
     },
     "SOL": {
-      "mark_price": 59.968,
-      "oracle_price": 60.005,
-      "funding": -2.78009e-05,
-      "open_interest": 5025562.199999998,
-      "volume_24h": 122445562.74560003
+      "mark_price": 59.805,
+      "oracle_price": 59.845,
+      "funding": -7.7643e-06,
+      "open_interest": 4961611.2,
+      "volume_24h": 120660588.42792001
     },
     "AVAX": {
-      "mark_price": 5.7405,
-      "oracle_price": 5.7443,
-      "funding": 1.02346e-05,
-      "open_interest": 1683198.18,
-      "volume_24h": 1609142.361192
+      "mark_price": 5.7329,
+      "oracle_price": 5.7375,
+      "funding": -1.5223e-05,
+      "open_interest": 1673819.9200000002,
+      "volume_24h": 1600619.2534
     },
     "BNB": {
-      "mark_price": 465.74,
-      "oracle_price": 465.978,
-      "funding": 8.5409e-06,
-      "open_interest": 44008.44,
-      "volume_24h": 3161551.9574500006
+      "mark_price": 466.7,
+      "oracle_price": 466.93,
+      "funding": 9.273e-06,
+      "open_interest": 43567.508,
+      "volume_24h": 2263885.44554
     },
     "APE": {
-      "mark_price": 0.04822,
-      "oracle_price": 0.04826,
-      "funding": 1.25e-05,
-      "open_interest": 14754913.2,
-      "volume_24h": 244526.9321299999
+      "mark_price": 0.04816,
+      "oracle_price": 0.04827,
+      "funding": -2.84297e-05,
+      "open_interest": 14348219.2,
+      "volume_24h": 225644.4247239999
     },
     "OP": {
-      "mark_price": 0.06359,
-      "oracle_price": 0.06364,
-      "funding": 1.25e-05,
-      "open_interest": 23065703.8,
-      "volume_24h": 229233.0973169999
+      "mark_price": 0.06335,
+      "oracle_price": 0.06341,
+      "funding": 4.6349e-06,
+      "open_interest": 23009832.0,
+      "volume_24h": 217886.452244
     },
     "LTC": {
-      "mark_price": 42.143,
-      "oracle_price": 42.171,
-      "funding": 1.11378e-05,
-      "open_interest": 328684.42,
-      "volume_24h": 1231480.7212
+      "mark_price": 42.036,
+      "oracle_price": 42.075,
+      "funding": -1.77579e-05,
+      "open_interest": 328310.98,
+      "volume_24h": 1029039.8450500001
     },
     "ARB": {
-      "mark_price": 0.10517,
-      "oracle_price": 0.10525,
-      "funding": 1.25e-05,
-      "open_interest": 41519298.400000006,
-      "volume_24h": 1150913.5849729995
+      "mark_price": 0.10444,
+      "oracle_price": 0.10447,
+      "funding": 9.9974e-06,
+      "open_interest": 40742501.6,
+      "volume_24h": 1054577.2696669996
     },
     "DOGE": {
-      "mark_price": 0.048985,
-      "oracle_price": 0.049019,
-      "funding": -7.5688e-06,
-      "open_interest": 331438526.0,
-      "volume_24h": 4148675.2565780007
+      "mark_price": 0.048635,
+      "oracle_price": 0.048665,
+      "funding": -4.7534e-06,
+      "open_interest": 330392474.0,
+      "volume_24h": 3362934.9885879993
     },
     "INJ": {
-      "mark_price": 5.1762,
-      "oracle_price": 5.1805,
-      "funding": -9.4578e-06,
-      "open_interest": 487795.8,
-      "volume_24h": 947698.9862800002
+      "mark_price": 5.1292,
+      "oracle_price": 5.134,
+      "funding": -2.52368e-05,
+      "open_interest": 473851.2,
+      "volume_24h": 918060.6046300001
     },
     "SUI": {
-      "mark_price": 0.56983,
-      "oracle_price": 0.57025,
-      "funding": -2.40965e-05,
-      "open_interest": 22699406.2,
-      "volume_24h": 1696664.9203209998
+      "mark_price": 0.56451,
+      "oracle_price": 0.5649,
+      "funding": -1.98086e-05,
+      "open_interest": 22901042.599999998,
+      "volume_24h": 1783370.0719760002
     },
     "kPEPE": {
-      "mark_price": 0.003859,
-      "oracle_price": 0.003861,
-      "funding": -4.09597e-05,
-      "open_interest": 4162268596.0,
-      "volume_24h": 4574799.640613002
+      "mark_price": 0.00383,
+      "oracle_price": 0.003836,
+      "funding": -9.22177e-05,
+      "open_interest": 4175090536.0,
+      "volume_24h": 5485561.665088999
     },
     "CRV": {
-      "mark_price": 0.13813,
-      "oracle_price": 0.13835,
-      "funding": -2.91543e-05,
-      "open_interest": 19828418.599999998,
-      "volume_24h": 2832735.2662229994
+      "mark_price": 0.13746,
+      "oracle_price": 0.1376,
+      "funding": -1.91464e-05,
+      "open_interest": 19697623.8,
+      "volume_24h": 2735217.012937001
     },
     "LDO": {
-      "mark_price": 0.21771,
-      "oracle_price": 0.2179,
+      "mark_price": 0.21696,
+      "oracle_price": 0.21709,
       "funding": 1.25e-05,
-      "open_interest": 20258493.0,
-      "volume_24h": 157912.120105
+      "open_interest": 20185876.000000004,
+      "volume_24h": 150581.9566970001
     },
     "LINK": {
-      "mark_price": 7.81162,
-      "oracle_price": 7.81325,
+      "mark_price": 7.7929,
+      "oracle_price": 7.795,
       "funding": 1.25e-05,
-      "open_interest": 3420607.0,
-      "volume_24h": 1707613.7209300005
+      "open_interest": 3417774.1999999997,
+      "volume_24h": 1646352.618700001
     },
     "STX": {
-      "mark_price": 0.18201,
-      "oracle_price": 0.18233,
-      "funding": -7.53453e-05,
-      "open_interest": 7067061.8,
-      "volume_24h": 283418.9324540001
+      "mark_price": 0.17997,
+      "oracle_price": 0.18026,
+      "funding": -3.18284e-05,
+      "open_interest": 7069659.8,
+      "volume_24h": 263756.7358610001
     },
     "RNDR": {
       "mark_price": 6.8952,
@@ -158,11 +158,11 @@
       "volume_24h": 0.0
     },
     "CFX": {
-      "mark_price": 0.029534,
-      "oracle_price": 0.029571,
-      "funding": -5.9181e-06,
-      "open_interest": 15188252.0,
-      "volume_24h": 107246.165084
+      "mark_price": 0.029645,
+      "oracle_price": 0.029686,
+      "funding": -2.11595e-05,
+      "open_interest": 14962670.0,
+      "volume_24h": 99228.323241
     },
     "FTM": {
       "mark_price": 0.71688,
@@ -172,53 +172,53 @@
       "volume_24h": 0.0
     },
     "GMX": {
-      "mark_price": 6.8115,
-      "oracle_price": 6.8125,
+      "mark_price": 6.724,
+      "oracle_price": 6.735,
       "funding": 1.25e-05,
-      "open_interest": 73778.48,
-      "volume_24h": 8026.091798
+      "open_interest": 73869.7,
+      "volume_24h": 7503.244031
     },
     "SNX": {
-      "mark_price": 0.1158,
-      "oracle_price": 0.1161,
+      "mark_price": 0.11602,
+      "oracle_price": 0.1162,
       "funding": 1.25e-05,
-      "open_interest": 2835226.0,
-      "volume_24h": 70375.630133
+      "open_interest": 2828361.2,
+      "volume_24h": 25073.453805
     },
     "XRP": {
-      "mark_price": 0.80396,
-      "oracle_price": 0.80432,
-      "funding": 6.4285e-06,
-      "open_interest": 87329108.0,
-      "volume_24h": 19560890.40278001
+      "mark_price": 0.802055,
+      "oracle_price": 0.80247,
+      "funding": -4.045e-07,
+      "open_interest": 87665806.0,
+      "volume_24h": 18560037.86251001
     },
     "BCH": {
-      "mark_price": 185.35,
-      "oracle_price": 185.48,
-      "funding": -7.68e-06,
-      "open_interest": 16673.768,
-      "volume_24h": 505578.6344599999
+      "mark_price": 184.78,
+      "oracle_price": 184.94,
+      "funding": -1.45535e-05,
+      "open_interest": 16599.322,
+      "volume_24h": 518981.71405
     },
     "APT": {
-      "mark_price": 0.345,
-      "oracle_price": 0.3453,
-      "funding": -1.17882e-05,
-      "open_interest": 5377568.9,
-      "volume_24h": 790334.7598349999
+      "mark_price": 0.3431,
+      "oracle_price": 0.3433,
+      "funding": -3.0378e-06,
+      "open_interest": 5379189.04,
+      "volume_24h": 503758.830634
     },
     "AAVE": {
-      "mark_price": 94.266,
-      "oracle_price": 94.33,
-      "funding": 5.2823e-06,
-      "open_interest": 440752.04,
-      "volume_24h": 3461098.97688
+      "mark_price": 94.37,
+      "oracle_price": 94.448,
+      "funding": -5.9462e-06,
+      "open_interest": 439094.98,
+      "volume_24h": 3169448.8106099996
     },
     "COMP": {
-      "mark_price": 9.9517,
-      "oracle_price": 9.9595,
+      "mark_price": 9.9457,
+      "oracle_price": 9.95,
       "funding": 1.25e-05,
-      "open_interest": 101420.7,
-      "volume_24h": 179898.442575
+      "open_interest": 101299.3,
+      "volume_24h": 68235.048659
     },
     "MKR": {
       "mark_price": 1831.5,
@@ -228,11 +228,11 @@
       "volume_24h": 0.0
     },
     "WLD": {
-      "mark_price": 0.25691,
-      "oracle_price": 0.25717,
-      "funding": -4.60402e-05,
-      "open_interest": 106569401.2,
-      "volume_24h": 4683363.035268001
+      "mark_price": 0.25353,
+      "oracle_price": 0.25384,
+      "funding": -5.71359e-05,
+      "open_interest": 107070642.6,
+      "volume_24h": 5439513.616120001
     },
     "FXS": {
       "mark_price": 0.65538,
@@ -263,46 +263,46 @@
       "volume_24h": 0.0
     },
     "YGG": {
-      "mark_price": 0.0176,
-      "oracle_price": 0.01763,
+      "mark_price": 0.017545,
+      "oracle_price": 0.01757,
       "funding": 1.25e-05,
-      "open_interest": 11803908.0,
-      "volume_24h": 4953.105784
+      "open_interest": 11812778.0,
+      "volume_24h": 6067.959778
     },
     "TRX": {
-      "mark_price": 0.28605,
-      "oracle_price": 0.286163,
+      "mark_price": 0.28656,
+      "oracle_price": 0.286652,
       "funding": 1.25e-05,
-      "open_interest": 26143028.0,
-      "volume_24h": 691452.5509899996
+      "open_interest": 26100454.0,
+      "volume_24h": 633234.2967999999
     },
     "kSHIB": {
-      "mark_price": 0.003177,
-      "oracle_price": 0.003178,
+      "mark_price": 0.003157,
+      "oracle_price": 0.003159,
       "funding": 1.25e-05,
-      "open_interest": 778283548.0,
-      "volume_24h": 957709.0363879999
+      "open_interest": 765328660.0,
+      "volume_24h": 913184.507496
     },
     "UNI": {
-      "mark_price": 4.5132,
-      "oracle_price": 4.5133,
+      "mark_price": 4.503,
+      "oracle_price": 4.5041,
       "funding": 1.25e-05,
-      "open_interest": 3634290.6,
-      "volume_24h": 2582574.8199699996
+      "open_interest": 3731471.399999999,
+      "volume_24h": 2885773.563290001
     },
     "SEI": {
-      "mark_price": 0.030374,
-      "oracle_price": 0.03043,
-      "funding": -5.11639e-05,
-      "open_interest": 39888502.0,
-      "volume_24h": 112915.912738
+      "mark_price": 0.0301,
+      "oracle_price": 0.03014,
+      "funding": -2.64737e-05,
+      "open_interest": 39876374.0,
+      "volume_24h": 119565.6509369999
     },
     "RUNE": {
-      "mark_price": 0.48141,
-      "oracle_price": 0.4856,
-      "funding": -0.0009809933,
-      "open_interest": 4740502.399999999,
-      "volume_24h": 481172.1702320003
+      "mark_price": 0.48187,
+      "oracle_price": 0.48584,
+      "funding": -0.0009066809,
+      "open_interest": 4814265.0,
+      "volume_24h": 457680.7946770001
     },
     "OX": {
       "mark_price": 0.007459,
@@ -333,11 +333,11 @@
       "volume_24h": 0.0
     },
     "ZRO": {
-      "mark_price": 0.6226,
-      "oracle_price": 0.62245,
+      "mark_price": 0.6171,
+      "oracle_price": 0.6168,
       "funding": 1.25e-05,
-      "open_interest": 25837836.0,
-      "volume_24h": 544478.0818670002
+      "open_interest": 25798277.8,
+      "volume_24h": 486445.012206
     },
     "BLZ": {
       "mark_price": 0.070043,
@@ -347,25 +347,25 @@
       "volume_24h": 0.0
     },
     "DOT": {
-      "mark_price": 0.53851,
-      "oracle_price": 0.53923,
-      "funding": -4.21941e-05,
-      "open_interest": 7663086.4,
-      "volume_24h": 521828.799636
+      "mark_price": 0.53665,
+      "oracle_price": 0.5372,
+      "funding": -1.71011e-05,
+      "open_interest": 7696798.2,
+      "volume_24h": 494092.388518
     },
     "BANANA": {
-      "mark_price": 2.3849,
-      "oracle_price": 2.3868,
+      "mark_price": 2.3719,
+      "oracle_price": 2.375,
       "funding": 1.25e-05,
-      "open_interest": 40641.2,
-      "volume_24h": 20760.71357
+      "open_interest": 40889.0,
+      "volume_24h": 9639.88735
     },
     "TRB": {
-      "mark_price": 12.165,
-      "oracle_price": 12.1757,
+      "mark_price": 12.1565,
+      "oracle_price": 12.17,
       "funding": 1.25e-05,
-      "open_interest": 29075.8,
-      "volume_24h": 13645.19496
+      "open_interest": 29040.84,
+      "volume_24h": 14368.78226
     },
     "FTT": {
       "mark_price": 0.32243,
@@ -424,18 +424,18 @@
       "volume_24h": 0.0
     },
     "BIGTIME": {
-      "mark_price": 0.004035,
-      "oracle_price": 0.004044,
-      "funding": -8.55785e-05,
-      "open_interest": 93557086.0,
-      "volume_24h": 105974.1555790001
+      "mark_price": 0.004752,
+      "oracle_price": 0.004975,
+      "funding": -0.005,
+      "open_interest": 115103778.0,
+      "volume_24h": 357898.9357700002
     },
     "KAS": {
-      "mark_price": 0.024405,
-      "oracle_price": 0.024373,
+      "mark_price": 0.024335,
+      "oracle_price": 0.024306,
       "funding": 1.25e-05,
-      "open_interest": 110518436.0,
-      "volume_24h": 589149.6772420001
+      "open_interest": 110346532.0,
+      "volume_24h": 551894.1964480001
     },
     "ORBS": {
       "mark_price": 0.01939,
@@ -445,32 +445,32 @@
       "volume_24h": 0.0
     },
     "BLUR": {
-      "mark_price": 0.002812,
-      "oracle_price": 0.002815,
+      "mark_price": 0.002793,
+      "oracle_price": 0.002795,
       "funding": 1.25e-05,
-      "open_interest": 240527796.0,
-      "volume_24h": 137045.863988
+      "open_interest": 239654688.0,
+      "volume_24h": 104649.004653
     },
     "TIA": {
-      "mark_price": 0.24166,
-      "oracle_price": 0.2419,
+      "mark_price": 0.24003,
+      "oracle_price": 0.24025,
       "funding": 1.25e-05,
-      "open_interest": 11797047.2,
-      "volume_24h": 261772.885833
+      "open_interest": 11835506.2,
+      "volume_24h": 174661.1459919999
     },
     "BSV": {
-      "mark_price": 14.048,
-      "oracle_price": 14.045,
+      "mark_price": 14.037,
+      "oracle_price": 14.035,
       "funding": 1.25e-05,
-      "open_interest": 49782.54,
-      "volume_24h": 65713.90623
+      "open_interest": 49749.34,
+      "volume_24h": 61195.19807
     },
     "ADA": {
-      "mark_price": 0.12704,
-      "oracle_price": 0.12715,
-      "funding": -3.56398e-05,
-      "open_interest": 138240002.0,
-      "volume_24h": 3593830.0032000006
+      "mark_price": 0.126397,
+      "oracle_price": 0.12655,
+      "funding": -6.90753e-05,
+      "open_interest": 138515912.0,
+      "volume_24h": 3599103.265990001
     },
     "TON": {
       "mark_price": 1.8014,
@@ -480,32 +480,32 @@
       "volume_24h": 0.0
     },
     "MINA": {
-      "mark_price": 0.036039,
-      "oracle_price": 0.036135,
+      "mark_price": 0.035769,
+      "oracle_price": 0.035855,
       "funding": 1.25e-05,
-      "open_interest": 20306916.0,
-      "volume_24h": 36223.544341
+      "open_interest": 20166734.0,
+      "volume_24h": 36093.847779
     },
     "POLYX": {
-      "mark_price": 0.022985,
-      "oracle_price": 0.023003,
+      "mark_price": 0.022852,
+      "oracle_price": 0.022875,
       "funding": 1.25e-05,
-      "open_interest": 2903850.0,
-      "volume_24h": 99579.0114130001
+      "open_interest": 2925958.0,
+      "volume_24h": 87485.919711
     },
     "GAS": {
-      "mark_price": 0.89145,
-      "oracle_price": 0.893,
+      "mark_price": 0.88429,
+      "oracle_price": 0.885,
       "funding": 1.25e-05,
-      "open_interest": 194139.6,
-      "volume_24h": 3876.239452
+      "open_interest": 193983.8,
+      "volume_24h": 4259.108798
     },
     "PENDLE": {
-      "mark_price": 0.95425,
-      "oracle_price": 0.955,
+      "mark_price": 0.95327,
+      "oracle_price": 0.954,
       "funding": 1.25e-05,
-      "open_interest": 3707616.0,
-      "volume_24h": 285301.4320199999
+      "open_interest": 3720850.0,
+      "volume_24h": 243226.48722
     },
     "STG": {
       "mark_price": 0.15387,
@@ -515,11 +515,11 @@
       "volume_24h": 0.0
     },
     "FET": {
-      "mark_price": 0.079103,
-      "oracle_price": 0.079135,
+      "mark_price": 0.07843,
+      "oracle_price": 0.07845,
       "funding": 1.25e-05,
-      "open_interest": 31774244.0,
-      "volume_24h": 1133879.9122269996
+      "open_interest": 32115806.0,
+      "volume_24h": 1111674.8943379994
     },
     "STRAX": {
       "mark_price": 1.5829,
@@ -529,25 +529,25 @@
       "volume_24h": 0.0
     },
     "NEAR": {
-      "mark_price": 2.2471,
-      "oracle_price": 2.24714,
+      "mark_price": 2.23371,
+      "oracle_price": 2.2335,
       "funding": 1.25e-05,
-      "open_interest": 29395205.8,
-      "volume_24h": 10733902.61276
+      "open_interest": 29450807.200000003,
+      "volume_24h": 10896851.399339998
     },
     "MEME": {
-      "mark_price": 0.000366,
-      "oracle_price": 0.000367,
-      "funding": -2.6274e-05,
-      "open_interest": 2578283806.0,
-      "volume_24h": 120699.8670689999
+      "mark_price": 0.000364,
+      "oracle_price": 0.000364,
+      "funding": 1.25e-05,
+      "open_interest": 2566998944.0,
+      "volume_24h": 103523.0554829999
     },
     "ORDI": {
-      "mark_price": 2.2075,
-      "oracle_price": 2.2098,
+      "mark_price": 2.2021,
+      "oracle_price": 2.2045,
       "funding": 1.25e-05,
-      "open_interest": 86837.12,
-      "volume_24h": 16745.790734
+      "open_interest": 86893.98,
+      "volume_24h": 9649.858218
     },
     "BADGER": {
       "mark_price": 0.88823,
@@ -557,39 +557,39 @@
       "volume_24h": 0.0
     },
     "NEO": {
-      "mark_price": 1.388,
-      "oracle_price": 1.39,
-      "funding": 1.25e-05,
-      "open_interest": 207310.56,
-      "volume_24h": 15875.476043
+      "mark_price": 1.3841,
+      "oracle_price": 1.3863,
+      "funding": 2.11e-06,
+      "open_interest": 210098.28,
+      "volume_24h": 16049.248434
     },
     "ZEN": {
-      "mark_price": 3.2863,
-      "oracle_price": 3.286,
+      "mark_price": 3.2803,
+      "oracle_price": 3.2825,
       "funding": 1.25e-05,
-      "open_interest": 116971.14,
-      "volume_24h": 41249.691133
+      "open_interest": 117748.02,
+      "volume_24h": 35908.533184
     },
     "FIL": {
-      "mark_price": 0.43819,
-      "oracle_price": 0.43865,
-      "funding": -2.87233e-05,
-      "open_interest": 6889068.2,
-      "volume_24h": 413303.4802929998
+      "mark_price": 0.43594,
+      "oracle_price": 0.43633,
+      "funding": 1.25e-05,
+      "open_interest": 6875210.0,
+      "volume_24h": 311445.2940890001
     },
     "PYTH": {
-      "mark_price": 0.040358,
-      "oracle_price": 0.04034,
+      "mark_price": 0.040069,
+      "oracle_price": 0.040075,
       "funding": 1.25e-05,
-      "open_interest": 49052442.0,
-      "volume_24h": 152298.572649
+      "open_interest": 48940768.0,
+      "volume_24h": 153226.768993
     },
     "SUSHI": {
-      "mark_price": 0.13332,
-      "oracle_price": 0.13352,
+      "mark_price": 0.13366,
+      "oracle_price": 0.1339,
       "funding": 1.25e-05,
-      "open_interest": 1484313.0,
-      "volume_24h": 97036.916912
+      "open_interest": 1476925.6,
+      "volume_24h": 84713.70305
     },
     "ILV": {
       "mark_price": 12.118,
@@ -599,32 +599,32 @@
       "volume_24h": 0.0
     },
     "IMX": {
-      "mark_price": 0.07055,
-      "oracle_price": 0.07065,
+      "mark_price": 0.06971,
+      "oracle_price": 0.06975,
       "funding": 1.25e-05,
-      "open_interest": 6692122.4,
-      "volume_24h": 96785.438255
+      "open_interest": 6554384.2,
+      "volume_24h": 94992.236915
     },
     "kBONK": {
-      "mark_price": 0.001939,
-      "oracle_price": 0.001941,
-      "funding": -6.165e-07,
-      "open_interest": 685529992.0,
-      "volume_24h": 162906.9685680001
+      "mark_price": 0.001931,
+      "oracle_price": 0.001932,
+      "funding": 9.6857e-06,
+      "open_interest": 993813470.0,
+      "volume_24h": 520873.929013
     },
     "GMT": {
-      "mark_price": 0.004351,
-      "oracle_price": 0.004356,
+      "mark_price": 0.004345,
+      "oracle_price": 0.004352,
       "funding": 1.25e-05,
-      "open_interest": 29638034.0,
-      "volume_24h": 18660.352253
+      "open_interest": 29518140.0,
+      "volume_24h": 14253.096454
     },
     "SUPER": {
-      "mark_price": 0.101415,
-      "oracle_price": 0.1016,
-      "funding": 1.25e-05,
-      "open_interest": 4643216.0,
-      "volume_24h": 224348.761756
+      "mark_price": 0.10037,
+      "oracle_price": 0.1006,
+      "funding": -0.0001014202,
+      "open_interest": 4601098.0,
+      "volume_24h": 166089.0056489999
     },
     "USTC": {
       "mark_price": 0.007534,
@@ -641,39 +641,39 @@
       "volume_24h": 0.0
     },
     "JUP": {
-      "mark_price": 0.19717,
-      "oracle_price": 0.1973,
+      "mark_price": 0.19571,
+      "oracle_price": 0.1959,
       "funding": 1.25e-05,
-      "open_interest": 31636152.0,
-      "volume_24h": 1200741.5950999993
+      "open_interest": 31652614.0,
+      "volume_24h": 773485.5879900003
     },
     "kLUNC": {
-      "mark_price": 0.0355,
-      "oracle_price": 0.03561,
-      "funding": -9.79089e-05,
-      "open_interest": 17925758.0,
-      "volume_24h": 51401.185092
+      "mark_price": 0.035915,
+      "oracle_price": 0.036003,
+      "funding": -8.88865e-05,
+      "open_interest": 17949800.0,
+      "volume_24h": 41734.571101
     },
     "RSR": {
       "mark_price": 0.000965,
-      "oracle_price": 0.000967,
+      "oracle_price": 0.000965,
       "funding": 1.25e-05,
-      "open_interest": 142195784.0,
-      "volume_24h": 8737.968973
+      "open_interest": 143023862.0,
+      "volume_24h": 9411.254866
     },
     "GALA": {
-      "mark_price": 0.00085,
-      "oracle_price": 0.00085,
+      "mark_price": 0.000849,
+      "oracle_price": 0.000849,
       "funding": 1.25e-05,
-      "open_interest": 833379784.0,
-      "volume_24h": 382253.363017
+      "open_interest": 830329858.0,
+      "volume_24h": 333311.4682660002
     },
     "JTO": {
-      "mark_price": 0.167958,
-      "oracle_price": 0.16805,
+      "mark_price": 0.1661,
+      "oracle_price": 0.1663,
       "funding": 1.25e-05,
-      "open_interest": 5538764.0,
-      "volume_24h": 100001.73353
+      "open_interest": 5487288.0,
+      "volume_24h": 91281.72952
     },
     "NTRN": {
       "mark_price": 0.1238,
@@ -683,11 +683,11 @@
       "volume_24h": 0.0
     },
     "ACE": {
-      "mark_price": 0.061,
-      "oracle_price": 0.0611,
+      "mark_price": 0.0606,
+      "oracle_price": 0.0607,
       "funding": 1.25e-05,
-      "open_interest": 1545302.4400000002,
-      "volume_24h": 43839.603797
+      "open_interest": 1549428.98,
+      "volume_24h": 42190.291778
     },
     "MAV": {
       "mark_price": 0.015456,
@@ -697,88 +697,88 @@
       "volume_24h": 0.0
     },
     "WIF": {
-      "mark_price": 0.11215,
-      "oracle_price": 0.1123,
-      "funding": -1.48887e-05,
-      "open_interest": 10460018.0,
-      "volume_24h": 561783.2326499999
+      "mark_price": 0.11163,
+      "oracle_price": 0.11176,
+      "funding": -6.928e-06,
+      "open_interest": 10566010.0,
+      "volume_24h": 539299.4406499999
     },
     "CAKE": {
-      "mark_price": 1.51906,
-      "oracle_price": 1.51735,
+      "mark_price": 1.5185,
+      "oracle_price": 1.5175,
       "funding": 1.25e-05,
-      "open_interest": 787480.4,
-      "volume_24h": 163750.10268
+      "open_interest": 789474.7999999999,
+      "volume_24h": 165438.3876700001
     },
     "PEOPLE": {
-      "mark_price": 0.004217,
-      "oracle_price": 0.00422,
+      "mark_price": 0.004196,
+      "oracle_price": 0.004203,
       "funding": 1.25e-05,
-      "open_interest": 28430958.0,
-      "volume_24h": 16972.040128
+      "open_interest": 28436312.0,
+      "volume_24h": 11170.323261
     },
     "ENS": {
-      "mark_price": 2.9109,
-      "oracle_price": 2.913,
+      "mark_price": 2.9065,
+      "oracle_price": 2.9095,
       "funding": 1.25e-05,
-      "open_interest": 125882.6,
-      "volume_24h": 62975.938843
+      "open_interest": 124889.68,
+      "volume_24h": 56131.480243
     },
     "ETC": {
-      "mark_price": 4.9131,
-      "oracle_price": 4.918,
+      "mark_price": 4.866,
+      "oracle_price": 4.8715,
       "funding": 1.25e-05,
-      "open_interest": 226750.7,
-      "volume_24h": 142484.9353109999
+      "open_interest": 226717.14,
+      "volume_24h": 141054.1164749999
     },
     "XAI": {
-      "mark_price": 0.00449,
-      "oracle_price": 0.0045,
+      "mark_price": 0.00444,
+      "oracle_price": 0.00444,
       "funding": 1.25e-05,
-      "open_interest": 28866400.0,
-      "volume_24h": 91923.72017
+      "open_interest": 30792443.6,
+      "volume_24h": 103372.848801
     },
     "MANTA": {
-      "mark_price": 0.03067,
-      "oracle_price": 0.03066,
+      "mark_price": 0.0307,
+      "oracle_price": 0.03069,
       "funding": 1.25e-05,
-      "open_interest": 5640484.2,
-      "volume_24h": 53048.718636
+      "open_interest": 5596142.600000001,
+      "volume_24h": 51417.849365
     },
     "UMA": {
-      "mark_price": 0.21287,
-      "oracle_price": 0.21315,
+      "mark_price": 0.21366,
+      "oracle_price": 0.21405,
       "funding": 1.25e-05,
-      "open_interest": 798975.6,
-      "volume_24h": 26751.648546
+      "open_interest": 762835.2000000001,
+      "volume_24h": 35237.715562
     },
     "ONDO": {
-      "mark_price": 0.15376,
-      "oracle_price": 0.15405,
-      "funding": -9.57446e-05,
-      "open_interest": 67001150.0,
-      "volume_24h": 2434233.4741700003
+      "mark_price": 0.15285,
+      "oracle_price": 0.153085,
+      "funding": -8.68928e-05,
+      "open_interest": 67267502.0,
+      "volume_24h": 2560578.203019999
     },
     "ALT": {
-      "mark_price": 0.003877,
-      "oracle_price": 0.003884,
-      "funding": 1.25e-05,
-      "open_interest": 113928394.0,
-      "volume_24h": 23553.615538
+      "mark_price": 0.003887,
+      "oracle_price": 0.003893,
+      "funding": -1.91828e-05,
+      "open_interest": 113266364.0,
+      "volume_24h": 21316.080015
     },
     "ZETA": {
-      "mark_price": 0.0222,
-      "oracle_price": 0.0222,
+      "mark_price": 0.02227,
+      "oracle_price": 0.02226,
       "funding": 1.25e-05,
-      "open_interest": 21367027.6,
-      "volume_24h": 158432.56429
+      "open_interest": 21265654.0,
+      "volume_24h": 159882.993718
     },
     "DYM": {
-      "mark_price": 0.00884,
-      "oracle_price": 0.00889,
-      "funding": -0.0002731612,
-      "open_interest": 39270222.599999994,
-      "volume_24h": 962867.295777
+      "mark_price": 0.00871,
+      "oracle_price": 0.00876,
+      "funding": -0.0002935445,
+      "open_interest": 38370437.2,
+      "volume_24h": 1006306.5116219998
     },
     "MAVIA": {
       "mark_price": 0.03725,
@@ -788,11 +788,11 @@
       "volume_24h": 0.0
     },
     "W": {
-      "mark_price": 0.00632,
-      "oracle_price": 0.00634,
-      "funding": -5.84011e-05,
-      "open_interest": 168522988.4,
-      "volume_24h": 182310.8382929999
+      "mark_price": 0.00625,
+      "oracle_price": 0.00626,
+      "funding": 1.25e-05,
+      "open_interest": 169108495.20000002,
+      "volume_24h": 150411.146918
     },
     "PANDORA": {
       "mark_price": 3026.3,
@@ -802,11 +802,11 @@
       "volume_24h": 0.0
     },
     "STRK": {
-      "mark_price": 0.06097,
-      "oracle_price": 0.06102,
-      "funding": 1.25e-05,
-      "open_interest": 274471468.2,
-      "volume_24h": 9162506.762913998
+      "mark_price": 0.0612,
+      "oracle_price": 0.06125,
+      "funding": -9.4836e-06,
+      "open_interest": 273391057.1999999,
+      "volume_24h": 8644655.479411002
     },
     "PIXEL": {
       "mark_price": 0.024027,
@@ -823,18 +823,18 @@
       "volume_24h": 0.0
     },
     "TAO": {
-      "mark_price": 183.15,
-      "oracle_price": 183.2,
+      "mark_price": 183.63,
+      "oracle_price": 183.65,
       "funding": 1.25e-05,
-      "open_interest": 123066.08,
-      "volume_24h": 10048181.722690003
+      "open_interest": 120195.8,
+      "volume_24h": 10024952.891350005
     },
     "AR": {
-      "mark_price": 2.031,
-      "oracle_price": 2.033,
+      "mark_price": 2.0195,
+      "oracle_price": 2.0217,
       "funding": 1.25e-05,
-      "open_interest": 143103.68,
-      "volume_24h": 102966.916081
+      "open_interest": 143472.74,
+      "volume_24h": 98223.799882
     },
     "MYRO": {
       "mark_price": 0.015813,
@@ -844,74 +844,74 @@
       "volume_24h": 0.0
     },
     "kFLOKI": {
-      "mark_price": 0.015261,
-      "oracle_price": 0.01528,
-      "funding": -4.19e-06,
-      "open_interest": 23248094.0,
-      "volume_24h": 23258.383075
+      "mark_price": 0.01516,
+      "oracle_price": 0.01518,
+      "funding": -2.13424e-05,
+      "open_interest": 23411682.0,
+      "volume_24h": 26143.27374
     },
     "BOME": {
-      "mark_price": 0.000423,
-      "oracle_price": 0.000424,
-      "funding": -3.7898e-06,
-      "open_interest": 444096474.0,
-      "volume_24h": 28336.266492
+      "mark_price": 0.000421,
+      "oracle_price": 0.000421,
+      "funding": 1.25e-05,
+      "open_interest": 451392734.0,
+      "volume_24h": 23919.544548
     },
     "ETHFI": {
-      "mark_price": 0.3469,
-      "oracle_price": 0.34685,
+      "mark_price": 0.34298,
+      "oracle_price": 0.34294,
       "funding": 1.25e-05,
-      "open_interest": 22281850.6,
-      "volume_24h": 599155.554423
+      "open_interest": 22256279.4,
+      "volume_24h": 609561.5031000003
     },
     "ENA": {
-      "mark_price": 0.129527,
-      "oracle_price": 0.12957,
+      "mark_price": 0.12823,
+      "oracle_price": 0.12829,
       "funding": 1.25e-05,
-      "open_interest": 326649222.0,
-      "volume_24h": 6809429.517809998
+      "open_interest": 325866460.0,
+      "volume_24h": 6580653.926839996
     },
     "MNT": {
-      "mark_price": 0.19412,
-      "oracle_price": 0.19445,
-      "funding": -1.23739e-05,
-      "open_interest": 4887997.6,
-      "volume_24h": 287139.287186
+      "mark_price": 0.19404,
+      "oracle_price": 0.19455,
+      "funding": -0.0001247436,
+      "open_interest": 4912838.0,
+      "volume_24h": 291346.3775140001
     },
     "TNSR": {
-      "mark_price": 0.01283,
-      "oracle_price": 0.01285,
+      "mark_price": 0.01264,
+      "oracle_price": 0.01265,
       "funding": 1.25e-05,
-      "open_interest": 2411733.8,
-      "volume_24h": 40463.734906
+      "open_interest": 2343225.9999999995,
+      "volume_24h": 26416.949781
     },
     "SAGA": {
-      "mark_price": 0.01039,
-      "oracle_price": 0.01035,
+      "mark_price": 0.01036,
+      "oracle_price": 0.01033,
       "funding": 1.25e-05,
-      "open_interest": 127923877.2,
-      "volume_24h": 24942.179822
+      "open_interest": 127873109.4,
+      "volume_24h": 24888.23896
     },
     "MERL": {
-      "mark_price": 0.025947,
-      "oracle_price": 0.026,
+      "mark_price": 0.025967,
+      "oracle_price": 0.026025,
       "funding": 1.25e-05,
-      "open_interest": 19499100.0,
-      "volume_24h": 20508.499459
+      "open_interest": 19517456.0,
+      "volume_24h": 20907.701339
     },
     "HBAR": {
-      "mark_price": 0.046708,
-      "oracle_price": 0.046735,
+      "mark_price": 0.046269,
+      "oracle_price": 0.046285,
       "funding": 1.25e-05,
-      "open_interest": 83163638.0,
-      "volume_24h": 402946.6630370001
+      "open_interest": 83192110.0,
+      "volume_24h": 374163.8706170001
     },
     "POPCAT": {
-      "mark_price": 0.022805,
-      "oracle_price": 0.02283,
+      "mark_price": 0.02285,
+      "oracle_price": 0.022898,
       "funding": 1.25e-05,
-      "open_interest": 16083346.0,
-      "volume_24h": 74128.301985
+      "open_interest": 16183824.0,
+      "volume_24h": 87815.768802
     },
     "OMNI": {
       "mark_price": 4.1915,
@@ -921,53 +921,53 @@
       "volume_24h": 0.0
     },
     "EIGEN": {
-      "mark_price": 0.0695,
-      "oracle_price": 0.0696,
-      "funding": -1.73885e-05,
-      "open_interest": 28677917.26,
-      "volume_24h": 291442.5151630001
+      "mark_price": 0.0692,
+      "oracle_price": 0.0693,
+      "funding": 1.25e-05,
+      "open_interest": 28571394.24,
+      "volume_24h": 271238.848783
     },
     "REZ": {
-      "mark_price": 0.002338,
-      "oracle_price": 0.00234,
+      "mark_price": 0.002322,
+      "oracle_price": 0.002326,
       "funding": 1.25e-05,
-      "open_interest": 128953124.0,
-      "volume_24h": 14388.999813
+      "open_interest": 129168432.0,
+      "volume_24h": 10933.898545
     },
     "NOT": {
-      "mark_price": 0.000292,
-      "oracle_price": 0.000293,
-      "funding": -0.0001478062,
-      "open_interest": 1601342508.0,
-      "volume_24h": 73906.667141
+      "mark_price": 0.000293,
+      "oracle_price": 0.000294,
+      "funding": -0.0001556678,
+      "open_interest": 1590239000.0,
+      "volume_24h": 76472.703136
     },
     "TURBO": {
-      "mark_price": 0.000457,
-      "oracle_price": 0.000458,
+      "mark_price": 0.000455,
+      "oracle_price": 0.000457,
       "funding": 1.25e-05,
-      "open_interest": 204304474.0,
-      "volume_24h": 16586.334819
+      "open_interest": 202925502.0,
+      "volume_24h": 16066.096334
     },
     "BRETT": {
-      "mark_price": 0.002609,
-      "oracle_price": 0.002607,
+      "mark_price": 0.002607,
+      "oracle_price": 0.002606,
       "funding": 1.25e-05,
-      "open_interest": 57096938.0,
-      "volume_24h": 48987.135494
+      "open_interest": 60764884.0,
+      "volume_24h": 47069.033754
     },
     "IO": {
-      "mark_price": 0.07068,
-      "oracle_price": 0.07077,
+      "mark_price": 0.06953,
+      "oracle_price": 0.0696,
       "funding": 1.25e-05,
-      "open_interest": 4145764.0,
-      "volume_24h": 44419.109316
+      "open_interest": 4161961.0,
+      "volume_24h": 49168.885502
     },
     "ZK": {
-      "mark_price": 0.006051,
-      "oracle_price": 0.006054,
+      "mark_price": 0.005986,
+      "oracle_price": 0.005992,
       "funding": 1.25e-05,
-      "open_interest": 79777760.0,
-      "volume_24h": 222341.872741
+      "open_interest": 79720644.0,
+      "volume_24h": 199931.5117209999
     },
     "BLAST": {
       "mark_price": 0.000456,
@@ -991,11 +991,11 @@
       "volume_24h": 0.0
     },
     "RENDER": {
-      "mark_price": 1.02017,
-      "oracle_price": 1.0205,
+      "mark_price": 1.0093,
+      "oracle_price": 1.0105,
       "funding": 1.25e-05,
-      "open_interest": 1059141.0,
-      "volume_24h": 261056.1445
+      "open_interest": 1063005.2,
+      "volume_24h": 261662.39162
     },
     "kDOGS": {
       "mark_price": 0.13659,
@@ -1005,11 +1005,11 @@
       "volume_24h": 0.0
     },
     "POL": {
-      "mark_price": 0.056118,
-      "oracle_price": 0.056185,
-      "funding": 1.1107e-06,
-      "open_interest": 42098646.0,
-      "volume_24h": 144183.1247659999
+      "mark_price": 0.055985,
+      "oracle_price": 0.056045,
+      "funding": 1.00506e-05,
+      "open_interest": 42197838.0,
+      "volume_24h": 137394.834016
     },
     "CATI": {
       "mark_price": 0.082821,
@@ -1019,18 +1019,18 @@
       "volume_24h": 0.0
     },
     "CELO": {
-      "mark_price": 0.051317,
-      "oracle_price": 0.051464,
-      "funding": -0.0001062566,
-      "open_interest": 7113234.0,
-      "volume_24h": 43308.750839
+      "mark_price": 0.051677,
+      "oracle_price": 0.05182,
+      "funding": -4.78938e-05,
+      "open_interest": 7038232.0,
+      "volume_24h": 36760.801213
     },
     "HMSTR": {
       "mark_price": 0.0001,
       "oracle_price": 0.0001,
       "funding": 1.25e-05,
-      "open_interest": 19091943484.0,
-      "volume_24h": 245.565592
+      "open_interest": 19091552966.0,
+      "volume_24h": 252.397045
     },
     "SCR": {
       "mark_price": 0.04737,
@@ -1047,39 +1047,39 @@
       "volume_24h": 0.0
     },
     "kNEIRO": {
-      "mark_price": 0.03937,
-      "oracle_price": 0.03942,
+      "mark_price": 0.03924,
+      "oracle_price": 0.03928,
       "funding": 1.25e-05,
-      "open_interest": 1228740.0,
-      "volume_24h": 1048.901745
+      "open_interest": 1243506.7999999998,
+      "volume_24h": 1202.724528
     },
     "GOAT": {
-      "mark_price": 0.009821,
-      "oracle_price": 0.0098,
-      "funding": 1.25e-05,
-      "open_interest": 93363268.0,
-      "volume_24h": 34377.887441
+      "mark_price": 0.009849,
+      "oracle_price": 0.009825,
+      "funding": 2.05598e-05,
+      "open_interest": 93320404.0,
+      "volume_24h": 25795.905903
     },
     "MOODENG": {
-      "mark_price": 0.02411,
-      "oracle_price": 0.024135,
+      "mark_price": 0.023955,
+      "oracle_price": 0.02397,
       "funding": 1.25e-05,
-      "open_interest": 8574664.0,
-      "volume_24h": 18084.420376
+      "open_interest": 8551502.0,
+      "volume_24h": 13972.19249
     },
     "GRASS": {
-      "mark_price": 0.30584,
-      "oracle_price": 0.3059,
+      "mark_price": 0.30477,
+      "oracle_price": 0.30496,
       "funding": 1.25e-05,
-      "open_interest": 18394959.6,
-      "volume_24h": 333326.521864
+      "open_interest": 18419211.4,
+      "volume_24h": 338352.274735
     },
     "PURR": {
-      "mark_price": 0.076147,
-      "oracle_price": 0.075646,
+      "mark_price": 0.075476,
+      "oracle_price": 0.074972,
       "funding": 1.25e-05,
-      "open_interest": 131435244.0,
-      "volume_24h": 389330.7169940001
+      "open_interest": 131477080.0,
+      "volume_24h": 331757.089696
     },
     "PNUT": {
       "mark_price": 0.01114,
@@ -1089,11 +1089,11 @@
       "volume_24h": 0.0
     },
     "XLM": {
-      "mark_price": 0.115535,
-      "oracle_price": 0.115625,
-      "funding": 1.25e-05,
-      "open_interest": 26421382.0,
-      "volume_24h": 668987.4389300005
+      "mark_price": 0.11509,
+      "oracle_price": 0.115202,
+      "funding": -1.8144e-05,
+      "open_interest": 26576488.0,
+      "volume_24h": 685019.1343400005
     },
     "CHILLGUY": {
       "mark_price": 0.012699,
@@ -1103,74 +1103,74 @@
       "volume_24h": 0.0
     },
     "SAND": {
-      "mark_price": 0.028514,
-      "oracle_price": 0.02855,
+      "mark_price": 0.028325,
+      "oracle_price": 0.02837,
       "funding": 1.25e-05,
-      "open_interest": 8671462.0,
-      "volume_24h": 23738.895589
+      "open_interest": 8656560.0,
+      "volume_24h": 24651.95266
     },
     "IOTA": {
-      "mark_price": 0.024373,
-      "oracle_price": 0.0244,
-      "funding": 1.25e-05,
-      "open_interest": 14424366.0,
-      "volume_24h": 66640.302391
+      "mark_price": 0.024244,
+      "oracle_price": 0.0243,
+      "funding": 1.12701e-05,
+      "open_interest": 14236482.0,
+      "volume_24h": 68016.263713
     },
     "ALGO": {
-      "mark_price": 0.10719,
-      "oracle_price": 0.10725,
-      "funding": 1.25e-05,
-      "open_interest": 39900444.0,
-      "volume_24h": 916302.4059099999
+      "mark_price": 0.105845,
+      "oracle_price": 0.10595,
+      "funding": 1.03831e-05,
+      "open_interest": 39630774.0,
+      "volume_24h": 825930.9170500002
     },
     "HYPE": {
-      "mark_price": 69.433,
-      "oracle_price": 69.4295,
+      "mark_price": 69.192,
+      "oracle_price": 69.207,
       "funding": 1.25e-05,
-      "open_interest": 18961512.340000004,
-      "volume_24h": 92837414.37472984
+      "open_interest": 18964493.959999993,
+      "volume_24h": 87096896.44001998
     },
     "ME": {
-      "mark_price": 0.03158,
-      "oracle_price": 0.03223,
-      "funding": -0.0022032995,
-      "open_interest": 9395766.8,
-      "volume_24h": 1206551.9945490002
+      "mark_price": 0.03058,
+      "oracle_price": 0.03085,
+      "funding": -0.0006737791,
+      "open_interest": 10136378.999999998,
+      "volume_24h": 1303544.2666779999
     },
     "MOVE": {
-      "mark_price": 0.004656,
-      "oracle_price": 0.004772,
-      "funding": -0.0026525946,
-      "open_interest": 241590158.0,
-      "volume_24h": 3602353.264645001
+      "mark_price": 0.004283,
+      "oracle_price": 0.004341,
+      "funding": -0.0014140382,
+      "open_interest": 214154248.0,
+      "volume_24h": 3650937.245759
     },
     "VIRTUAL": {
-      "mark_price": 0.32186,
-      "oracle_price": 0.32235,
-      "funding": -9.0804e-06,
-      "open_interest": 5623534.6,
-      "volume_24h": 298627.853865
+      "mark_price": 0.32162,
+      "oracle_price": 0.322,
+      "funding": 1.4973e-06,
+      "open_interest": 5620728.6,
+      "volume_24h": 275425.4869150001
     },
     "PENGU": {
-      "mark_price": 0.003276,
-      "oracle_price": 0.003279,
-      "funding": 1.25e-05,
-      "open_interest": 641255330.0,
-      "volume_24h": 529009.5008499998
+      "mark_price": 0.003266,
+      "oracle_price": 0.003269,
+      "funding": 9.9804e-06,
+      "open_interest": 651321262.0,
+      "volume_24h": 523823.3278339998
     },
     "USUAL": {
-      "mark_price": 0.0102,
-      "oracle_price": 0.01018,
+      "mark_price": 0.01016,
+      "oracle_price": 0.01014,
       "funding": 1.25e-05,
-      "open_interest": 119669184.6,
-      "volume_24h": 48277.429784
+      "open_interest": 119710489.6,
+      "volume_24h": 46924.24166
     },
     "FARTCOIN": {
-      "mark_price": 0.06592,
-      "oracle_price": 0.06595,
+      "mark_price": 0.06554,
+      "oracle_price": 0.06559,
       "funding": 1.25e-05,
-      "open_interest": 94295688.8,
-      "volume_24h": 1082635.5767680001
+      "open_interest": 94247798.80000001,
+      "volume_24h": 875536.4026590002
     },
     "AI16Z": {
       "mark_price": 0.06157,
@@ -1180,11 +1180,11 @@
       "volume_24h": 0.0
     },
     "AIXBT": {
-      "mark_price": 0.010742,
-      "oracle_price": 0.01076,
+      "mark_price": 0.010748,
+      "oracle_price": 0.010762,
       "funding": 1.25e-05,
-      "open_interest": 11267024.0,
-      "volume_24h": 51882.687985
+      "open_interest": 12211684.0,
+      "volume_24h": 78570.517277
     },
     "ZEREBRO": {
       "mark_price": 0.032083,
@@ -1194,60 +1194,60 @@
       "volume_24h": 0.0
     },
     "BIO": {
-      "mark_price": 0.012588,
-      "oracle_price": 0.01257,
+      "mark_price": 0.012551,
+      "oracle_price": 0.01255,
       "funding": 1.25e-05,
-      "open_interest": 42581232.0,
-      "volume_24h": 45197.704348
+      "open_interest": 42546392.0,
+      "volume_24h": 34898.094495
     },
     "GRIFFAIN": {
-      "mark_price": 0.008793,
-      "oracle_price": 0.008771,
-      "funding": 0.0001606859,
-      "open_interest": 86154304.0,
-      "volume_24h": 59995.65395
+      "mark_price": 0.008783,
+      "oracle_price": 0.00876,
+      "funding": 1.25e-05,
+      "open_interest": 85011764.0,
+      "volume_24h": 63122.144181
     },
     "SPX": {
-      "mark_price": 0.26115,
-      "oracle_price": 0.26122,
+      "mark_price": 0.26276,
+      "oracle_price": 0.2628,
       "funding": 1.25e-05,
-      "open_interest": 7130007.600000001,
-      "volume_24h": 217823.4936219999
+      "open_interest": 7296020.6,
+      "volume_24h": 225308.065581
     },
     "S": {
-      "mark_price": 0.026083,
-      "oracle_price": 0.026135,
-      "funding": 1.25e-05,
-      "open_interest": 15762394.0,
-      "volume_24h": 74251.345175
+      "mark_price": 0.026041,
+      "oracle_price": 0.02609,
+      "funding": -8.4212e-06,
+      "open_interest": 15866006.0,
+      "volume_24h": 54568.868528
     },
     "MORPHO": {
-      "mark_price": 1.57972,
-      "oracle_price": 1.5815,
-      "funding": 4.5448e-06,
-      "open_interest": 2285092.4,
-      "volume_24h": 378982.1353400001
+      "mark_price": 1.577,
+      "oracle_price": 1.579,
+      "funding": 1.25e-05,
+      "open_interest": 2272414.2,
+      "volume_24h": 277529.9862599999
     },
     "TRUMP": {
-      "mark_price": 0.7462,
-      "oracle_price": 0.74723,
-      "funding": -7.1342e-05,
-      "open_interest": 11584027.0,
-      "volume_24h": 756407.6474710002
+      "mark_price": 0.74631,
+      "oracle_price": 0.74728,
+      "funding": -9.42949e-05,
+      "open_interest": 11565387.2,
+      "volume_24h": 806928.3862950001
     },
     "MELANIA": {
-      "mark_price": 0.04224,
-      "oracle_price": 0.04225,
+      "mark_price": 0.04202,
+      "oracle_price": 0.04197,
       "funding": 1.25e-05,
-      "open_interest": 18673368.4,
-      "volume_24h": 131056.200023
+      "open_interest": 18982569.4,
+      "volume_24h": 145793.224301
     },
     "ANIME": {
-      "mark_price": 0.002026,
-      "oracle_price": 0.002031,
-      "funding": 5.616e-06,
-      "open_interest": 90588328.0,
-      "volume_24h": 89454.267391
+      "mark_price": 0.002027,
+      "oracle_price": 0.002032,
+      "funding": -6.3429e-05,
+      "open_interest": 90849402.0,
+      "volume_24h": 88959.219216
     },
     "VINE": {
       "mark_price": 0.007518,
@@ -1257,11 +1257,11 @@
       "volume_24h": 0.0
     },
     "VVV": {
-      "mark_price": 33.12,
-      "oracle_price": 33.139,
+      "mark_price": 33.0051,
+      "oracle_price": 33.0216,
       "funding": 1.25e-05,
-      "open_interest": 1944140.68,
-      "volume_24h": 5289990.21038
+      "open_interest": 1943327.32,
+      "volume_24h": 4590097.59049
     },
     "JELLY": {
       "mark_price": 0.037555,
@@ -1271,11 +1271,11 @@
       "volume_24h": 0.0
     },
     "BERA": {
-      "mark_price": 0.06857,
-      "oracle_price": 0.0687,
-      "funding": -3.33848e-05,
-      "open_interest": 12821749.8,
-      "volume_24h": 143502.263066
+      "mark_price": 0.06836,
+      "oracle_price": 0.0685,
+      "funding": -7.52732e-05,
+      "open_interest": 12912059.6,
+      "volume_24h": 154825.551233
     },
     "TST": {
       "mark_price": 0.017491,
@@ -1285,11 +1285,11 @@
       "volume_24h": 0.0
     },
     "LAYER": {
-      "mark_price": 0.034788,
-      "oracle_price": 0.03488,
+      "mark_price": 0.034443,
+      "oracle_price": 0.0345,
       "funding": 1.25e-05,
-      "open_interest": 4357844.0,
-      "volume_24h": 17886.250184
+      "open_interest": 4355928.0,
+      "volume_24h": 15223.330677
     },
     "IP": {
       "mark_price": 0.31703,
@@ -1306,25 +1306,25 @@
       "volume_24h": 0.0
     },
     "KAITO": {
-      "mark_price": 0.111261,
-      "oracle_price": 0.1114,
+      "mark_price": 0.11022,
+      "oracle_price": 0.110384,
       "funding": 1.25e-05,
-      "open_interest": 5073214.0,
-      "volume_24h": 258439.2495599999
+      "open_interest": 5063094.0,
+      "volume_24h": 238904.53142
     },
     "NIL": {
-      "mark_price": 0.034719,
-      "oracle_price": 0.03477,
+      "mark_price": 0.034795,
+      "oracle_price": 0.034825,
       "funding": 1.25e-05,
-      "open_interest": 15796508.0,
-      "volume_24h": 43381.486587
+      "open_interest": 15778992.0,
+      "volume_24h": 43857.751605
     },
     "PAXG": {
-      "mark_price": 3615.8,
-      "oracle_price": 3617.2,
+      "mark_price": 3615.2,
+      "oracle_price": 3616.4,
       "funding": 1.25e-05,
-      "open_interest": 4928.528,
-      "volume_24h": 331026.8272000001
+      "open_interest": 4923.274,
+      "volume_24h": 259447.5224999999
     },
     "PROMPT": {
       "mark_price": 0.03661,
@@ -1334,39 +1334,39 @@
       "volume_24h": 0.0
     },
     "BABY": {
-      "mark_price": 0.004923,
-      "oracle_price": 0.004935,
-      "funding": -5.39547e-05,
-      "open_interest": 95100892.0,
-      "volume_24h": 94776.216369
+      "mark_price": 0.004902,
+      "oracle_price": 0.004915,
+      "funding": -0.0001073198,
+      "open_interest": 94411482.0,
+      "volume_24h": 83232.533624
     },
     "WCT": {
-      "mark_price": 0.022656,
-      "oracle_price": 0.0227,
+      "mark_price": 0.022688,
+      "oracle_price": 0.022735,
       "funding": 1.25e-05,
-      "open_interest": 5297058.0,
-      "volume_24h": 23330.363596
+      "open_interest": 5341872.0,
+      "volume_24h": 20205.390619
     },
     "HYPER": {
-      "mark_price": 0.031888,
-      "oracle_price": 0.031926,
+      "mark_price": 0.03203,
+      "oracle_price": 0.0321,
       "funding": 1.25e-05,
-      "open_interest": 1729164.0,
-      "volume_24h": 56232.991805
+      "open_interest": 1707664.0,
+      "volume_24h": 52652.495123
     },
     "ZORA": {
-      "mark_price": 0.003907,
-      "oracle_price": 0.003921,
-      "funding": -0.0001549736,
-      "open_interest": 75371546.0,
-      "volume_24h": 72233.684286
+      "mark_price": 0.003862,
+      "oracle_price": 0.003877,
+      "funding": -0.0002223299,
+      "open_interest": 78265182.0,
+      "volume_24h": 88163.983502
     },
     "INIT": {
-      "mark_price": 0.22788,
-      "oracle_price": 0.25624,
+      "mark_price": 0.23489,
+      "oracle_price": 0.258173,
       "funding": -0.005,
-      "open_interest": 6645200.0,
-      "volume_24h": 7828702.228160003
+      "open_interest": 6307282.0,
+      "volume_24h": 8042782.7103200015
     },
     "DOOD": {
       "mark_price": 0.001412,
@@ -1383,46 +1383,46 @@
       "volume_24h": 0.0
     },
     "NXPC": {
-      "mark_price": 0.10311,
-      "oracle_price": 0.1032,
+      "mark_price": 0.10339,
+      "oracle_price": 0.1034,
       "funding": 1.25e-05,
-      "open_interest": 1193604.0,
-      "volume_24h": 7812.29903
+      "open_interest": 1185096.0,
+      "volume_24h": 7889.2252
     },
     "SOPH": {
-      "mark_price": 0.00056,
+      "mark_price": 0.000561,
       "oracle_price": 0.000558,
       "funding": 1.25e-05,
-      "open_interest": 586795732.0,
-      "volume_24h": 135258.433893
+      "open_interest": 587508788.0,
+      "volume_24h": 125450.026902
     },
     "RESOLV": {
-      "mark_price": 0.007709,
-      "oracle_price": 0.00771,
+      "mark_price": 0.007568,
+      "oracle_price": 0.007575,
       "funding": 1.25e-05,
-      "open_interest": 97602932.0,
-      "volume_24h": 150264.9979
+      "open_interest": 97378464.0,
+      "volume_24h": 160431.2389380001
     },
     "SYRUP": {
-      "mark_price": 0.068444,
+      "mark_price": 0.068514,
       "oracle_price": 0.06845,
       "funding": 1.25e-05,
-      "open_interest": 41194624.0,
-      "volume_24h": 68283.45125
+      "open_interest": 41160914.0,
+      "volume_24h": 60311.527802
     },
     "PUMP": {
-      "mark_price": 0.003135,
-      "oracle_price": 0.003133,
+      "mark_price": 0.003118,
+      "oracle_price": 0.003117,
       "funding": 1.25e-05,
-      "open_interest": 23024493754.0,
-      "volume_24h": 11693673.576071996
+      "open_interest": 23240150248.0,
+      "volume_24h": 11404894.619621994
     },
     "PROVE": {
-      "mark_price": 0.102,
-      "oracle_price": 0.1022,
+      "mark_price": 0.1011,
+      "oracle_price": 0.1014,
       "funding": 1.25e-05,
-      "open_interest": 999522.0,
-      "volume_24h": 44719.25523
+      "open_interest": 996844.0,
+      "volume_24h": 22515.50257
     },
     "YZY": {
       "mark_price": 0.31107,
@@ -1432,67 +1432,67 @@
       "volume_24h": 0.0
     },
     "XPL": {
-      "mark_price": 0.024033,
-      "oracle_price": 0.024045,
+      "mark_price": 0.023941,
+      "oracle_price": 0.023955,
       "funding": 1.25e-05,
-      "open_interest": 349932606.0,
-      "volume_24h": 2127807.2755839997
+      "open_interest": 348087858.0,
+      "volume_24h": 2190954.3324979995
     },
     "WLFI": {
-      "mark_price": 0.006556,
-      "oracle_price": 0.006564,
-      "funding": -3.31343e-05,
-      "open_interest": 819559822.0,
-      "volume_24h": 808542.0751120001
+      "mark_price": 0.006453,
+      "oracle_price": 0.006465,
+      "funding": -0.0001129785,
+      "open_interest": 818571610.0,
+      "volume_24h": 774478.0044979998
     },
     "LINEA": {
-      "mark_price": 0.001641,
-      "oracle_price": 0.001643,
+      "mark_price": 0.001638,
+      "oracle_price": 0.001641,
       "funding": 1.25e-05,
-      "open_interest": 402819350.0,
-      "volume_24h": 44938.286277
+      "open_interest": 403584322.0,
+      "volume_24h": 43880.772811
     },
     "SKY": {
-      "mark_price": 0.044066,
-      "oracle_price": 0.04406,
+      "mark_price": 0.043944,
+      "oracle_price": 0.043949,
       "funding": 1.25e-05,
-      "open_interest": 80391764.0,
-      "volume_24h": 312177.2673670001
+      "open_interest": 80282218.0,
+      "volume_24h": 278561.3572040001
     },
     "ASTER": {
-      "mark_price": 0.39801,
-      "oracle_price": 0.39835,
-      "funding": 7.1877e-06,
-      "open_interest": 20805132.0,
-      "volume_24h": 375952.4960499999
+      "mark_price": 0.39541,
+      "oracle_price": 0.39565,
+      "funding": -1.31191e-05,
+      "open_interest": 21567824.0,
+      "volume_24h": 587458.4265999995
     },
     "AVNT": {
-      "mark_price": 0.052576,
-      "oracle_price": 0.0527,
-      "funding": 1.25e-05,
-      "open_interest": 11539444.0,
-      "volume_24h": 23320.752778
+      "mark_price": 0.05217,
+      "oracle_price": 0.05229,
+      "funding": 1.12352e-05,
+      "open_interest": 11475768.0,
+      "volume_24h": 23291.22961
     },
     "STBL": {
-      "mark_price": 0.013733,
-      "oracle_price": 0.013707,
+      "mark_price": 0.013678,
+      "oracle_price": 0.013654,
       "funding": 1.25e-05,
-      "open_interest": 65405040.0,
-      "volume_24h": 20175.476055
+      "open_interest": 65376050.0,
+      "volume_24h": 14358.97841
     },
     "0G": {
-      "mark_price": 0.070082,
-      "oracle_price": 0.0702,
+      "mark_price": 0.069609,
+      "oracle_price": 0.069641,
       "funding": 1.25e-05,
-      "open_interest": 3992404.0,
-      "volume_24h": 153917.5566089999
+      "open_interest": 4005016.0,
+      "volume_24h": 147381.320309
     },
     "HEMI": {
-      "mark_price": 0.002096,
-      "oracle_price": 0.00209,
+      "mark_price": 0.002087,
+      "oracle_price": 0.002087,
       "funding": 1.25e-05,
-      "open_interest": 154850388.0,
-      "volume_24h": 14320.546476
+      "open_interest": 155644632.0,
+      "volume_24h": 15385.982338
     },
     "APEX": {
       "mark_price": 0.12457,
@@ -1502,158 +1502,158 @@
       "volume_24h": 0.0
     },
     "2Z": {
-      "mark_price": 0.013344,
-      "oracle_price": 0.01338,
+      "mark_price": 0.012823,
+      "oracle_price": 0.01285,
       "funding": 1.25e-05,
-      "open_interest": 15925688.0,
-      "volume_24h": 436109.2171759999
+      "open_interest": 15624596.0,
+      "volume_24h": 433465.6377429999
     },
     "ZEC": {
-      "mark_price": 802.02,
-      "oracle_price": 802.4,
+      "mark_price": 801.28,
+      "oracle_price": 801.575,
       "funding": 1.25e-05,
-      "open_interest": 371386.68,
-      "volume_24h": 142665577.7302
+      "open_interest": 368664.6199999999,
+      "volume_24h": 125298564.62860012
     },
     "MON": {
-      "mark_price": 0.008961,
-      "oracle_price": 0.008972,
-      "funding": -2.68456e-05,
-      "open_interest": 2450481854.0,
-      "volume_24h": 1822215.9604509994
+      "mark_price": 0.008981,
+      "oracle_price": 0.008985,
+      "funding": 1.25e-05,
+      "open_interest": 2457236438.0,
+      "volume_24h": 1691064.4136039994
     },
     "MET": {
-      "mark_price": 0.15978,
-      "oracle_price": 0.159962,
+      "mark_price": 0.15981,
+      "oracle_price": 0.160038,
       "funding": 1.25e-05,
-      "open_interest": 8549548.0,
-      "volume_24h": 191612.6672400001
+      "open_interest": 8524996.0,
+      "volume_24h": 179259.44101
     },
     "MEGA": {
-      "mark_price": 0.036722,
-      "oracle_price": 0.03664,
-      "funding": 1.32874e-05,
-      "open_interest": 198298082.0,
-      "volume_24h": 99896.617351
+      "mark_price": 0.036432,
+      "oracle_price": 0.036357,
+      "funding": 1.25e-05,
+      "open_interest": 198265906.0,
+      "volume_24h": 99987.3293900001
     },
     "CC": {
-      "mark_price": 0.090988,
-      "oracle_price": 0.091054,
+      "mark_price": 0.090159,
+      "oracle_price": 0.090185,
       "funding": 1.25e-05,
-      "open_interest": 67681870.0,
-      "volume_24h": 1507786.1118659996
+      "open_interest": 67624672.0,
+      "volume_24h": 1399924.527937
     },
     "ICP": {
-      "mark_price": 1.4301,
-      "oracle_price": 1.43134,
-      "funding": 4.4789e-06,
-      "open_interest": 1061093.4,
-      "volume_24h": 1196856.7391400002
+      "mark_price": 1.4098,
+      "oracle_price": 1.41106,
+      "funding": 1.5022e-06,
+      "open_interest": 1091550.7999999998,
+      "volume_24h": 1201092.9891800003
     },
     "AERO": {
-      "mark_price": 0.41005,
-      "oracle_price": 0.4104,
-      "funding": 1.25e-05,
-      "open_interest": 16215256.0,
-      "volume_24h": 686986.1362300002
+      "mark_price": 0.40729,
+      "oracle_price": 0.40785,
+      "funding": -7.7825e-06,
+      "open_interest": 16166244.0,
+      "volume_24h": 524342.1110500001
     },
     "STABLE": {
-      "mark_price": 0.01247,
-      "oracle_price": 0.012476,
+      "mark_price": 0.01238,
+      "oracle_price": 0.012393,
       "funding": 1.25e-05,
-      "open_interest": 35434540.0,
-      "volume_24h": 19824.58383
+      "open_interest": 35780896.0,
+      "volume_24h": 22474.108411
     },
     "FOGO": {
-      "mark_price": 0.001319,
-      "oracle_price": 0.001317,
-      "funding": 1.25e-05,
-      "open_interest": 119492552.0,
-      "volume_24h": 1716967.3175089997
+      "mark_price": 0.001263,
+      "oracle_price": 0.001264,
+      "funding": 7.1312e-06,
+      "open_interest": 115205646.0,
+      "volume_24h": 1719417.2566969998
     },
     "LIT": {
-      "mark_price": 2.6306,
-      "oracle_price": 2.631704,
+      "mark_price": 2.6283,
+      "oracle_price": 2.6293,
       "funding": 1.25e-05,
-      "open_interest": 27226548.0,
-      "volume_24h": 7294819.576699998
+      "open_interest": 27147046.0,
+      "volume_24h": 7212502.2941000005
     },
     "XMR": {
-      "mark_price": 393.33,
-      "oracle_price": 393.84,
-      "funding": -5.47845e-05,
-      "open_interest": 125128.276,
-      "volume_24h": 28498419.869540017
+      "mark_price": 385.88,
+      "oracle_price": 386.04,
+      "funding": 3.5568e-06,
+      "open_interest": 126096.856,
+      "volume_24h": 25239869.610220004
     },
     "AXS": {
-      "mark_price": 0.536,
-      "oracle_price": 0.53659,
+      "mark_price": 0.5335,
+      "oracle_price": 0.5341,
       "funding": 1.25e-05,
-      "open_interest": 315234.0,
-      "volume_24h": 82235.421618
+      "open_interest": 318180.4,
+      "volume_24h": 80137.394094
     },
     "DASH": {
-      "mark_price": 29.931,
-      "oracle_price": 29.9279,
+      "mark_price": 29.7431,
+      "oracle_price": 29.747,
       "funding": 1.25e-05,
-      "open_interest": 53010.94,
-      "volume_24h": 360244.44146
+      "open_interest": 53396.5,
+      "volume_24h": 357228.8266099999
     },
     "SKR": {
-      "mark_price": 0.009089,
-      "oracle_price": 0.009088,
+      "mark_price": 0.008965,
+      "oracle_price": 0.008959,
       "funding": 1.25e-05,
-      "open_interest": 13932506.0,
-      "volume_24h": 260607.6350740001
+      "open_interest": 14058608.0,
+      "volume_24h": 233737.913125
     },
     "AZTEC": {
-      "mark_price": 0.008347,
-      "oracle_price": 0.008365,
+      "mark_price": 0.00822,
+      "oracle_price": 0.008235,
       "funding": 1.25e-05,
-      "open_interest": 74929862.0,
-      "volume_24h": 38405.465616
+      "open_interest": 74431792.0,
+      "volume_24h": 41188.901967
     },
     "CHIP": {
-      "mark_price": 0.02015,
-      "oracle_price": 0.02014,
+      "mark_price": 0.019828,
+      "oracle_price": 0.019829,
       "funding": 1.25e-05,
-      "open_interest": 207120050.0,
-      "volume_24h": 2392821.0199159994
+      "open_interest": 193744354.0,
+      "volume_24h": 2730901.542666999
     },
     "GRAM": {
-      "mark_price": 0.722,
+      "mark_price": 0.72177,
       "oracle_price": 0.7225,
-      "funding": 6.6026e-06,
-      "open_interest": 8880650.0,
-      "volume_24h": 463709.9821
+      "funding": 7.0522e-06,
+      "open_interest": 8915170.0,
+      "volume_24h": 453629.43135
     },
     "CASHCAT": {
-      "mark_price": 0.04731,
-      "oracle_price": 0.047315,
+      "mark_price": 0.047056,
+      "oracle_price": 0.047005,
       "funding": 1.25e-05,
-      "open_interest": 148022834.0,
-      "volume_24h": 696322.340486
+      "open_interest": 147565080.0,
+      "volume_24h": 662621.3275360003
     },
     "PONS": {
-      "mark_price": 0.12372,
-      "oracle_price": 0.123855,
+      "mark_price": 0.12084,
+      "oracle_price": 0.12083,
       "funding": 1.25e-05,
-      "open_interest": 50137282.0,
-      "volume_24h": 1409189.2727800005
+      "open_interest": 49922070.0,
+      "volume_24h": 1613153.0869100003
     },
     "USELESS": {
-      "mark_price": 0.12562,
-      "oracle_price": 0.125356,
-      "funding": 6.86077e-05,
-      "open_interest": 53273422.0,
-      "volume_24h": 2972585.863730001
+      "mark_price": 0.1249,
+      "oracle_price": 0.124773,
+      "funding": 1.25e-05,
+      "open_interest": 53187934.0,
+      "volume_24h": 2276301.7308800006
     },
     "XTEN": {
-      "mark_price": 0.16985,
-      "oracle_price": 0.16935,
-      "funding": 1.25e-05,
-      "open_interest": 48441230.0,
-      "volume_24h": 292784.0534100001
+      "mark_price": 0.16751,
+      "oracle_price": 0.1668,
+      "funding": 0.0004350203,
+      "open_interest": 48379078.0,
+      "volume_24h": 272631.7783300002
     }
   },
   "liquidation_zones": [],
