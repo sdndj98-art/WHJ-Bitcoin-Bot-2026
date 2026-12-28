@@ -17,19 +17,17 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
-          "EURCV/USD",
+          "EURCV/USDC",
           "FET/USD",
           "FIDD/USD",
-          "FIGHT/USD",
-          "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -40,19 +38,21 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
-          "RLUSD/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
           "TEL/USD",
+          "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
@@ -83,19 +83,17 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
-          "EURCV/USD",
+          "EURCV/USDC",
           "FET/USD",
           "FIDD/USD",
-          "FIGHT/USD",
-          "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -106,19 +104,21 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
-          "RLUSD/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
           "TEL/USD",
+          "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
@@ -148,19 +148,17 @@
           "CAP/USD",
           "CC/USD",
           "CRV/USD",
-          "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
           "ENA/USD",
           "ETH/USD",
-          "EURCV/USD",
+          "EURCV/USDC",
           "FET/USD",
           "FIDD/USD",
-          "FIGHT/USD",
-          "FIL/USD",
           "GEN/USD",
           "HBAR/USD",
           "HYPE/USD",
+          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -171,19 +169,21 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "PAXG/USD",
           "PEARL/USD",
+          "PENGU/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
-          "RLUSD/USD",
+          "SKY/USD",
           "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
           "TEL/USD",
+          "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-28T02:50:31.508477+00:00",
+  "generated_at_utc": "2026-12-28T10:35:46.923070+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-28T02:50:31.082882+00:00",
+  "source_updated_at": "2026-12-28T10:35:46.454027+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -283,19 +283,17 @@
       "CAP/USD",
       "CC/USD",
       "CRV/USD",
-      "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
       "ENA/USD",
       "ETH/USD",
-      "EURCV/USD",
+      "EURCV/USDC",
       "FET/USD",
       "FIDD/USD",
-      "FIGHT/USD",
-      "FIL/USD",
       "GEN/USD",
       "HBAR/USD",
       "HYPE/USD",
+      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "KAS/USD",
@@ -306,19 +304,21 @@
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
+      "PAXG/USD",
       "PEARL/USD",
+      "PENGU/USD",
       "PEPE/USD",
-      "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
       "RIVER/USD",
-      "RLUSD/USD",
+      "SKY/USD",
       "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
       "TEL/USD",
+      "TRUST/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
@@ -489,17 +489,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "DASH/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "DGAI/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -544,7 +533,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "EURCV/USD": {
+      "EURCV/USDC": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -567,28 +556,6 @@
         "watch_only": true
       },
       "FIDD/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FIGHT/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "FIL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -622,6 +589,17 @@
         "watch_only": true
       },
       "HYPE/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -742,6 +720,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "PAXG/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "PEARL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -753,7 +742,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PEPE/USD": {
+      "PENGU/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -764,7 +753,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PIEVERSE/USD": {
+      "PEPE/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -808,7 +797,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "RLUSD/USD": {
+      "SKY/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -875,6 +864,17 @@
         "watch_only": true
       },
       "TEL/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "TRUST/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
