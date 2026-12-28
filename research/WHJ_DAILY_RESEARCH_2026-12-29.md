@@ -57,5 +57,5 @@ PR #122 description records an independent Bitstamp EMA50/EMA200 + ADX replicati
 
 - No source, test, workflow, ledger, balance, risk limit, schedule, credential, deployment or order-path changes.
 - No new research run or backtest: available GitHub connection exposes read operations and repository file/commit writes, but no workflow-dispatch action. No local repository runtime was available in this session to execute the scripts.
-- No new Commit created; this report is an evidence reconciliation only if committed separately by a later authorized action. No live orders, Telegram messages, resets, merges or promotions.
+- Created this report as a documentation-only commit; it does not trigger the path-filtered research workflows. No live orders, Telegram messages, resets, merges or promotions.
 - Next: obtain a supported manual-dispatch path or controlled pinned checkout; execute the 17-candidate offline worker with complete frozen entry/exit state machines, compare Coinbase/Bitstamp on identical UTC intervals, and reserve a truly untouched final holdout. Keep liquidity-aware claims blocked until timestamped quote/depth data exist; obtain broker-exported XAUUSD Bid/Ask plus broker metadata before spot-gold evaluation.
