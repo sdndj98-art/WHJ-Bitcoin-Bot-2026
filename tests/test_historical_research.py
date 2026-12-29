@@ -32,7 +32,11 @@ class HistoricalResearchTests(unittest.TestCase):
                 {"metrics": {"return_pct": 1.0, "closed_trades": 15}},
             ],
         }
-        stress = {"out_of_sample": {"return_pct": 0.4}}
+        stress = {"out_of_sample": {"return_pct": 0.4}, "walk_forward_windows": [
+            {"metrics": {"return_pct": 0.2}},
+            {"metrics": {"return_pct": 0.1}},
+            {"metrics": {"return_pct": 0.3}},
+        ]}
         benchmark = {"out_of_sample": {"return_pct": 1.0}}
         stress_benchmark = {"out_of_sample": {"return_pct": 0.1}}
         self.assertTrue(assess_strategy_qualification(
@@ -632,8 +636,16 @@ class HistoricalResearchTests(unittest.TestCase):
             },
         }}
         stress = {"strategies": {
-            "candidate": {"out_of_sample": {"return_pct": 1.0}},
-            "small_sample": {"out_of_sample": {"return_pct": 1.0}},
+            "candidate": {"out_of_sample": {"return_pct": 1.0}, "walk_forward_windows": [
+            {"metrics": {"return_pct": 0.2}},
+            {"metrics": {"return_pct": 0.1}},
+            {"metrics": {"return_pct": 0.3}},
+        ]},
+            "small_sample": {"out_of_sample": {"return_pct": 1.0}, "walk_forward_windows": [
+            {"metrics": {"return_pct": 0.2}},
+            {"metrics": {"return_pct": 0.1}},
+            {"metrics": {"return_pct": 0.3}},
+        ]},
             "buy_and_hold_25pct": {"out_of_sample": {"return_pct": 0.5}},
         }}
         result = assess_research_lab_qualification(research, stress)
@@ -770,7 +782,11 @@ class HistoricalResearchTests(unittest.TestCase):
                 {"metrics": {"return_pct": 1.0, "closed_trades": 15}},
             ],
         }
-        stress = {"out_of_sample": {"return_pct": 1.0}}
+        stress = {"out_of_sample": {"return_pct": 1.0}, "walk_forward_windows": [
+            {"metrics": {"return_pct": 0.2}},
+            {"metrics": {"return_pct": 0.1}},
+            {"metrics": {"return_pct": 0.3}},
+        ]}
         benchmark = {"out_of_sample": {"return_pct": 2.0}}
         stress_benchmark = {"out_of_sample": {"return_pct": 0.5}}
 
@@ -815,7 +831,11 @@ class HistoricalResearchTests(unittest.TestCase):
                 {"metrics": {"return_pct": 2.0, "closed_trades": 15}},
             ],
         }
-        stress_candidate = {"out_of_sample": {"return_pct": 3.0}}
+        stress_candidate = {"out_of_sample": {"return_pct": 3.0}, "walk_forward_windows": [
+            {"metrics": {"return_pct": 0.2}},
+            {"metrics": {"return_pct": 0.1}},
+            {"metrics": {"return_pct": 0.3}},
+        ]}
         research = {"strategies": {
             "ema50_200_4h_6h_consensus": good,
             "ema50_200_4h_6h_50_50_portfolio": good,
