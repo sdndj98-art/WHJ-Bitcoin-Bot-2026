@@ -6,7 +6,7 @@
   "compounding_enabled": true,
   "sizing_mode": "SHARED_100USD_EQUITY_FRACTION",
   "initial_capital_usd": 100.0,
-  "updated_at": "2026-12-29T03:40:50.036755+00:00",
+  "updated_at": "2026-12-29T11:39:01.521820+00:00",
   "shared_portfolio": {
     "mode": "PAPER_ONLY",
     "live_trading_enabled": false,
@@ -42,12 +42,12 @@
     "fees_usd": 2.6718369381,
     "feed_status": "COINBASE_BTC_USD_HOURLY_HEALTHY",
     "status": "PAPER_RUNNING",
-    "last_price_usd": 48828.85,
+    "last_price_usd": 48266.7,
     "open_position": false,
     "cash_usd": 92.045670403,
     "data_quality": {
       "quality": "HEALTHY",
-      "latest_closed_candle_age_minutes": 40.31,
+      "latest_closed_candle_age_minutes": 38.48,
       "total_hourly_candles": 7200,
       "observed_hourly_candles": 7198,
       "imputed_hourly_candles": 2,
@@ -85,9 +85,9 @@
     "account_scope": "SHARED_100USD_PAPER",
     "independent_ledger_enabled": false,
     "paper_execution_enabled": true,
-    "last_price_usd": 3603.199951,
-    "quote_timestamp": "2026-12-29T03:40:23Z",
-    "quote_age_seconds": -3.0,
+    "last_price_usd": 3594.790039,
+    "quote_timestamp": "2026-12-29T11:38:53Z",
+    "quote_age_seconds": -22.5,
     "history_interval": "1d",
     "source": "Gold-API spot + goldprice.dev daily bars",
     "bid_usd_oz": null,
@@ -397,10 +397,10 @@
         "paper_execution_enabled": true,
         "symbol": "XAUUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 3603.199951,
+        "last_price_usd": 3594.790039,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": -3.0,
-        "quote_timestamp": "2026-12-29T03:40:23Z",
+        "quote_age_seconds": -22.5,
+        "quote_timestamp": "2026-12-29T11:38:53Z",
         "history_interval": "1d",
         "closed_daily_bars": 22,
         "latest_closed_candle": 1798416000,
@@ -412,10 +412,10 @@
         "paper_execution_enabled": true,
         "symbol": "XAGUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 42.275002,
+        "last_price_usd": 42.502499,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": -2.0,
-        "quote_timestamp": "2026-12-29T03:40:22Z",
+        "quote_age_seconds": -21.5,
+        "quote_timestamp": "2026-12-29T11:38:52Z",
         "history_interval": "1d",
         "closed_daily_bars": 22,
         "latest_closed_candle": 1798416000,
@@ -429,8 +429,8 @@
         "provider": "Gold-API public spot (approximately 30-second refresh)",
         "last_price_usd": 5.414683,
         "price_unit": "pound",
-        "quote_age_seconds": 22.2,
-        "quote_timestamp": "2026-12-29T03:40:25Z",
+        "quote_age_seconds": 2.3,
+        "quote_timestamp": "2026-12-29T11:38:56Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -442,10 +442,10 @@
         "paper_execution_enabled": false,
         "symbol": "XPTUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 1403.969971,
+        "last_price_usd": 1428.97998,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": 21.2,
-        "quote_timestamp": "2026-12-29T03:40:26Z",
+        "quote_age_seconds": 2.3,
+        "quote_timestamp": "2026-12-29T11:38:56Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -457,10 +457,10 @@
         "paper_execution_enabled": false,
         "symbol": "XPDUSD",
         "provider": "Gold-API public spot (approximately 30-second refresh)",
-        "last_price_usd": 935.0,
+        "last_price_usd": 948.75,
         "price_unit": "troy_ounce",
-        "quote_age_seconds": 23.2,
-        "quote_timestamp": "2026-12-29T03:40:24Z",
+        "quote_age_seconds": 3.3,
+        "quote_timestamp": "2026-12-29T11:38:55Z",
         "history_interval": null,
         "closed_daily_bars": 0,
         "latest_closed_candle": null,
@@ -478,17 +478,18 @@
       "ARB/USD",
       "AVAX/USD",
       "BCH/USD",
-      "BLESS/USD",
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
       "CRV/USD",
+      "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
       "ENA/USD",
       "ETH/USD",
       "FARTCOIN/USD",
       "FET/USD",
+      "FIGHT/USD",
       "HBAR/USD",
       "HYPE/USD",
       "ICNT/USD",
@@ -509,12 +510,11 @@
       "PEPE/USD",
       "PUMP/USD",
       "QNT/USD",
-      "RENDER/USD",
       "RIVER/USD",
       "SHIB/USD",
-      "SKY/USD",
       "SOFID/USDT",
       "SOL/USD",
+      "SPX/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
@@ -527,97 +527,97 @@
       "WLD/USD",
       "XAGUSD",
       "XAUUSD",
-      "XCN/USD",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
       "XRP/USD",
       "ZEC/USD",
-      "ZRO/USD"
+      "ZRO/USD",
+      "ZRX/USD"
     ],
     "markets_with_errors": {},
     "seeded_markets": [],
-    "processed_closed_candles": 3322,
+    "processed_closed_candles": 10794,
     "events_this_run": [],
     "strategy_diagnostics": {
       "sma_trend": {
-        "candles_evaluated": 417,
-        "entry_signals": 250,
-        "exit_signals": 167,
+        "candles_evaluated": 1351,
+        "entry_signals": 798,
+        "exit_signals": 553,
         "opened": 0,
-        "blocked": 250,
+        "blocked": 798,
         "block_reasons": {
-          "RISK_PAUSED": 250
+          "RISK_PAUSED": 798
         }
       },
       "ema_trend": {
-        "candles_evaluated": 415,
-        "entry_signals": 102,
-        "exit_signals": 313,
+        "candles_evaluated": 1349,
+        "entry_signals": 600,
+        "exit_signals": 749,
         "opened": 0,
-        "blocked": 102,
+        "blocked": 600,
         "block_reasons": {
-          "RISK_PAUSED": 102
+          "RISK_PAUSED": 600
         }
       },
       "rsi_momentum": {
-        "candles_evaluated": 415,
-        "entry_signals": 158,
-        "exit_signals": 257,
+        "candles_evaluated": 1349,
+        "entry_signals": 623,
+        "exit_signals": 726,
         "opened": 0,
-        "blocked": 158,
+        "blocked": 623,
         "block_reasons": {
-          "RISK_PAUSED": 158
+          "RISK_PAUSED": 623
         }
       },
       "sma200_regime": {
-        "candles_evaluated": 415,
-        "entry_signals": 36,
-        "exit_signals": 379,
+        "candles_evaluated": 1349,
+        "entry_signals": 203,
+        "exit_signals": 1146,
         "opened": 0,
-        "blocked": 36,
+        "blocked": 203,
         "block_reasons": {
-          "RISK_PAUSED": 36
+          "RISK_PAUSED": 203
         }
       },
       "ema50_200_regime": {
-        "candles_evaluated": 415,
-        "entry_signals": 125,
-        "exit_signals": 290,
+        "candles_evaluated": 1349,
+        "entry_signals": 347,
+        "exit_signals": 1002,
         "opened": 0,
-        "blocked": 125,
+        "blocked": 347,
         "block_reasons": {
-          "RISK_PAUSED": 125
+          "RISK_PAUSED": 347
         }
       },
       "bollinger_mean_reversion": {
-        "candles_evaluated": 415,
-        "entry_signals": 8,
+        "candles_evaluated": 1349,
+        "entry_signals": 67,
         "exit_signals": 0,
         "opened": 0,
-        "blocked": 8,
+        "blocked": 67,
         "block_reasons": {
-          "RISK_PAUSED": 8
+          "RISK_PAUSED": 67
         }
       },
       "rsi14_mean_reversion": {
-        "candles_evaluated": 415,
-        "entry_signals": 41,
+        "candles_evaluated": 1349,
+        "entry_signals": 154,
         "exit_signals": 0,
         "opened": 0,
-        "blocked": 41,
+        "blocked": 154,
         "block_reasons": {
-          "RISK_PAUSED": 41
+          "RISK_PAUSED": 154
         }
       },
       "compound_momentum": {
-        "candles_evaluated": 415,
-        "entry_signals": 60,
-        "exit_signals": 330,
+        "candles_evaluated": 1349,
+        "entry_signals": 403,
+        "exit_signals": 798,
         "opened": 0,
-        "blocked": 60,
+        "blocked": 403,
         "block_reasons": {
-          "RISK_PAUSED": 60
+          "RISK_PAUSED": 403
         }
       }
     },
