@@ -92,6 +92,24 @@ class HistoricalResearchTests(unittest.TestCase):
             )["failed_checks"],
         )
 
+        # A positive aggregate stressed return must not hide a losing
+        # stressed walk-forward window.
+        fragile_stress = {
+            "out_of_sample": {"return_pct": 0.4},
+            "walk_forward_windows": [
+                {"metrics": {"return_pct": 0.3}},
+                {"metrics": {"return_pct": -0.1}},
+                {"metrics": {"return_pct": 0.2}},
+            ],
+        }
+        self.assertIn(
+            "all_stress_walk_forward_windows_nonnegative",
+            assess_strategy_qualification(
+                metrics, fragile_stress, benchmark_metrics=benchmark,
+                stress_benchmark_metrics=stress_benchmark,
+            )["failed_checks"],
+        )
+
     def test_qualification_rejects_nonfinite_and_malformed_metrics(self):
         base = {
             "out_of_sample": {
