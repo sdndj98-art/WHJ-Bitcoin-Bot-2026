@@ -8,6 +8,7 @@
           "AAVE/USD",
           "ACU/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
@@ -21,6 +22,7 @@
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
+          "FET/USD",
           "FIGHT/USD",
           "GEN/USD",
           "GRASS/USD",
@@ -44,9 +46,8 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
-          "RLUSD/USDT",
-          "SOFID/USDT",
+          "RLUSD/USD",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
@@ -54,11 +55,10 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
+          "XAUT/USDT",
           "XAUUSD",
           "XDG/USD",
           "XLM/USD",
@@ -74,6 +74,7 @@
           "AAVE/USD",
           "ACU/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
@@ -87,6 +88,7 @@
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
+          "FET/USD",
           "FIGHT/USD",
           "GEN/USD",
           "GRASS/USD",
@@ -110,9 +112,8 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
-          "RLUSD/USDT",
-          "SOFID/USDT",
+          "RLUSD/USD",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
@@ -120,11 +121,10 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
+          "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -139,6 +139,7 @@
           "AAVE/USD",
           "ACU/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
@@ -152,6 +153,7 @@
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
+          "FET/USD",
           "FIGHT/USD",
           "GEN/USD",
           "GRASS/USD",
@@ -175,9 +177,8 @@
           "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
-          "RIVER/USD",
-          "RLUSD/USDT",
-          "SOFID/USDT",
+          "RLUSD/USD",
+          "SOFID/USD",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
@@ -185,11 +186,10 @@
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
-          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USD",
+          "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-30T15:23:03.308653+00:00",
+  "generated_at_utc": "2026-12-30T21:31:14.989381+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-30T15:23:02.873314+00:00",
+  "source_updated_at": "2026-12-30T21:31:14.531150+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -274,6 +274,7 @@
       "AAVE/USD",
       "ACU/USD",
       "ADA/USD",
+      "AERO/USD",
       "ALGO/USD",
       "ARB/USD",
       "AVAX/USD",
@@ -287,6 +288,7 @@
       "ENA/USD",
       "ETH/USD",
       "FARTCOIN/USD",
+      "FET/USD",
       "FIGHT/USD",
       "GEN/USD",
       "GRASS/USD",
@@ -310,9 +312,8 @@
       "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
-      "RIVER/USD",
-      "RLUSD/USDT",
-      "SOFID/USDT",
+      "RLUSD/USD",
+      "SOFID/USD",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
@@ -320,11 +321,10 @@
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
-      "VIRTUAL/USD",
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
-      "XAUT/USD",
+      "XAUT/USDT",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
@@ -370,6 +370,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AERO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -523,6 +534,17 @@
         "watch_only": true
       },
       "FARTCOIN/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "FET/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -786,7 +808,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "RIVER/USD": {
+      "RLUSD/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -797,18 +819,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "RLUSD/USDT": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "SOFID/USDT": {
+      "SOFID/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -896,17 +907,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "VIRTUAL/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "VVV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -940,7 +940,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "XAUT/USD": {
+      "XAUT/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
