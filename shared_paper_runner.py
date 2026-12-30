@@ -206,6 +206,7 @@ def main():
         book.save_strategy_state(strategy_state)
         latest = rows[-1]
         snapshot = _make_snapshot(book, strategy_state, latest[4], quality, "WARMUP_SEEDED")
+        book.save_strategy_state(strategy_state)
         atomic_json(SNAPSHOT, snapshot)
         print(json.dumps({"status": "WARMUP_SEEDED", "initial_cash_usd": INITIAL_CASH,
                           "strategies": len(SUPPORTED_STRATEGIES), "processed_new_candles": 0}, indent=2))
@@ -284,6 +285,7 @@ def main():
     snapshot = _make_snapshot(book, strategy_state, latest_close, quality,
                               "PAPER_RUNNING" if processed else "WAITING_NEXT_CLOSED_CANDLE",
                               processed, new_trades)
+    book.save_strategy_state(strategy_state)
     atomic_json(SNAPSHOT, snapshot)
     print(json.dumps({
         "status": snapshot["status"], "initial_cash_usd": INITIAL_CASH,
@@ -340,6 +342,144 @@ def liquidation_equity(book, price):
     return float(mark["cash_usd"]) + liquidation_value
 
 
+def build_strategy_attribution(book, shared, strategy_state=None):
+    """Reconcile strategy-level net PnL to the one shared multi-asset wallet.
+
+    Each strategy receives an analytical equal share of initial capital, then
+    its own realized PnL and net liquidation value of open positions. This is
+    attribution only; it does not create separate cash accounts.
+    """
+    initial_cash = float(shared["initial_cash_usd"])
+    if not math.isfinite(initial_cash) or initial_cash <= 0:
+        raise ValueError("Shared initial cash must be finite and positive")
+    open_positions = shared.get("open_positions")
+    closed_trades = book.state.get("closed_trades")
+    ledger_positions = book.state.get("positions")
+    if not isinstance(open_positions, list) or not isinstance(closed_trades, list) or not isinstance(ledger_positions, dict):
+        raise ValueError("Shared ledger collections are invalid")
+
+    state_map = strategy_state if isinstance(strategy_state, dict) else {}
+    initial_allocation = initial_cash / len(SUPPORTED_STRATEGIES)
+    strategy_rows = []
+    by_strategy = {}
+
+    for name in SUPPORTED_STRATEGIES:
+        positions = [item for item in open_positions if item.get("strategy") == name]
+        closed = [item for item in closed_trades if item.get("strategy") == name]
+        pnls = [float(item.get("pnl_usd", 0.0)) for item in closed]
+        if any(not math.isfinite(value) for value in pnls):
+            raise ValueError("Strategy closed-trade PnL must be finite")
+        wins = [value for value in pnls if value > 0]
+        losses = [-value for value in pnls if value < 0]
+        gross_profit, gross_loss = sum(wins), sum(losses)
+        realized_pnl = sum(pnls)
+
+        market_value = 0.0
+        unrealized_pnl = 0.0
+        open_fees = 0.0
+        for item in positions:
+            position_id = item.get("position_id")
+            ledger_position = ledger_positions.get(position_id)
+            if not isinstance(ledger_position, dict):
+                raise ValueError("Open position is missing from the shared ledger")
+            net_mark_value = float(item.get("market_value_usd", 0.0))
+            entry_notional = float(ledger_position.get("entry_notional_usd", 0.0))
+            entry_fee = float(ledger_position.get("entry_fee_usd", 0.0))
+            if any(not math.isfinite(value) for value in (net_mark_value, entry_notional, entry_fee)):
+                raise ValueError("Open-position attribution values must be finite")
+            market_value += net_mark_value
+            unrealized_pnl += net_mark_value - entry_notional - entry_fee
+            open_fees += entry_fee
+
+        fees = sum(float(item.get("fees_usd", 0.0)) for item in closed) + open_fees
+        net_pnl = realized_pnl + unrealized_pnl
+        equity = initial_allocation + net_pnl
+
+        state = state_map.get(name, {})
+        if not isinstance(state, dict):
+            state = {}
+        peak = max(float(state.get("peak_strategy_equity_usd", initial_allocation)), equity)
+        current_drawdown = max(0.0, (peak - equity) / peak * 100.0) if peak > 0 else 0.0
+        max_drawdown = max(float(state.get("max_strategy_drawdown_pct", 0.0)), current_drawdown)
+        if isinstance(strategy_state, dict) and isinstance(strategy_state.get(name), dict):
+            strategy_state[name]["peak_strategy_equity_usd"] = round(peak, 8)
+            strategy_state[name]["max_strategy_drawdown_pct"] = round(max_drawdown, 4)
+
+        loss_streak = 0
+        for value in reversed(pnls):
+            if value < 0:
+                loss_streak += 1
+            else:
+                break
+        paused_for_drawdown = bool(state.get("paused_for_drawdown", False))
+        daily_loss_paused = bool(state.get("daily_loss_paused", False))
+        paused_for_loss_streak = bool(state.get("paused_for_loss_streak", False))
+        detail = {
+            "asset": "SHARED_MULTI_ASSET",
+            "asset_scope": "ALL_SHARED_MARKETS",
+            "attribution_method": "EQUAL_INITIAL_ALLOCATION_PLUS_REALIZED_AND_UNREALIZED_NET_PNL",
+            "strategy": name,
+            "initial_equity_usd": round(initial_allocation, 8),
+            "equity_usd": round(equity, 8),
+            "realized_pnl_usd": round(realized_pnl, 8),
+            "unrealized_pnl_usd": round(unrealized_pnl, 8),
+            "net_pnl_usd": round(net_pnl, 8),
+            "return_pct": round(net_pnl / initial_allocation * 100.0, 4),
+            "open_positions": len(positions),
+            "market_value_usd": round(market_value, 8),
+            "trades": len(closed),
+            "win_rate_pct": round(len(wins) / len(closed) * 100.0, 4) if closed else 0.0,
+            "profit_factor": round(gross_profit / gross_loss, 6) if gross_loss else None,
+            "fees_paid_usd": round(fees, 8),
+            "max_consecutive_losses": loss_streak,
+            "current_drawdown_pct": round(current_drawdown, 4),
+            "max_drawdown_pct": round(max_drawdown, 4),
+            "drawdown_observation": "SNAPSHOT_SAMPLED",
+            "paused_for_drawdown": paused_for_drawdown,
+            "daily_loss_paused": daily_loss_paused,
+            "paused_for_loss_streak": paused_for_loss_streak,
+            "paused": paused_for_drawdown or daily_loss_paused or paused_for_loss_streak,
+        }
+        by_strategy[name] = detail
+        strategy_rows.append({
+            "asset": detail["asset"],
+            "asset_scope": detail["asset_scope"],
+            "attribution_method": detail["attribution_method"],
+            "strategy": name,
+            "initial_equity_usd": detail["initial_equity_usd"],
+            "equity_usd": detail["equity_usd"],
+            "return_pct": detail["return_pct"],
+            "realized_pnl_usd": detail["realized_pnl_usd"],
+            "unrealized_pnl_usd": detail["unrealized_pnl_usd"],
+            "net_pnl_usd": detail["net_pnl_usd"],
+            "closed_trades": detail["trades"],
+            "win_rate_pct": detail["win_rate_pct"],
+            "profit_factor": detail["profit_factor"],
+            "fees_usd": detail["fees_paid_usd"],
+            "max_consecutive_losses": detail["max_consecutive_losses"],
+            "current_drawdown_pct": detail["current_drawdown_pct"],
+            "max_drawdown_pct": detail["max_drawdown_pct"],
+            "drawdown_observation": detail["drawdown_observation"],
+            "status": "PAPER_ONLY",
+            "open_positions": detail["open_positions"],
+            "paused": detail["paused"],
+            "paused_for_drawdown": detail["paused_for_drawdown"],
+            "daily_loss_paused": detail["daily_loss_paused"],
+            "paused_for_loss_streak": detail["paused_for_loss_streak"],
+        })
+    attributed_equity = sum(row["equity_usd"] for row in strategy_rows)
+    attributed_pnl = sum(row["net_pnl_usd"] for row in strategy_rows)
+    attributed_fees = sum(row["fees_usd"] for row in strategy_rows)
+    for label, actual, expected in (
+        ("equity", attributed_equity, float(shared["equity_usd"])),
+        ("PnL", attributed_pnl, float(shared["pnl_usd"])),
+        ("fees", attributed_fees, float(shared["fees_paid_usd"])),
+    ):
+        if not math.isfinite(expected) or not math.isclose(actual, expected, rel_tol=0.0, abs_tol=1e-6):
+            raise ValueError("Per-strategy " + label + " does not reconcile to the shared wallet")
+    return strategy_rows, by_strategy
+
+
 def _make_snapshot(book, strategy_state, price, quality, status,
                    processed=0, new_trades=None):
     prices = _shared_mark_prices(book, price)
@@ -361,43 +501,7 @@ def _make_snapshot(book, strategy_state, price, quality, status,
     shared["market_value_usd"] = net_market_value
     shared["equity_usd"] = float(shared["cash_usd"]) + net_market_value
     shared["pnl_usd"] = shared["equity_usd"] - float(shared["initial_cash_usd"])
-    by_strategy = {}
-    for name in SUPPORTED_STRATEGIES:
-        positions = [p for p in shared["open_positions"] if p["strategy"] == name]
-        market_value = sum(p["market_value_usd"] for p in positions)
-        state = strategy_state[name]
-        closed = [trade for trade in book.state["closed_trades"] if trade.get("strategy") == name]
-        pnls = [float(trade.get("pnl_usd", 0.0)) for trade in closed]
-        wins = [value for value in pnls if value > 0]
-        losses = [-value for value in pnls if value < 0]
-        gross_profit, gross_loss = sum(wins), sum(losses)
-        loss_streak = 0
-        for value in reversed(pnls):
-            if value < 0:
-                loss_streak += 1
-            else:
-                break
-        open_fees = sum(float(book.state["positions"][p["position_id"]]["entry_fee_usd"])
-                        for p in positions if p["position_id"] in book.state["positions"])
-        fees = sum(float(trade.get("fees_usd", 0.0)) for trade in closed) + open_fees
-        peak = max(float(state.get("peak_equity", INITIAL_CASH)), 1e-12)
-        drawdown = max(0.0, (peak - float(shared["equity_usd"])) / peak * 100.0)
-        by_strategy[name] = {
-            "asset": "BTC", "strategy": name,
-            "open_positions": len(positions), "market_value_usd": round(market_value, 8),
-            "trades": len(closed),
-            "win_rate_pct": round(len(wins) / len(closed) * 100.0, 4) if closed else 0.0,
-            "profit_factor": round(gross_profit / gross_loss, 6) if gross_loss else (None if not gross_profit else None),
-            "fees_paid_usd": round(fees, 8),
-            "max_consecutive_losses": loss_streak,
-            "max_drawdown_pct": round(drawdown, 4),
-            "paused_for_drawdown": bool(state.get("paused_for_drawdown")),
-            "daily_loss_paused": bool(state.get("daily_loss_paused")),
-            "paused_for_loss_streak": bool(state.get("paused_for_loss_streak")),
-            "paused": bool(state.get("paused_for_drawdown")
-                           or state.get("daily_loss_paused")
-                           or state.get("paused_for_loss_streak")),
-        }
+    strategy_rows, by_strategy = build_strategy_attribution(book, shared, strategy_state)
     btc = {
         "asset": "BTC", "symbol": "BTC/USD", "initial_equity_usd": INITIAL_CASH,
         "equity_usd": round(shared["equity_usd"], 4),
@@ -431,30 +535,13 @@ def _make_snapshot(book, strategy_state, price, quality, status,
         "sizing_mode": "SHARED_100USD_EQUITY_FRACTION",
         "initial_capital_usd": INITIAL_CASH, "updated_at": datetime.now(timezone.utc).isoformat(),
         "shared_portfolio": shared, "btc": btc, "gold": gold,
-        "strategies": [
-            {"asset": "BTC", "strategy": name, "equity_usd": round(
-                shared["cash_usd"] / len(SUPPORTED_STRATEGIES) + by_strategy[name]["market_value_usd"], 4),
-             "return_pct": round(((shared["cash_usd"] / len(SUPPORTED_STRATEGIES)
-                 + by_strategy[name]["market_value_usd"]) / (INITIAL_CASH / len(SUPPORTED_STRATEGIES)) - 1.0) * 100.0, 4),
-             "closed_trades": by_strategy[name]["trades"],
-             "win_rate_pct": by_strategy[name]["win_rate_pct"],
-             "profit_factor": by_strategy[name]["profit_factor"],
-             "fees_usd": by_strategy[name]["fees_paid_usd"],
-             "max_consecutive_losses": by_strategy[name]["max_consecutive_losses"],
-             "max_drawdown_pct": by_strategy[name]["max_drawdown_pct"],
-             "status": "PAPER_ONLY", "open_positions": by_strategy[name]["open_positions"],
-             "paused": by_strategy[name]["paused"],
-             "paused_for_drawdown": by_strategy[name]["paused_for_drawdown"],
-             "daily_loss_paused": by_strategy[name]["daily_loss_paused"],
-             "paused_for_loss_streak": by_strategy[name]["paused_for_loss_streak"]}
-            for name in SUPPORTED_STRATEGIES
-        ],
+        "strategies": strategy_rows,
         "strategy_details": by_strategy,
-        "bull_summary": "Eight strategy families share one $100 paper-only BTC portfolio.",
+        "bull_summary": "Eight strategy families share one $100 paper-only multi-asset wallet.",
         "bear_summary": "Entries require completed-candle signals, fresh feed quality, sizing and six-agent consensus.",
         "risk_decision": status,
         "notes": [
-            "One $100 simulated cash pool is shared across all eight BTC strategies; cash and net PnL compound together.",
+            "One $100 simulated cash pool is shared across all strategy families and supported markets; strategy rows are analytical PnL attributions, not separate wallets.",
             "Legacy independent BTC/Gold $10 ledgers are preserved and are not added to the new account.",
             "Gold is disabled until a fresh validated two-way XAUUSD feed is available.",
             "Historical candles warm indicators only; first run seeds the forward-only cursor without historical trades.",
