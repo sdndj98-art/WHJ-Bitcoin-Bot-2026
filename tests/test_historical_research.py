@@ -128,7 +128,14 @@ class HistoricalResearchTests(unittest.TestCase):
                 {"metrics": {"return_pct": 1.0, "closed_trades": 15}},
             ],
         }
-        stress = {"out_of_sample": {"return_pct": 0.4}}
+        stress = {
+            "out_of_sample": {"return_pct": 0.4},
+            "walk_forward_windows": [
+                {"metrics": {"return_pct": 0.3}},
+                {"metrics": {"return_pct": 0.1}},
+                {"metrics": {"return_pct": 0.2}},
+            ],
+        }
         benchmark = {"out_of_sample": {"return_pct": 1.0}}
         stress_benchmark = {"out_of_sample": {"return_pct": 0.1}}
 
