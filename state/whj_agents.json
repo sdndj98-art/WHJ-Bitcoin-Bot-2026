@@ -10,7 +10,7 @@
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BCH/USD",
+          "BCH/USDT",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -22,6 +22,7 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FIGHT/USD",
+          "GEN/USD",
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -41,7 +42,6 @@
           "PEARL/USD",
           "PENGU/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
@@ -50,11 +50,11 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
           "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -76,7 +76,7 @@
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BCH/USD",
+          "BCH/USDT",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -88,6 +88,7 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FIGHT/USD",
+          "GEN/USD",
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -107,7 +108,6 @@
           "PEARL/USD",
           "PENGU/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
@@ -116,11 +116,11 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
           "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -141,7 +141,7 @@
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BCH/USD",
+          "BCH/USDT",
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
@@ -153,6 +153,7 @@
           "ETH/USD",
           "FARTCOIN/USD",
           "FIGHT/USD",
+          "GEN/USD",
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
@@ -172,7 +173,6 @@
           "PEARL/USD",
           "PENGU/USD",
           "PEPE/USD",
-          "PIEVERSE/USD",
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
@@ -181,11 +181,11 @@
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TRUMP/USD",
           "TRUST/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
+          "VIRTUAL/USD",
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-29T19:07:55.527826+00:00",
+  "generated_at_utc": "2026-12-30T00:32:22.411836+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-29T19:07:55.148965+00:00",
+  "source_updated_at": "2026-12-30T00:32:22.017200+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -276,7 +276,7 @@
       "ALGO/USD",
       "ARB/USD",
       "AVAX/USD",
-      "BCH/USD",
+      "BCH/USDT",
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
@@ -288,6 +288,7 @@
       "ETH/USD",
       "FARTCOIN/USD",
       "FIGHT/USD",
+      "GEN/USD",
       "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
@@ -307,7 +308,6 @@
       "PEARL/USD",
       "PENGU/USD",
       "PEPE/USD",
-      "PIEVERSE/USD",
       "PUMP/USD",
       "QNT/USD",
       "RIVER/USD",
@@ -316,11 +316,11 @@
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
-      "TRUMP/USD",
       "TRUST/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
+      "VIRTUAL/USD",
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
@@ -402,7 +402,7 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "BCH/USD": {
+      "BCH/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -534,6 +534,17 @@
         "watch_only": true
       },
       "FIGHT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "GEN/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -753,17 +764,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "PIEVERSE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "PUMP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -852,17 +852,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "TRUMP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "TRUST/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -897,6 +886,17 @@
         "watch_only": true
       },
       "USELESS/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "VIRTUAL/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
