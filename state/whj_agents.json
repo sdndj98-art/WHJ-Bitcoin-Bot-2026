@@ -6,11 +6,11 @@
         "healthy_markets": [
           "BTC/USD",
           "AAVE/USD",
+          "ACU/USD",
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BASED/USD",
           "BCH/USD",
           "BNB/USD",
           "CAP/USD",
@@ -45,12 +45,12 @@
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
+          "RLUSD/USDT",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
@@ -72,11 +72,11 @@
           "BTC/USD",
           "XAUUSD",
           "AAVE/USD",
+          "ACU/USD",
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BASED/USD",
           "BCH/USD",
           "BNB/USD",
           "CAP/USD",
@@ -111,12 +111,12 @@
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
+          "RLUSD/USDT",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
@@ -137,11 +137,11 @@
           "BTC/USD",
           "XAUUSD",
           "AAVE/USD",
+          "ACU/USD",
           "ADA/USD",
           "ALGO/USD",
           "ARB/USD",
           "AVAX/USD",
-          "BASED/USD",
           "BCH/USD",
           "BNB/USD",
           "CAP/USD",
@@ -176,12 +176,12 @@
           "PUMP/USD",
           "QNT/USD",
           "RIVER/USD",
+          "RLUSD/USDT",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TON/USD",
           "TRX/USD",
           "UNI/USD",
           "USELESS/USD",
@@ -260,23 +260,23 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-30T07:16:27.958724+00:00",
+  "generated_at_utc": "2026-12-30T15:23:03.308653+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-30T07:16:27.442565+00:00",
+  "source_updated_at": "2026-12-30T15:23:02.873314+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
       "BTC/USD",
       "XAUUSD",
       "AAVE/USD",
+      "ACU/USD",
       "ADA/USD",
       "ALGO/USD",
       "ARB/USD",
       "AVAX/USD",
-      "BASED/USD",
       "BCH/USD",
       "BNB/USD",
       "CAP/USD",
@@ -311,12 +311,12 @@
       "PUMP/USD",
       "QNT/USD",
       "RIVER/USD",
+      "RLUSD/USDT",
       "SOFID/USDT",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
-      "TON/USD",
       "TRX/USD",
       "UNI/USD",
       "USELESS/USD",
@@ -348,6 +348,17 @@
     "live_trading_enabled": false,
     "market_decisions": {
       "AAVE/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "ACU/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -392,17 +403,6 @@
         "watch_only": true
       },
       "AVAX/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "BASED/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -797,6 +797,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "RLUSD/USDT": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "SOFID/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -842,17 +853,6 @@
         "watch_only": true
       },
       "TAO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TON/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
