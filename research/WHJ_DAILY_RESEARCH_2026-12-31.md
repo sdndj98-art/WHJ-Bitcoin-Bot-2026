@@ -47,7 +47,7 @@
 - Keep GC=F and XAUUSD Spot as separate instruments and cost models.
 
 ## Changes and tests this run
-- No repository files or commits changed in this run. No local checkout/runtime was available to execute a fresh backtest or edit/test research source safely.
+- This run added only this daily research report (no strategy/source/test changes). No local checkout/runtime was available to execute a fresh backtest or edit/test research source safely.
 - GitHub source, branch comparison, PR metadata, patches, workflow job summaries, and historical reports were inspected directly.
 - No strategy promoted; no paper ledger accessed or changed; no live orders, credentials, risk/schedule changes, Telegram, reset, merge, or deployment.
 
