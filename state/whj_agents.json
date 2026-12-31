@@ -16,9 +16,11 @@
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
+          "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -28,7 +30,6 @@
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -39,6 +40,7 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -58,13 +60,11 @@
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USDT",
           "XAUUSD",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
-          "ZAMA/USD",
           "ZEC/USD",
           "ZRO/USD"
         ],
@@ -82,9 +82,11 @@
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
+          "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -94,7 +96,6 @@
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -105,6 +106,7 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -124,12 +126,10 @@
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
-          "ZAMA/USD",
           "ZEC/USD",
           "ZRO/USD"
         ],
@@ -147,9 +147,11 @@
           "BNB/USD",
           "CAP/USD",
           "CC/USD",
+          "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
+          "DRV/USD",
           "ENA/USD",
           "ETH/USD",
           "FARTCOIN/USD",
@@ -159,7 +161,6 @@
           "GRASS/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -170,6 +171,7 @@
           "NEAR/USD",
           "NIGHT/USD",
           "ONDO/USD",
+          "OP/USD",
           "PAXG/USD",
           "PEARL/USD",
           "PENGU/USD",
@@ -189,12 +191,10 @@
           "VVV/USD",
           "WLD/USD",
           "XAGUSD",
-          "XAUT/USDT",
           "XDG/USD",
           "XLM/USD",
           "XMR/USDT",
           "XRP/USD",
-          "ZAMA/USD",
           "ZEC/USD",
           "ZRO/USD"
         ],
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2026-12-30T21:31:14.989381+00:00",
+  "generated_at_utc": "2026-12-31T01:56:38.108110+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2026-12-30T21:31:14.531150+00:00",
+  "source_updated_at": "2026-12-31T01:56:37.557195+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -282,9 +282,11 @@
       "BNB/USD",
       "CAP/USD",
       "CC/USD",
+      "CRV/USD",
       "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
+      "DRV/USD",
       "ENA/USD",
       "ETH/USD",
       "FARTCOIN/USD",
@@ -294,7 +296,6 @@
       "GRASS/USD",
       "HBAR/USD",
       "HYPE/USD",
-      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "KAS/USD",
@@ -305,6 +306,7 @@
       "NEAR/USD",
       "NIGHT/USD",
       "ONDO/USD",
+      "OP/USD",
       "PAXG/USD",
       "PEARL/USD",
       "PENGU/USD",
@@ -324,12 +326,10 @@
       "VVV/USD",
       "WLD/USD",
       "XAGUSD",
-      "XAUT/USDT",
       "XDG/USD",
       "XLM/USD",
       "XMR/USDT",
       "XRP/USD",
-      "ZAMA/USD",
       "ZEC/USD",
       "ZRO/USD"
     ],
@@ -478,6 +478,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "CRV/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "DASH/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -501,6 +512,17 @@
         "watch_only": true
       },
       "DOT/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "DRV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -600,17 +622,6 @@
         "watch_only": true
       },
       "HYPE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -721,6 +732,17 @@
         "watch_only": true
       },
       "ONDO/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "OP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -940,17 +962,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "XAUT/USDT": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "XAUUSD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -997,17 +1008,6 @@
         "watch_only": true
       },
       "XRP/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ZAMA/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
