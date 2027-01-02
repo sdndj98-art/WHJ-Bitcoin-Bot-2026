@@ -7,11 +7,14 @@
           "BTC/USD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "AVAX/USD",
           "BICO/USD",
           "BNB/USD",
+          "CAP/USD",
           "CC/USD",
+          "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
@@ -19,9 +22,9 @@
           "ETH/USD",
           "EURCV/USDC",
           "FARTCOIN/USD",
+          "FET/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -43,14 +46,11 @@
           "RIVER/USD",
           "RLUSD/USD",
           "S/USD",
-          "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TIA/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "TURBO/USD",
           "UNI/USD",
@@ -73,11 +73,14 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "AVAX/USD",
           "BICO/USD",
           "BNB/USD",
+          "CAP/USD",
           "CC/USD",
+          "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
@@ -85,9 +88,9 @@
           "ETH/USD",
           "EURCV/USDC",
           "FARTCOIN/USD",
+          "FET/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -109,14 +112,11 @@
           "RIVER/USD",
           "RLUSD/USD",
           "S/USD",
-          "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TIA/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "TURBO/USD",
           "UNI/USD",
@@ -138,11 +138,14 @@
           "XAUUSD",
           "AAVE/USD",
           "ADA/USD",
+          "AERO/USD",
           "ALGO/USD",
           "AVAX/USD",
           "BICO/USD",
           "BNB/USD",
+          "CAP/USD",
           "CC/USD",
+          "CRV/USD",
           "DASH/USD",
           "DGAI/USD",
           "DOT/USD",
@@ -150,9 +153,9 @@
           "ETH/USD",
           "EURCV/USDC",
           "FARTCOIN/USD",
+          "FET/USD",
           "HBAR/USD",
           "HYPE/USD",
-          "ICNT/USD",
           "ICP/USD",
           "INJ/USD",
           "KAS/USD",
@@ -174,14 +177,11 @@
           "RIVER/USD",
           "RLUSD/USD",
           "S/USD",
-          "SHIB/USD",
           "SOFID/USDT",
           "SOL/USD",
           "STRK/USD",
           "SUI/USD",
           "TAO/USD",
-          "TIA/USD",
-          "TRUMP/USD",
           "TRX/USD",
           "TURBO/USD",
           "UNI/USD",
@@ -260,12 +260,12 @@
       "status": "TRACKING"
     }
   ],
-  "generated_at_utc": "2027-01-01T18:32:29.390800+00:00",
+  "generated_at_utc": "2027-01-02T00:10:15.357144+00:00",
   "live_trading_enabled": false,
   "mode": "PAPER_ONLY",
   "portfolio_status": "PAPER_RUNNING",
   "schema_version": 2,
-  "source_updated_at": "2027-01-01T18:32:28.880805+00:00",
+  "source_updated_at": "2027-01-02T00:10:14.860284+00:00",
   "summary": {
     "agent_count": 6,
     "markets": [
@@ -273,11 +273,14 @@
       "XAUUSD",
       "AAVE/USD",
       "ADA/USD",
+      "AERO/USD",
       "ALGO/USD",
       "AVAX/USD",
       "BICO/USD",
       "BNB/USD",
+      "CAP/USD",
       "CC/USD",
+      "CRV/USD",
       "DASH/USD",
       "DGAI/USD",
       "DOT/USD",
@@ -285,9 +288,9 @@
       "ETH/USD",
       "EURCV/USDC",
       "FARTCOIN/USD",
+      "FET/USD",
       "HBAR/USD",
       "HYPE/USD",
-      "ICNT/USD",
       "ICP/USD",
       "INJ/USD",
       "KAS/USD",
@@ -309,14 +312,11 @@
       "RIVER/USD",
       "RLUSD/USD",
       "S/USD",
-      "SHIB/USD",
       "SOFID/USDT",
       "SOL/USD",
       "STRK/USD",
       "SUI/USD",
       "TAO/USD",
-      "TIA/USD",
-      "TRUMP/USD",
       "TRX/USD",
       "TURBO/USD",
       "UNI/USD",
@@ -359,6 +359,17 @@
         "watch_only": true
       },
       "ADA/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "AERO/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -423,7 +434,29 @@
         ],
         "strategy_signal": "HOLD"
       },
+      "CAP/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "CC/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
+      "CRV/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -511,6 +544,17 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
+      "FET/USD": {
+        "approved_by_consensus": false,
+        "decision": "HOLD",
+        "execution_mode": "PAPER_ONLY",
+        "live_orders_enabled": false,
+        "reason_codes": [
+          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
+        ],
+        "strategy_signal": "HOLD",
+        "watch_only": true
+      },
       "HBAR/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -523,17 +567,6 @@
         "watch_only": true
       },
       "HYPE/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "ICNT/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
@@ -775,17 +808,6 @@
         "strategy_signal": "HOLD",
         "watch_only": true
       },
-      "SHIB/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
       "SOFID/USDT": {
         "approved_by_consensus": false,
         "decision": "HOLD",
@@ -831,28 +853,6 @@
         "watch_only": true
       },
       "TAO/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TIA/USD": {
-        "approved_by_consensus": false,
-        "decision": "HOLD",
-        "execution_mode": "PAPER_ONLY",
-        "live_orders_enabled": false,
-        "reason_codes": [
-          "WATCH_ONLY_NO_CLOSED_CANDLE_SIGNAL"
-        ],
-        "strategy_signal": "HOLD",
-        "watch_only": true
-      },
-      "TRUMP/USD": {
         "approved_by_consensus": false,
         "decision": "HOLD",
         "execution_mode": "PAPER_ONLY",
