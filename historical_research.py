@@ -1284,9 +1284,13 @@ def assess_strategy_qualification(metrics, stress_metrics, min_oos_trades=30,
 
     raw_windows = mapping(metrics).get("walk_forward_windows")
     walk_forward = raw_windows if isinstance(raw_windows, list) else []
+    raw_stress_windows = mapping(stress_metrics).get("walk_forward_windows")
+    stress_walk_forward = raw_stress_windows if isinstance(raw_stress_windows, list) else []
     windows = []
+    stress_windows = []
     window_trade_counts = []
     valid_windows = len(walk_forward) == 3
+    valid_stress_windows = len(stress_walk_forward) == 3
 
     for item in walk_forward:
         block = mapping(mapping(item).get("metrics"))
@@ -1300,6 +1304,13 @@ def assess_strategy_qualification(metrics, stress_metrics, min_oos_trades=30,
             int(count_value) if count_value is not None
             and count_value >= 0 and count_value.is_integer() else -1
         )
+
+    for item in stress_walk_forward:
+        block = mapping(mapping(item).get("metrics"))
+        window_return = finite_number(block.get("return_pct"))
+        if window_return is None:
+            valid_stress_windows = False
+        stress_windows.append(window_return)
 
     checks = {
         "minimum_oos_trades": trades >= minimum_oos_trades,
@@ -1318,6 +1329,10 @@ def assess_strategy_qualification(metrics, stress_metrics, min_oos_trades=30,
         "all_walk_forward_windows_nonnegative": (
             valid_windows and len(windows) == 3
             and all(value is not None and value >= 0 for value in windows)
+        ),
+        "all_stress_walk_forward_windows_nonnegative": (
+            valid_stress_windows and len(stress_windows) == 3
+            and all(value is not None and value >= 0 for value in stress_windows)
         ),
         "outperform_buy_and_hold_oos": (
             candidate_return is not None and benchmark_return is not None
